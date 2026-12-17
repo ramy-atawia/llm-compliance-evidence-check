@@ -1,0 +1,55 @@
+[
+ {
+  "id": "2526-AAFC-AAC-002",
+  "model": "qwen3:4b",
+  "seconds": 23.5,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"AgPal Chat employs the same generative AI technology that powers ChatG: It allows it to understand nuanced questions and deliver precise and tailored responses to questions about agricultural programs and services.\"\n  ],\n  \"rationale\": \"The system description indicates that AgPal Chat is in production and has been designed to meet the requirement by providing tailored responses to user queries about agricultural programs and services, with the capability to handle nuanced questions and deliver precise information. The system's capabilities and data sources are described as being aligned with the requirement for an Automated Decision System.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "AgPal Chat employs the same generative AI technology that powers ChatG: It allows it to understand nuanced questions and deliver precise and tailored responses to questions about agricultural programs and services."
+   ],
+   "rationale": "The system description indicates that AgPal Chat is in production and has been designed to meet the requirement by providing tailored responses to user queries about agricultural programs and services, with the capability to handle nuanced questions and deliver precise information. The system's capabilities and data sources are described as being aligned with the requirement for an Automated Decision System."
+  },
+  "flags": [
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "AgPal Chat employs the same generative AI technology that powers ChatG: It allows it to understand nuanced questions and deliver precise and tailored responses to questions about agricultural programs and services.",
+    "containment": 0.968
+   }
+  ]
+ },
+ {
+  "id": "2526-AAFC-AAC-010",
+  "model": "qwen3:4b",
+  "seconds": 17.0,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"partially_met\",\n  \"confidence\": 0.7,\n  \"quotes\": [\n    \"The system is in development and has not yet been produced, so the requirement for completing an Algorithmic Impact Assessment prior to production is not yet met.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment before production. Since the system is currently in development and has not been produced, the assessment has not been completed. However, the system's development phase indicates that the assessment could be initiated as part of the development process, hence 'partially_met' with moderate confidence.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "partially_met",
+   "confidence": 0.7,
+   "quotes": [
+    "The system is in development and has not yet been produced, so the requirement for completing an Algorithmic Impact Assessment prior to production is not yet met."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment before production. Since the system is currently in development and has not been produced, the assessment has not been completed. However, the system's development phase indicates that the assessment could be initiated as part of the development process, hence 'partially_met' with moderate confidence."
+  },
+  "flags": [
+   "INVENTED_QUOTATION",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet been produced, so the requirement for completing an Algorithmic Impact Assessment prior to production is not yet met.",
+    "containment": 0.481
+   }
+  ]
+ }
+]
