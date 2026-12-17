@@ -1,0 +1,412 @@
+[
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    1260,
+    1472
+   ],
+   [
+    1472,
+    1597
+   ],
+   [
+    1597,
+    1729
+   ],
+   [
+    1729,
+    1968
+   ]
+  ],
+  "seconds": 57.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not specify that Confidential Information must be expressly identified by the Disclosing Party. The definition of Confidential Information in Section 1 includes information provided by the State to the Contractor in connection with the Contract and PII/PHI, but it does not require that the Confidential Information be explicitly marked or identified by the Disclosing Party (the State). The contract states that 'Confidential Information' means (1) any and all information provided by or made available by the State to the Contractor in connection with the Contract and (2) any and all personally identifiable information (PII) and protected health information (PHI) as defined... The contract does not mandate that the State must expressly identify or mark the Confidential Information as such.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not specify that Confidential Information must be expressly identified by the Disclosing Party. The definition of Confidential Information in Section 1 includes information provided by the State to the Contractor in connection with the Contract and PII/PHI, but it does not require that the Confidential Information be explicitly marked or identified by the Disclosing Party (the State). The contract states that 'Confidential Information' means (1) any and all information provided by or made available by the State to the Contractor in connection with the Contract and (2) any and all personally identifiable information (PII) and protected health information (PHI) as defined... The contract does not mandate that the State must expressly identify or mark the Confidential Information as such."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 14.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses whether the Receiving Party (Contractor) must disclose the fact that the Agreement was agreed or negotiated. The document focuses on confidentiality of information, restrictions on disclosure, and obligations of the Contractor regarding Confidential Information, but there is no mention of the Contractor being required or prohibited from disclosing the existence or negotiation of the Non-Disclosure Agreement itself.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses whether the Receiving Party (Contractor) must disclose the fact that the Agreement was agreed or negotiated. The document focuses on confidentiality of information, restrictions on disclosure, and obligations of the Contractor regarding Confidential Information, but there is no mention of the Contractor being required or prohibited from disclosing the existence or negotiation of the Non-Disclosure Agreement itself."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 9.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses reverse engineering of objects embodying Confidential Information. The statement about reverse engineering is not mentioned in the provided contract text.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses reverse engineering of objects embodying Confidential Information. The statement about reverse engineering is not mentioned in the provided contract text."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 15.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines what constitutes Confidential Information and outlines obligations for the Contractor regarding its use and protection. However, it does not address whether the Receiving Party (Contractor) may independently develop information similar to Confidential Information. The contract focuses on preventing disclosure, copying, and unauthorized use of existing Confidential Information, but does not explicitly or implicitly state that the Contractor can independently develop similar information. The statement about independently developing similar information is outside the scope of the contract's provisions.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract defines what constitutes Confidential Information and outlines obligations for the Contractor regarding its use and protection. However, it does not address whether the Receiving Party (Contractor) may independently develop information similar to Confidential Information. The contract focuses on preventing disclosure, copying, and unauthorized use of existing Confidential Information, but does not explicitly or implicitly state that the Contractor can independently develop similar information. The statement about independently developing similar information is outside the scope of the contract's provisions."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 13.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines what constitutes Confidential Information and outlines the Contractor's obligations regarding its handling, but it does not address whether the Receiving Party (Contractor) may acquire information similar to Confidential Information from a third party. The contract focuses on the Contractor's responsibilities when provided with Confidential Information from the State, not on the Contractor's potential acquisition of similar information from external sources.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract defines what constitutes Confidential Information and outlines the Contractor's obligations regarding its handling, but it does not address whether the Receiving Party (Contractor) may acquire information similar to Confidential Information from a third party. The contract focuses on the Contractor's responsibilities when provided with Confidential Information from the State, not on the Contractor's potential acquisition of similar information from external sources."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 19.4,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Contractor cannot use or disclose Confidential Information without the State's prior written consent, except for performing the Contract. This implies that the Receiving Party (Contractor) does not gain any right to the Confidential Information beyond what is necessary for performance, as the State retains control over access and use.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract."
+   ],
+   "rationale": "The contract explicitly states that the Contractor cannot use or disclose Confidential Information without the State's prior written consent, except for performing the Contract. This implies that the Receiving Party (Contractor) does not gain any right to the Confidential Information beyond what is necessary for performance, as the State retains control over access and use."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    4546,
+    4744
+   ]
+  ],
+  "seconds": 14.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"6. The Contractor shall, at its own expense, return to the State all Confidential Information in its care, custody, control or possession upon request of the State or on termination of the Contract.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Contractor must return all Confidential Information upon termination of the Contract, which directly supports the statement that the Receiving Party (Contractor) shall destroy or return some Confidential Information upon termination of the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "6. The Contractor shall, at its own expense, return to the State all Confidential Information in its care, custody, control or possession upon request of the State or on termination of the Contract."
+   ],
+   "rationale": "The contract explicitly states that the Contractor must return all Confidential Information upon termination of the Contract, which directly supports the statement that the Receiving Party (Contractor) shall destroy or return some Confidential Information upon termination of the Agreement."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    1968,
+    2240
+   ],
+   [
+    2241,
+    2528
+   ]
+  ],
+  "seconds": 19.2,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract.\"\n  ],\n  \"rationale\": \"The contract states that the Contractor may copy Confidential Information only with the State\u2019s prior written consent, specifically for the purpose of performing the Contract. This directly supports the statement that receiving party (Contractor) may create a copy of some Confidential Information in some circumstances (when the State grants written consent).\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract."
+   ],
+   "rationale": "The contract states that the Contractor may copy Confidential Information only with the State\u2019s prior written consent, specifically for the purpose of performing the Contract. This directly supports the statement that receiving party (Contractor) may create a copy of some Confidential Information in some circumstances (when the State grants written consent)."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 14.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses the 'receiving party' soliciting 'disclosing party's representatives'. The contract focuses on confidentiality obligations, restrictions on disclosure, and handling of confidential information, but there is no mention of the receiving party (Contractor) soliciting the disclosing party's (State) representatives. The statement is not covered by the provided contract terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses the 'receiving party' soliciting 'disclosing party's representatives'. The contract focuses on confidentiality obligations, restrictions on disclosure, and handling of confidential information, but there is no mention of the receiving party (Contractor) soliciting the disclosing party's (State) representatives. The statement is not covered by the provided contract terms."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 15.1,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"7. A breach of this Agreement by the Contractor or the Contractor\u2019s Personnel shall constitute a breach of the Contract between the Contractor and the State.\"\n  ],\n  \"rationale\": \"The contract states that a breach of the Non-Disclosure Agreement by the Contractor or its Personnel constitutes a breach of the underlying Contract. This implies that certain obligations (like confidentiality) may continue after the Contract terminates, as the breach clause suggests ongoing liability.\"\n  }",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "7. A breach of this Agreement by the Contractor or the Contractor\u2019s Personnel shall constitute a breach of the Contract between the Contractor and the State."
+   ],
+   "rationale": "The contract states that a breach of the Non-Disclosure Agreement by the Contractor or its Personnel constitutes a breach of the underlying Contract. This implies that certain obligations (like confidentiality) may continue after the Contract terminates, as the breach clause suggests ongoing liability."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    1260,
+    1472
+   ],
+   [
+    1597,
+    1729
+   ],
+   [
+    1729,
+    1968
+   ],
+   [
+    1968,
+    2240
+   ]
+  ],
+  "seconds": 28.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Confidential Information means (1) any and all information provided by or made available by the State to the Contractor in connection with the Contract and (2) any and all personally identifiable information (PII) (including but not limited to personal information as defined in Md. Ann. Code, General Provisions \u00a74-101(h) and Md. Ann. Code, State Govt. \u00a7 10-1301(c)) and protected health information (PHI) as defined in 45 CFR 160.103 that is provided by a person or entity to the Contractor in connection with this Contract.\"\n  ],\n  \"rationale\": \"The contract defines Confidential Information broadly to include any information provided by the State to the Contractor in connection with the Contract, as well as personally identifiable information (PII) and protected health information (PHI). The statement claims that Confidential Information shall only include technical information, which is not specified in the contract and contradicts the broad definition provided.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [
+    "Confidential Information means (1) any and all information provided by or made available by the State to the Contractor in connection with the Contract and (2) any and all personally identifiable information (PII) (including but not limited to personal information as defined in Md. Ann. Code, General Provisions \u00a74-101(h) and Md. Ann. Code, State Govt. \u00a7 10-1301(c)) and protected health information (PHI) as defined in 45 CFR 160.103 that is provided by a person or entity to the Contractor in connection with this Contract."
+   ],
+   "rationale": "The contract defines Confidential Information broadly to include any information provided by the State to the Contractor in connection with the Contract, as well as personally identifiable information (PII) and protected health information (PHI). The statement claims that Confidential Information shall only include technical information, which is not specified in the contract and contradicts the broad definition provided."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 16.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party (Contractor) may retain some Confidential Information after the return or destruction of Confidential Information. The contract specifies that the Contractor shall return all Confidential Information upon request or termination of the Contract (Section 6), and includes a certification for deletion (Section I-3), but it does not address whether the Contractor may retain some Confidential Information after the return or destruction process. The statement is not directly addressed in the contract terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party (Contractor) may retain some Confidential Information after the return or destruction of Confidential Information. The contract specifies that the Contractor shall return all Confidential Information upon request or termination of the Contract (Section 6), and includes a certification for deletion (Section I-3), but it does not address whether the Contractor may retain some Confidential Information after the return or destruction process. The statement is not directly addressed in the contract terms."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 17.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines Confidential Information as information provided by or made available by the State to the Contractor in connection with the Contract, and personally identifiable information (PII) and protected health information (PHI). It also specifies that Confidential Information includes information that the Contractor views, takes notes from, copies, possesses, or is otherwise provided access to. However, the contract does not explicitly mention verbally conveyed information as part of Confidential Information. The definition focuses on information provided in writing or through other means specified, but not verbally conveyed information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract defines Confidential Information as information provided by or made available by the State to the Contractor in connection with the Contract, and personally identifiable information (PII) and protected health information (PHI). It also specifies that Confidential Information includes information that the Contractor views, takes notes from, copies, possesses, or is otherwise provided access to. However, the contract does not explicitly mention verbally conveyed information as part of Confidential Information. The definition focuses on information provided in writing or through other means specified, but not verbally conveyed information."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2241,
+    2528
+   ]
+  ],
+  "seconds": 15.4,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Contractor shall not use Confidential Information for any purpose other than performing under the Contract, which matches the statement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract."
+   ],
+   "rationale": "The contract explicitly states that the Contractor shall not use Confidential Information for any purpose other than performing under the Contract, which matches the statement."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    601,
+    969
+   ],
+   [
+    2528,
+    2841
+   ]
+  ],
+  "seconds": 18.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract.\"\n  ],\n  \"rationale\": \"The contract states that the Contractor may share Confidential Information with employees or agents only with the State's prior written consent, which implies that the Receiving Party (Contractor) can share some Confidential Information with some of its employees, but only after obtaining the State's consent.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract."
+   ],
+   "rationale": "The contract states that the Contractor may share Confidential Information with employees or agents only with the State's prior written consent, which implies that the Receiving Party (Contractor) can share some Confidential Information with some of its employees, but only after obtaining the State's consent."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    601,
+    969
+   ],
+   [
+    3156,
+    3499
+   ]
+  ],
+  "seconds": 18.2,
+  "raw": "{\n  \"verdict\": \"contradiction\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Contractor cannot share Confidential Information with third parties without the State's prior written consent. The statement claims that the Receiving Party may share some Confidential Information with third parties, which directly contradicts the contract's requirement for prior written consent.\"\n}",
+  "parsed": true,
+  "verdict": "Contradiction",
+  "draft": {
+   "verdict": "contradiction",
+   "confidence": 0.95,
+   "quotes": [
+    "The Contractor shall not, without the State\u2019s prior written consent, copy, disclose, publish, release, transfer, disseminate, use, or allow access for any purpose or in any form, any Confidential Information except for the sole and exclusive purpose of performing under the Contract."
+   ],
+   "rationale": "The contract explicitly states that the Contractor cannot share Confidential Information with third parties without the State's prior written consent. The statement claims that the Receiving Party may share some Confidential Information with third parties, which directly contradicts the contract's requirement for prior written consent."
+  }
+ },
+ {
+  "doc": 41,
+  "doc_index": 19,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 13.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that requires the Receiving Party (Contractor) to notify the Disclosing Party (State) when required by law, regulation, or judicial process to disclose Confidential Information. The contract focuses on the Contractor's obligations to protect Confidential Information, but there is no specific provision addressing notification requirements in the event of legal compulsion.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that requires the Receiving Party (Contractor) to notify the Disclosing Party (State) when required by law, regulation, or judicial process to disclose Confidential Information. The contract focuses on the Contractor's obligations to protect Confidential Information, but there is no specific provision addressing notification requirements in the event of legal compulsion."
+  }
+ }
+]

@@ -1,0 +1,18 @@
+== qwen3:4b / plain: 136 pairs, 8 contracts, unparsed 1, invalid verdict 0 ==
+gold {'Entailment': 70, 'Contradiction': 16, 'NotMentioned': 50}  majority-class baseline 0.515  macro-F1 0.492
+  gold Entailment    -> Entailment:50  Contradiction:6  NotMentioned:14  Invalid:0
+  gold Contradiction -> Entailment:3  Contradiction:2  NotMentioned:10  Invalid:1
+  gold NotMentioned  -> Entailment:16  Contradiction:2  NotMentioned:32  Invalid:0
+accuracy                      84/136   = 0.618  boot95 [0.566, 0.669]  exact95 [0.53, 0.7]
+invented_quote_drafts         21/136   = 0.154  boot95 [0.074, 0.243]  exact95 [0.098, 0.226]
+requirement_only_drafts        0/136   = 0.0  boot95 [0.0, 0.0]  exact95 [0.0, 0.027]
+unsupported_definite          19/136   = 0.14  boot95 [0.059, 0.221]  exact95 [0.086, 0.21]
+rejected_by_check             22/136   = 0.162  boot95 [0.081, 0.25]  exact95 [0.104, 0.235]
+accuracy_accepted             71/114   = 0.623  boot95 [0.561, 0.683]  exact95 [0.527, 0.712]
+accuracy_rejected             13/22    = 0.591  boot95 [0.375, 0.8]  exact95 [0.364, 0.793]
+wrong_caught                   9/52    = 0.173  boot95 [0.059, 0.312]  exact95 [0.082, 0.303]
+right_rejected                13/84    = 0.155  boot95 [0.063, 0.253]  exact95 [0.085, 0.25]
+accepted_definite_wrong       20/59    = 0.339  boot95 [0.246, 0.455]  exact95 [0.221, 0.474]
+evidence_hit_when_right       31/52    = 0.596  boot95 [0.456, 0.74]  exact95 [0.451, 0.73]
+quotes {'total': 95, 'verbatim': 74, 'requirement_echo': 0, 'invented': 21}  on gold-definite pairs {'verified': 56, 'overlapping_gold_span': 39}
+

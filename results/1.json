@@ -1,0 +1,444 @@
+[
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1536,
+    2075
+   ]
+  ],
+  "seconds": 81.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 1: Confidential Information - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential.\"\n  ],\n  \"rationale\": \"The clause states that Confidential Information must be 'clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential.' This implies that identification is required but does not state that all Confidential Information must be 'expressly identified' by the Disclosing Party. The statement is not directly supported by the contract as it does not explicitly state that all Confidential Information must be expressly identified, but rather describes the conditions under which information is considered confidential.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 1: Confidential Information - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential."
+   ],
+   "rationale": "The clause states that Confidential Information must be 'clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential.' This implies that identification is required but does not state that all Confidential Information must be 'expressly identified' by the Disclosing Party. The statement is not directly supported by the contract as it does not explicitly state that all Confidential Information must be expressly identified, but rather describes the conditions under which information is considered confidential."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 15.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses the Receiving Party's obligation to not disclose the fact that the Agreement was agreed or negotiated. The clauses focus on confidentiality of information exchanged, but there is no specific mention of the Receiving Party being prohibited from disclosing the existence or negotiation of the NDA itself.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses the Receiving Party's obligation to not disclose the fact that the Agreement was agreed or negotiated. The clauses focus on confidentiality of information exchanged, but there is no specific mention of the Receiving Party being prohibited from disclosing the existence or negotiation of the NDA itself."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 14.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that specifically addresses reverse engineering of objects embodying Confidential Information. The relevant clauses (Clauses 1-14) focus on confidentiality, use of information, disclosure, and other obligations but do not mention reverse engineering as a prohibited activity.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that specifically addresses reverse engineering of objects embodying Confidential Information. The relevant clauses (Clauses 1-14) focus on confidentiality, use of information, disclosure, and other obligations but do not mention reverse engineering as a prohibited activity."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3378,
+    3469
+   ],
+   [
+    3825,
+    3944
+   ]
+  ],
+  "seconds": 29.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 3: The obligations under the NDA do not apply to information of the Disclosing Party which is: ... d) developed independently by the Receiving Party without use of or reference to the Confidential Information received.\"\n  ],\n  \"rationale\": \"The clause explicitly states that the NDA obligations do not apply to information developed independently by the Receiving Party without using or referencing the Confidential Information. This means that if the Receiving Party develops similar information independently, it is not covered by the NDA's confidentiality obligations. However, the statement 'Receiving Party may independently develop information similar to Confidential Information' is not directly addressed by the contract as it does not specify whether such development would be permissible under the NDA's terms. The clause only clarifies that the NDA does not apply to independently developed information, but the statement itself is not explicitly entailed or contradicted by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 3: The obligations under the NDA do not apply to information of the Disclosing Party which is: ... d) developed independently by the Receiving Party without use of or reference to the Confidential Information received."
+   ],
+   "rationale": "The clause explicitly states that the NDA obligations do not apply to information developed independently by the Receiving Party without using or referencing the Confidential Information. This means that if the Receiving Party develops similar information independently, it is not covered by the NDA's confidentiality obligations. However, the statement 'Receiving Party may independently develop information similar to Confidential Information' is not directly addressed by the contract as it does not specify whether such development would be permissible under the NDA's terms. The clause only clarifies that the NDA does not apply to independently developed information, but the statement itself is not explicitly entailed or contradicted by the contract."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3378,
+    3469
+   ],
+   [
+    3665,
+    3824
+   ]
+  ],
+  "seconds": 19.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 3: The obligations under the NDA do not apply to information of the Disclosing Party which is: c) disclosed to the Receiving Party by a third party having the right to disclose Confidential Information and without restrictions as to use or disclosure;\"\n  ],\n  \"rationale\": \"The contract explicitly states that information disclosed by a third party with the right to disclose Confidential Information without restrictions applies to the NDA obligations. This means the Receiving Party may acquire such information from a third party, which entails the statement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 3: The obligations under the NDA do not apply to information of the Disclosing Party which is: c) disclosed to the Receiving Party by a third party having the right to disclose Confidential Information and without restrictions as to use or disclosure;"
+   ],
+   "rationale": "The contract explicitly states that information disclosed by a third party with the right to disclose Confidential Information without restrictions applies to the NDA obligations. This means the Receiving Party may acquire such information from a third party, which entails the statement."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    4509,
+    4653
+   ]
+  ],
+  "seconds": 28.7,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Disclosing Party makes no representation, warranty, assurance, or inducement, express or implied, as to the Confidential Information's adequacy, sufficiency, or freedom from defect of any kind, including but not limited to, freedom from patent infringement that may result from use of such know-how information, nor shall the Disclosing Party incur any responsibility or obligation by reason of such Confidential Information, except as specifically provided herein.\",\n    \"The Receiving Party shall under no circumstances obtain any right in the Disclosing Party's patents, trademark or know-how by reason of the NDA.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Disclosing Party does not grant any rights to the Receiving Party for the Confidential Information, emphasizing that the Receiving Party has no rights to the Confidential Information beyond the obligations outlined in the NDA.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Disclosing Party makes no representation, warranty, assurance, or inducement, express or implied, as to the Confidential Information's adequacy, sufficiency, or freedom from defect of any kind, including but not limited to, freedom from patent infringement that may result from use of such know-how information, nor shall the Disclosing Party incur any responsibility or obligation by reason of such Confidential Information, except as specifically provided herein.",
+    "The Receiving Party shall under no circumstances obtain any right in the Disclosing Party's patents, trademark or know-how by reason of the NDA."
+   ],
+   "rationale": "The contract explicitly states that the Disclosing Party does not grant any rights to the Receiving Party for the Confidential Information, emphasizing that the Receiving Party has no rights to the Confidential Information beyond the obligations outlined in the NDA."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 23.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 5: Either Party shall, upon 30 days written request by the other Party, return to the other party all Confidential Information which the latter has disclosed to the former, together with all copies or reproductions thereof together with a confirmation in writing that the Confidential Information in computerized form has been destroyed.\"\n  ],\n  \"rationale\": \"The contract specifies that upon a written request from the other party, the Receiving Party must return all Confidential Information and destroy computerized copies. This obligation applies during the NDA's validity and continues for five years after termination, as stated in Clause 12. The statement is directly supported by Clause 5.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 5: Either Party shall, upon 30 days written request by the other Party, return to the other party all Confidential Information which the latter has disclosed to the former, together with all copies or reproductions thereof together with a confirmation in writing that the Confidential Information in computerized form has been destroyed."
+   ],
+   "rationale": "The contract specifies that upon a written request from the other party, the Receiving Party must return all Confidential Information and destroy computerized copies. This obligation applies during the NDA's validity and continues for five years after termination, as stated in Clause 12. The statement is directly supported by Clause 5."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2251,
+    2345
+   ],
+   [
+    3080,
+    3264
+   ]
+  ],
+  "seconds": 18.7,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 2 d) that it shall not copy or reproduce in any form any of the Confidential Information disclosed to it by the Disclosing Party, except to the extent necessary for the LOA purposes;\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Receiving Party may copy Confidential Information only to the extent necessary for LOA purposes, which directly supports the statement that Receiving Party may create a copy of some Confidential Information in some circumstances.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 2 d) that it shall not copy or reproduce in any form any of the Confidential Information disclosed to it by the Disclosing Party, except to the extent necessary for the LOA purposes;"
+   ],
+   "rationale": "The contract explicitly states that the Receiving Party may copy Confidential Information only to the extent necessary for LOA purposes, which directly supports the statement that Receiving Party may create a copy of some Confidential Information in some circumstances."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 13.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses the Receiving Party's obligation to not solicit Disclosing Party's representatives. The relevant clauses focus on confidentiality, use of information, and handling of information, but there is no mention of soliciting representatives.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses the Receiving Party's obligation to not solicit Disclosing Party's representatives. The relevant clauses focus on confidentiality, use of information, and handling of information, but there is no mention of soliciting representatives."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2251,
+    2345
+   ],
+   [
+    2346,
+    2681
+   ],
+   [
+    6813,
+    7090
+   ]
+  ],
+  "seconds": 27.0,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 12: The NDA shall become effective on the date on the date of signatures and shall be valid for a period of two years thereafter, when it shall automatically expire unless otherwise agreed in writing between the parties. However, all Confidential Information exchanged during the validity hereof shall be subject to the obligations and restrictions under the NDA (including the undertakings in Clause 13 and 14 below) for a period of five years following expiration or other termination of the NDA.\"\n  ],\n  \"rationale\": \"Clause 12 explicitly states that obligations under the NDA (including the undertakings) for confidential information will continue for five years after termination of the NDA, which directly supports the statement that some obligations may survive termination.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 12: The NDA shall become effective on the date on the date of signatures and shall be valid for a period of two years thereafter, when it shall automatically expire unless otherwise agreed in writing between the parties. However, all Confidential Information exchanged during the validity hereof shall be subject to the obligations and restrictions under the NDA (including the undertakings in Clause 13 and 14 below) for a period of five years following expiration or other termination of the NDA."
+   ],
+   "rationale": "Clause 12 explicitly states that obligations under the NDA (including the undertakings) for confidential information will continue for five years after termination of the NDA, which directly supports the statement that some obligations may survive termination."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1536,
+    2075
+   ]
+  ],
+  "seconds": 29.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Confidential Information - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential.\"\n  ],\n  \"rationale\": \"The contract defines Confidential Information broadly as 'information of whatever kind and in whatever form', including technical information but also non-technical items like films, tapes, specifications, etc. The statement that Confidential Information shall only include technical information is not supported by the contract, which explicitly states that Confidential Information can be of various types, not limited to technical information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [
+    "Confidential Information - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential."
+   ],
+   "rationale": "The contract defines Confidential Information broadly as 'information of whatever kind and in whatever form', including technical information but also non-technical items like films, tapes, specifications, etc. The statement that Confidential Information shall only include technical information is not supported by the contract, which explicitly states that Confidential Information can be of various types, not limited to technical information."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 27.2,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 5: Either Party shall, upon 30 days written request by the other Party, return to the other party all Confidential Information which the latter has disclosed to the former, together with all copies or reproductions thereof together with a confirmation in writing that the Confidential Information in computerized form has been destroyed.\"\n  ],\n  \"rationale\": \"The contract states that the Receiving Party must return all Confidential Information and destroy computerized copies upon request. However, Clause 12 specifies that Confidential Information exchanged during the NDA's validity remains subject to the NDA's obligations for five years after expiration. This means the Receiving Party retains the obligation to protect and manage the Confidential Information for five years post-expiration, even after returning or destroying the physical copies.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 5: Either Party shall, upon 30 days written request by the other Party, return to the other party all Confidential Information which the latter has disclosed to the former, together with all copies or reproductions thereof together with a confirmation in writing that the Confidential Information in computerized form has been destroyed."
+   ],
+   "rationale": "The contract states that the Receiving Party must return all Confidential Information and destroy computerized copies upon request. However, Clause 12 specifies that Confidential Information exchanged during the NDA's validity remains subject to the NDA's obligations for five years after expiration. This means the Receiving Party retains the obligation to protect and manage the Confidential Information for five years post-expiration, even after returning or destroying the physical copies."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1536,
+    2075
+   ]
+  ],
+  "seconds": 26.3,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Confidential Information - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential.\"\n  ],\n  \"rationale\": \"The contract explicitly states that Confidential Information includes information that is 'orally disclosed' and must be identified in writing within 30 days of oral disclosure. This directly supports the statement that confidential information may include verbally conveyed information.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Confidential Information - information of whatever kind and in whatever form contained (and includes in particular but without prejudice to the generality of the foregoing, documents, drawings, computerized information, films, tapes, specifications, designs, models, equipment or data of any kind) which is clearly identified by the Disclosing Party as confidential by an appropriate legend or if orally disclosed then upon disclosure or within 30 days of such oral disclosure identified in writing by the Disclosing Party as confidential."
+   ],
+   "rationale": "The contract explicitly states that Confidential Information includes information that is 'orally disclosed' and must be identified in writing within 30 days of oral disclosure. This directly supports the statement that confidential information may include verbally conveyed information."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2251,
+    2345
+   ],
+   [
+    2682,
+    2821
+   ]
+  ],
+  "seconds": 16.5,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 2: ... that it shall not make use of any part of the Confidential Information disclosed to it by the Disclosing Party, except for LOA purposes;\"\n  ],\n  \"rationale\": \"The contract explicitly states in Clause 2 that the Receiving Party shall not use Confidential Information for any purpose other than LOA purposes, which directly supports the statement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 2: ... that it shall not make use of any part of the Confidential Information disclosed to it by the Disclosing Party, except for LOA purposes;"
+   ],
+   "rationale": "The contract explicitly states in Clause 2 that the Receiving Party shall not use Confidential Information for any purpose other than LOA purposes, which directly supports the statement."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2251,
+    2345
+   ],
+   [
+    2822,
+    3079
+   ]
+  ],
+  "seconds": 21.6,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Clause 2: ... that it shall give access to the Confidential Information only, to those of its employees who need access to the Confidential Information for LOA purposes and will ensure that such employees adhere to the obligations and restrictions contained in the NDA;\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Receiving Party must give access to Confidential Information only to employees who need it for LOA purposes and ensure they adhere to the NDA obligations, which directly supports the statement that the Receiving Party may share some Confidential Information with some of its employees.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Clause 2: ... that it shall give access to the Confidential Information only, to those of its employees who need access to the Confidential Information for LOA purposes and will ensure that such employees adhere to the obligations and restrictions contained in the NDA;"
+   ],
+   "rationale": "The contract explicitly states that the Receiving Party must give access to Confidential Information only to employees who need it for LOA purposes and ensure they adhere to the NDA obligations, which directly supports the statement that the Receiving Party may share some Confidential Information with some of its employees."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    2251,
+    2345
+   ],
+   [
+    2822,
+    3079
+   ]
+  ],
+  "seconds": 25.0,
+  "raw": "{\n  \"verdict\": \"contradiction\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"a) that it shall treat the Confidential Information directly or indirectly disclosed to it by the Disclosing Party as strictly confidential and will not without obtaining the prior written consent of the Disclosing Party disclose any part of the Confidential Information to any third party, except where compelled by law or regulation;\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Receiving Party must not disclose any part of the Confidential Information to any third party without prior written consent from the Disclosing Party, with the only exception being when compelled by law or regulation. This directly contradicts the statement that the Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors).\"\n}",
+  "parsed": true,
+  "verdict": "Contradiction",
+  "draft": {
+   "verdict": "contradiction",
+   "confidence": 0.95,
+   "quotes": [
+    "a) that it shall treat the Confidential Information directly or indirectly disclosed to it by the Disclosing Party as strictly confidential and will not without obtaining the prior written consent of the Disclosing Party disclose any part of the Confidential Information to any third party, except where compelled by law or regulation;"
+   ],
+   "rationale": "The contract explicitly states that the Receiving Party must not disclose any part of the Confidential Information to any third party without prior written consent from the Disclosing Party, with the only exception being when compelled by law or regulation. This directly contradicts the statement that the Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors)."
+  }
+ },
+ {
+  "doc": 22,
+  "doc_index": 9,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    5583,
+    5828
+   ]
+  ],
+  "seconds": 20.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state that the Receiving Party must notify the Disclosing Party when required by law, regulation, or judicial process to disclose Confidential Information. Clause 2(a) mentions that the Receiving Party shall not disclose Confidential Information without prior written consent of the Disclosing Party, except where compelled by law or regulation. However, the clause does not specify that the Receiving Party must notify the Disclosing Party in such cases. The statement in question is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state that the Receiving Party must notify the Disclosing Party when required by law, regulation, or judicial process to disclose Confidential Information. Clause 2(a) mentions that the Receiving Party shall not disclose Confidential Information without prior written consent of the Disclosing Party, except where compelled by law or regulation. However, the clause does not specify that the Receiving Party must notify the Disclosing Party in such cases. The statement in question is not directly addressed in the contract."
+  }
+ }
+]

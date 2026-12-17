@@ -1,0 +1,417 @@
+[
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 100.8,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not specify that all confidential information must be expressly identified by the Disclosing Party. The agreement defines 'Evaluation Material' but does not require the Disclosing Party to explicitly identify all confidential information beforehand.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not specify that all confidential information must be expressly identified by the Disclosing Party. The agreement defines 'Evaluation Material' but does not require the Disclosing Party to explicitly identify all confidential information beforehand."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2191,
+    2620
+   ]
+  ],
+  "seconds": 22.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the receiving party can disclose the fact that discussions between the parties are taking place concerning the Transaction. Section 2 states that the receiving party will not disclose the fact that discussions between the parties are taking place, but the statement in question is about the fact that the Agreement was agreed or negotiated, which is not covered by the contract's terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the receiving party can disclose the fact that discussions between the parties are taking place concerning the Transaction. Section 2 states that the receiving party will not disclose the fact that discussions between the parties are taking place, but the statement in question is about the fact that the Agreement was agreed or negotiated, which is not covered by the contract's terms."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 15.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses reverse engineering of objects embodying confidential information. The statement about reverse engineering is not covered by the provided contract text.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses reverse engineering of objects embodying confidential information. The statement about reverse engineering is not covered by the provided contract text."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1475,
+    1540
+   ],
+   [
+    2020,
+    2118
+   ],
+   [
+    4336,
+    4633
+   ]
+  ],
+  "seconds": 30.6,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"5. Independent Development. Nothing in this Agreement shall be construed to limit or preclude either party from developing, using, marketing, licensing, and/or selling any independently developed software, technology or other materials similar or related to the Evaluation Material without otherwise violating this Agreement.\"\n  ],\n  \"rationale\": \"The contract explicitly states that neither party is limited from developing, using, marketing, licensing, or selling independently developed software, technology, or materials similar or related to the Evaluation Material, as long as it doesn't violate the Agreement. This directly supports the statement that the Receiving Party may independently develop information similar to Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "5. Independent Development. Nothing in this Agreement shall be construed to limit or preclude either party from developing, using, marketing, licensing, and/or selling any independently developed software, technology or other materials similar or related to the Evaluation Material without otherwise violating this Agreement."
+   ],
+   "rationale": "The contract explicitly states that neither party is limited from developing, using, marketing, licensing, or selling independently developed software, technology, or materials similar or related to the Evaluation Material, as long as it doesn't violate the Agreement. This directly supports the statement that the Receiving Party may independently develop information similar to Confidential Information."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1475,
+    1540
+   ],
+   [
+    1628,
+    1925
+   ]
+  ],
+  "seconds": 35.8,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines what constitutes 'Evaluation Material' and specifies that it does not include information that is publicly known, obtained from a third party without confidentiality obligations, etc. However, the statement about the receiving party acquiring similar information from a third party is not directly addressed in the contract's clauses. The contract focuses on the obligations when information is disclosed by the disclosing party, but it does not explicitly state whether the receiving party can acquire similar information from a third party. The relevant clause (1) states that Evaluation Material does not include information that is available from a source other than the disclosing party, but this does not directly address the scenario where the receiving party acquires similar information from a third party. The statement is not explicitly covered by the contract's terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract defines what constitutes 'Evaluation Material' and specifies that it does not include information that is publicly known, obtained from a third party without confidentiality obligations, etc. However, the statement about the receiving party acquiring similar information from a third party is not directly addressed in the contract's clauses. The contract focuses on the obligations when information is disclosed by the disclosing party, but it does not explicitly state whether the receiving party can acquire similar information from a third party. The relevant clause (1) states that Evaluation Material does not include information that is available from a source other than the disclosing party, but this does not directly address the scenario where the receiving party acquires similar information from a third party. The statement is not explicitly covered by the contract's terms."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 32.2,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Each party agrees that, without the prior written consent of the other party, neither it nor its Representatives will disclose to any other person any of the other party\u2019s Evaluation Material, the fact that discussions between the parties are taking place concerning the Transaction, or any terms or other facts relating to the Transaction and will use such Evaluation Materials only for the purpose of evaluating a Transaction.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the receiving party must not disclose the Evaluation Material without prior written consent and must use it only for evaluating the Transaction. This implies that the receiving party does not gain any right to the Confidential Information beyond the limited purpose of evaluating the Transaction.\"\n  }",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Each party agrees that, without the prior written consent of the other party, neither it nor its Representatives will disclose to any other person any of the other party\u2019s Evaluation Material, the fact that discussions between the parties are taking place concerning the Transaction, or any terms or other facts relating to the Transaction and will use such Evaluation Materials only for the purpose of evaluating a Transaction."
+   ],
+   "rationale": "The contract explicitly states that the receiving party must not disclose the Evaluation Material without prior written consent and must use it only for evaluating the Transaction. This implies that the receiving party does not gain any right to the Confidential Information beyond the limited purpose of evaluating the Transaction."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    5739,
+    6210
+   ]
+  ],
+  "seconds": 37.0,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Promptly upon notice from either party that it does not wish to proceed with the Transaction, each party shall return to the other party or destroy all copies of the Evaluation Material (including all documents based thereon) in its possession or in the possession of its Representatives, except that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and solely to comply with applicable law, rule or regulation.\"\n  ],\n  \"rationale\": \"Section 7 of the contract explicitly states that upon termination of discussions (when a party notifies the other it doesn't wish to proceed), the receiving party must return or destroy all copies of the Evaluation Material, with a limited exception for outside counsel. This directly supports the statement that the receiving party shall destroy or return confidential information upon termination of the agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Promptly upon notice from either party that it does not wish to proceed with the Transaction, each party shall return to the other party or destroy all copies of the Evaluation Material (including all documents based thereon) in its possession or in the possession of its Representatives, except that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and solely to comply with applicable law, rule or regulation."
+   ],
+   "rationale": "Section 7 of the contract explicitly states that upon termination of discussions (when a party notifies the other it doesn't wish to proceed), the receiving party must return or destroy all copies of the Evaluation Material, with a limited exception for outside counsel. This directly supports the statement that the receiving party shall destroy or return confidential information upon termination of the agreement."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 21.3,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Each party agrees to use reasonable measures to protect against the loss, theft or unauthorized use of the Evaluation Materials.\"\n  ],\n  \"rationale\": \"The contract states that each party must use reasonable measures to protect against unauthorized use of Evaluation Materials, which implies that the receiving party may create copies of confidential information under certain circumstances as part of their reasonable security measures.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Each party agrees to use reasonable measures to protect against the loss, theft or unauthorized use of the Evaluation Materials."
+   ],
+   "rationale": "The contract states that each party must use reasonable measures to protect against unauthorized use of Evaluation Materials, which implies that the receiving party may create copies of confidential information under certain circumstances as part of their reasonable security measures."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 19.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that specifically addresses the receiving party's right or obligation to solicit the disclosing party's representatives. The contract focuses on confidentiality, use of Evaluation Material, residuals, independent development, and other related terms, but there is no mention of soliciting representatives.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that specifically addresses the receiving party's right or obligation to solicit the disclosing party's representatives. The contract focuses on confidentiality, use of Evaluation Material, residuals, independent development, and other related terms, but there is no mention of soliciting representatives."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    6210,
+    6479
+   ]
+  ],
+  "seconds": 45.0,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"7. Termination of Discussions. This Agreement and all rights and obligations hereunder shall terminate on the second anniversary of the Effective Date. Promptly upon notice from either party that it does not wish to proceed with the Transaction, each party shall return to the other party or destroy all copies of the Evaluation Material (including all documents based thereon) in its possession or in the possession of its Representatives, except that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and solely to comply with applicable law, rule or regulation. Notwithstanding the return or destruction of the Evaluation Material, each party and its Representatives will continue to be bound by its obligations of confidentiality and other obligations hereunder for a period ending on the second anniversary of the Effective Date.\"\n  ],\n  \"rationale\": \"Section 7 explicitly states that even after returning or destroying the Evaluation Material, the parties remain bound by confidentiality and other obligations for a period ending on the second anniversary of the Effective Date, which means some obligations survive termination of the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "7. Termination of Discussions. This Agreement and all rights and obligations hereunder shall terminate on the second anniversary of the Effective Date. Promptly upon notice from either party that it does not wish to proceed with the Transaction, each party shall return to the other party or destroy all copies of the Evaluation Material (including all documents based thereon) in its possession or in the possession of its Representatives, except that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and solely to comply with applicable law, rule or regulation. Notwithstanding the return or destruction of the Evaluation Material, each party and its Representatives will continue to be bound by its obligations of confidentiality and other obligations hereunder for a period ending on the second anniversary of the Effective Date."
+   ],
+   "rationale": "Section 7 explicitly states that even after returning or destroying the Evaluation Material, the parties remain bound by confidentiality and other obligations for a period ending on the second anniversary of the Effective Date, which means some obligations survive termination of the Agreement."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    455,
+    830
+   ],
+   [
+    2789,
+    2929
+   ]
+  ],
+  "seconds": 48.8,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The term \\\"Evaluation Material\\\" does not include information that (i) is or becomes a matter of public knowledge through no fault of the receiving party; (ii) is or becomes available to the receiving party from a source other than the disclosing party or any of its Representatives, provided that such source was not known or reasonably should be known by the receiving party to be bound by a duty of confidentiality with respect to such information; (iii) is disclosed by the disclosing party to a third party without a duty of confidentiality; (iv) is independently developed by the receiving party without use of the Evaluation Material; or (v) is disclosed under operation of law.\"\n  ],\n  \"rationale\": \"The contract defines \\\"Evaluation Material\\\" broadly to include non-public, confidential and proprietary information such as business prospects, financial condition, technology, customers, know-how, trade secrets, operations, assets, and liabilities. The statement claims that confidential information shall only include technical information, but the contract explicitly includes a wide range of information beyond technical information, such as business prospects, financial condition, customers, etc. The contract does not limit confidential information to technical information alone.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [
+    "The term \"Evaluation Material\" does not include information that (i) is or becomes a matter of public knowledge through no fault of the receiving party; (ii) is or becomes available to the receiving party from a source other than the disclosing party or any of its Representatives, provided that such source was not known or reasonably should be known by the receiving party to be bound by a duty of confidentiality with respect to such information; (iii) is disclosed by the disclosing party to a third party without a duty of confidentiality; (iv) is independently developed by the receiving party without use of the Evaluation Material; or (v) is disclosed under operation of law."
+   ],
+   "rationale": "The contract defines \"Evaluation Material\" broadly to include non-public, confidential and proprietary information such as business prospects, financial condition, technology, customers, know-how, trade secrets, operations, assets, and liabilities. The statement claims that confidential information shall only include technical information, but the contract explicitly includes a wide range of information beyond technical information, such as business prospects, financial condition, customers, etc. The contract does not limit confidential information to technical information alone."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    5739,
+    6210
+   ]
+  ],
+  "seconds": 33.0,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Promptly upon notice from either party that it does not wish to proceed with the Transaction, each party shall return to the other party or destroy all copies of the Evaluation Material (including all documents based thereon) in its possession or in the possession of its Representatives, except that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and solely to comply with applicable law, rule or regulation.\"\n  ],\n  \"rationale\": \"The contract explicitly states that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and to comply with law, which means the receiving party can retain some confidential information even after returning or destroying other copies.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Promptly upon notice from either party that it does not wish to proceed with the Transaction, each party shall return to the other party or destroy all copies of the Evaluation Material (including all documents based thereon) in its possession or in the possession of its Representatives, except that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and solely to comply with applicable law, rule or regulation."
+   ],
+   "rationale": "The contract explicitly states that outside counsel to the receiving party may retain one copy of the Evaluation Material for archival purposes and to comply with law, which means the receiving party can retain some confidential information even after returning or destroying other copies."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    455,
+    830
+   ]
+  ],
+  "seconds": 33.2,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The term \\\"Evaluation Material\\\" also includes notes, analyses, compilations, studies, plans, interpretations or other documents prepared by the receiving party or its Representatives which contain or are based upon the Evaluation Material furnished to such party hereunder.\"\n  ],\n  \"rationale\": \"The contract defines 'Evaluation Material' to include information that is conveyed orally or in writing, as it states that the Evaluation Material includes 'notes, analyses, compilations, studies, plans, interpretations or other documents prepared by the receiving party or its Representatives which contain or are based upon the Evaluation Material furnished to such party hereunder.' This implies that verbally conveyed information (as part of the Evaluation Material) is included in the confidential information scope.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The term \"Evaluation Material\" also includes notes, analyses, compilations, studies, plans, interpretations or other documents prepared by the receiving party or its Representatives which contain or are based upon the Evaluation Material furnished to such party hereunder."
+   ],
+   "rationale": "The contract defines 'Evaluation Material' to include information that is conveyed orally or in writing, as it states that the Evaluation Material includes 'notes, analyses, compilations, studies, plans, interpretations or other documents prepared by the receiving party or its Representatives which contain or are based upon the Evaluation Material furnished to such party hereunder.' This implies that verbally conveyed information (as part of the Evaluation Material) is included in the confidential information scope."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    3350,
+    3502
+   ],
+   [
+    3502,
+    4135
+   ]
+  ],
+  "seconds": 31.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Each party agrees that, without the prior written consent of the other party, neither it nor its Representatives will disclose to any other person any of the other party\u2019s Evaluation Material, the fact that discussions between the parties are taking place concerning the Transaction, or any terms or other facts relating to the Transaction and will use such Evaluation Materials only for the purpose of evaluating a Transaction.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the receiving party will use the Evaluation Materials only for the purpose of evaluating the Transaction, which directly supports the statement that the receiving party shall not use any Confidential Information for any purpose other than the purposes stated in the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Each party agrees that, without the prior written consent of the other party, neither it nor its Representatives will disclose to any other person any of the other party\u2019s Evaluation Material, the fact that discussions between the parties are taking place concerning the Transaction, or any terms or other facts relating to the Transaction and will use such Evaluation Materials only for the purpose of evaluating a Transaction."
+   ],
+   "rationale": "The contract explicitly states that the receiving party will use the Evaluation Materials only for the purpose of evaluating the Transaction, which directly supports the statement that the receiving party shall not use any Confidential Information for any purpose other than the purposes stated in the Agreement."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 49.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.95,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state that the receiving party may share confidential information with its employees. The agreement focuses on the receiving party's obligations regarding the Evaluation Material, including that it must use reasonable measures to protect against loss, theft, or unauthorized use. However, the specific permission for sharing with employees is not addressed in the provided clauses. The contract mentions that the receiving party must notify the disclosing party of any request for PII (Personal Identifiable Information) and that it must use reasonable measures to protect the information, but it does not grant the receiving party the right to share confidential information with its employees. The term 'Representatives' in the contract includes 'directors, officers, employees, agents or advisors,' which implies that employees are covered under the definition of Representatives, but the contract does not explicitly state that the receiving party may share the confidential information with its employees. Instead, it states that the receiving party must treat the Evaluation Material as confidential and not disclose it to any other person without prior written consent. Therefore, the statement that the receiving party may share some confidential information with some of its employees is not directly supported by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.95,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state that the receiving party may share confidential information with its employees. The agreement focuses on the receiving party's obligations regarding the Evaluation Material, including that it must use reasonable measures to protect against loss, theft, or unauthorized use. However, the specific permission for sharing with employees is not addressed in the provided clauses. The contract mentions that the receiving party must notify the disclosing party of any request for PII (Personal Identifiable Information) and that it must use reasonable measures to protect the information, but it does not grant the receiving party the right to share confidential information with its employees. The term 'Representatives' in the contract includes 'directors, officers, employees, agents or advisors,' which implies that employees are covered under the definition of Representatives, but the contract does not explicitly state that the receiving party may share the confidential information with its employees. Instead, it states that the receiving party must treat the Evaluation Material as confidential and not disclose it to any other person without prior written consent. Therefore, the statement that the receiving party may share some confidential information with some of its employees is not directly supported by the contract."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 29.6,
+  "raw": "{\n  \"verdict\": \"contradiction\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Each party agrees that, without the prior written consent of the other party, neither it nor its Representatives will disclose to any other person any of the other party\u2019s Evaluation Material, the fact that discussions between the parties are taking place concerning the Transaction, or any terms or other facts relating to the Transaction\"\n  ],\n  \"rationale\": \"The contract explicitly states that the receiving party cannot disclose Evaluation Material to any other person without prior written consent from the disclosing party. This directly contradicts the statement that the receiving party may share some Confidential Information with third parties like consultants, agents, and professional advisors.\"\n}",
+  "parsed": true,
+  "verdict": "Contradiction",
+  "draft": {
+   "verdict": "contradiction",
+   "confidence": 0.95,
+   "quotes": [
+    "Each party agrees that, without the prior written consent of the other party, neither it nor its Representatives will disclose to any other person any of the other party\u2019s Evaluation Material, the fact that discussions between the parties are taking place concerning the Transaction, or any terms or other facts relating to the Transaction"
+   ],
+   "rationale": "The contract explicitly states that the receiving party cannot disclose Evaluation Material to any other person without prior written consent from the disclosing party. This directly contradicts the statement that the receiving party may share some Confidential Information with third parties like consultants, agents, and professional advisors."
+  }
+ },
+ {
+  "doc": 540,
+  "doc_index": 105,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "plain",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    4658,
+    5206
+   ]
+  ],
+  "seconds": 36.6,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"In the event that a party or its Representatives is required by Law, rule or stock exchange regulation to disclose any of the other party\u2019s Evaluation Material or the fact that discussions between the parties are taking place concerning the Transaction, the party required to make such disclosure shall, to the extent practicable, provide the other party with prior written notice of any such requirement so that the other party may seek a protective order or other appropriate remedy and/or waive compliance with the provisions of this Agreement.\"\n  ],\n  \"rationale\": \"The contract specifies that if a party is required by law, rule, or stock exchange regulation to disclose Evaluation Material, they must provide prior written notice to the other party. This directly supports the statement that the receiving party shall notify the disclosing party in such cases.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "In the event that a party or its Representatives is required by Law, rule or stock exchange regulation to disclose any of the other party\u2019s Evaluation Material or the fact that discussions between the parties are taking place concerning the Transaction, the party required to make such disclosure shall, to the extent practicable, provide the other party with prior written notice of any such requirement so that the other party may seek a protective order or other appropriate remedy and/or waive compliance with the provisions of this Agreement."
+   ],
+   "rationale": "The contract specifies that if a party is required by law, rule, or stock exchange regulation to disclose Evaluation Material, they must provide prior written notice to the other party. This directly supports the statement that the receiving party shall notify the disclosing party in such cases."
+  }
+ }
+]
