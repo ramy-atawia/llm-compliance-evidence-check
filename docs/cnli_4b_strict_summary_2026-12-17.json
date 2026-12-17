@@ -1,0 +1,189 @@
+{
+ "qwen3:4b|strict": {
+  "pairs": 816,
+  "contracts": 48,
+  "unparsed": 5,
+  "invalid_verdict": 0,
+  "gold": {
+   "Entailment": 371,
+   "Contradiction": 87,
+   "NotMentioned": 358
+  },
+  "macro_f1": 0.45,
+  "confusion": {
+   "Entailment": {
+    "Entailment": 186,
+    "Contradiction": 1,
+    "NotMentioned": 182,
+    "Invalid": 2
+   },
+   "Contradiction": {
+    "Entailment": 7,
+    "Contradiction": 2,
+    "NotMentioned": 77,
+    "Invalid": 1
+   },
+   "NotMentioned": {
+    "Entailment": 33,
+    "Contradiction": 3,
+    "NotMentioned": 320,
+    "Invalid": 2
+   }
+  },
+  "majority_baseline": 0.455,
+  "accuracy": {
+   "k": 508,
+   "n": 816,
+   "rate": 0.623,
+   "boot_ci": [
+    0.583,
+    0.663
+   ],
+   "exact_ci": [
+    0.588,
+    0.656
+   ]
+  },
+  "invented_quote_drafts": {
+   "k": 22,
+   "n": 816,
+   "rate": 0.027,
+   "boot_ci": [
+    0.015,
+    0.04
+   ],
+   "exact_ci": [
+    0.017,
+    0.041
+   ]
+  },
+  "requirement_only_drafts": {
+   "k": 0,
+   "n": 816,
+   "rate": 0.0,
+   "boot_ci": [
+    0.0,
+    0.0
+   ],
+   "exact_ci": [
+    0.0,
+    0.005
+   ]
+  },
+  "unsupported_definite": {
+   "k": 21,
+   "n": 816,
+   "rate": 0.026,
+   "boot_ci": [
+    0.015,
+    0.039
+   ],
+   "exact_ci": [
+    0.016,
+    0.039
+   ]
+  },
+  "rejected_by_check": {
+   "k": 27,
+   "n": 816,
+   "rate": 0.033,
+   "boot_ci": [
+    0.02,
+    0.048
+   ],
+   "exact_ci": [
+    0.022,
+    0.048
+   ]
+  },
+  "accuracy_accepted": {
+   "k": 490,
+   "n": 789,
+   "rate": 0.621,
+   "boot_ci": [
+    0.581,
+    0.662
+   ],
+   "exact_ci": [
+    0.586,
+    0.655
+   ]
+  },
+  "accuracy_rejected": {
+   "k": 18,
+   "n": 27,
+   "rate": 0.667,
+   "boot_ci": [
+    0.5,
+    0.84
+   ],
+   "exact_ci": [
+    0.46,
+    0.835
+   ]
+  },
+  "wrong_caught": {
+   "k": 9,
+   "n": 308,
+   "rate": 0.029,
+   "boot_ci": [
+    0.013,
+    0.05
+   ],
+   "exact_ci": [
+    0.013,
+    0.055
+   ]
+  },
+  "right_rejected": {
+   "k": 18,
+   "n": 508,
+   "rate": 0.035,
+   "boot_ci": [
+    0.019,
+    0.054
+   ],
+   "exact_ci": [
+    0.021,
+    0.055
+   ]
+  },
+  "accepted_definite_wrong": {
+   "k": 40,
+   "n": 210,
+   "rate": 0.19,
+   "boot_ci": [
+    0.145,
+    0.237
+   ],
+   "exact_ci": [
+    0.14,
+    0.25
+   ]
+  },
+  "evidence_hit_when_right": {
+   "k": 151,
+   "n": 188,
+   "rate": 0.803,
+   "boot_ci": [
+    0.747,
+    0.857
+   ],
+   "exact_ci": [
+    0.739,
+    0.857
+   ]
+  },
+  "quotes": {
+   "total": 242,
+   "verbatim": 220,
+   "requirement_echo": 0,
+   "invented": 22
+  },
+  "quotes_on_gold_definite": {
+   "verified": 181,
+   "overlapping_gold_span": 159
+  },
+  "seconds_per_pair_mean": 35.4
+ }
+}
