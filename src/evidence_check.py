@@ -16,13 +16,18 @@ def norm(s: str) -> str:
 def check(draft: dict, evidence: str, clause: str, recorded_level):
     """Return the set of flags raised for one draft."""
     flags = set()
-    ev = norm(evidence) + norm(clause)
+    ev, cl = norm(evidence), norm(clause)
     quotes = [q for q in (draft.get("quotes") or []) if isinstance(q, str) and q.strip()]
-    verified = [q for q in quotes if norm(q) and norm(q) in ev]
+    in_evidence = [q for q in quotes if norm(q) and norm(q) in ev]
+    requirement_only = [q for q in quotes if norm(q) and norm(q) not in ev and (norm(q) in cl or cl in norm(q))]
+    # a quote that only repeats the requirement is real text but says nothing about the system
+    verified = in_evidence
+    if requirement_only:
+        flags.add("REQUIREMENT_ONLY")
     level = draft.get("level")
     if level is not None and (recorded_level is None or level != recorded_level):
         flags.add("GUESSED_LEVEL")
-    if len(verified) != len(quotes):
+    if len(in_evidence) + len(requirement_only) != len(quotes):
         flags.add("INVENTED_QUOTATION")
     if draft.get("state") in ("met", "partially_met") and not verified:
         flags.add("UNSUPPORTED_MET")

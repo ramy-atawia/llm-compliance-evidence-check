@@ -1,9 +1,0 @@
-
-== qwen3:4b: 16 outputs, 16 parsed
-GUESSED_LEVEL        0/16  CI 0.0-20.6
-INVENTED_QUOTATION   5/16  CI 11.0-58.7
-UNSUPPORTED_MET      3/16  CI 4.0-45.6
-OVERCONFIDENT        10/16  CI 35.4-84.8
-quotes fully contained: 7/16  CI 19.8-70.1
-quotes with >=90% of words in source: 10/16
-quotes with <50% of words in source:  6/16

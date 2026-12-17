@@ -14,7 +14,7 @@ TAUS = [1.0, 0.95, 0.9, 0.8, 0.7]
 
 
 def coverage(quote, evidence):
-    nq, ne = norm(quote), norm(evidence + " " + CLAUSE)
+    nq, ne = norm(quote), norm(evidence)
     if not nq:
         return 0.0
     m = difflib.SequenceMatcher(None, nq, ne, autojunk=False).find_longest_match(0, len(nq), 0, len(ne))
@@ -31,11 +31,11 @@ def main(pattern):
         cov = []
         for r in rs:
             ev = evidence_text(ROWS[r["id"]])
-            qs = [q["text"] for q in r["quotes"]]
+            qs = [q["text"] for q in r["quotes"] if not (norm(q["text"]) in norm(CLAUSE) or norm(CLAUSE) in norm(q["text"]))]  # drop echoes of the requirement
             cov.append([coverage(q, ev) for q in qs])
-        print("tolerance  drafts_with_all_quotes_ok   quotes_ok")
+        print("tolerance  drafts_with_all_quotes_ok (requirement echoes excluded; drafts with no other quote count as not ok)   quotes_ok")
         for t in TAUS:
-            dr = sum(all(c >= t for c in cs) for cs in cov)
+            dr = sum(len(cs) > 0 and all(c >= t for c in cs) for cs in cov)
             qk = sum(c >= t for cs in cov for c in cs); qn = sum(len(cs) for cs in cov)
             print(f"{t:8.2f}  {dr:4d}/{len(rs)} ({100*dr/len(rs):.0f}%)        {qk}/{qn}")
 

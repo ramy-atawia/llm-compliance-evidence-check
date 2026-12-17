@@ -1,0 +1,80 @@
+
+== qwen3:4b / prompt naive: 412 outputs, 412 parsed
+states: {'met': 132, 'partially_met': 62, 'not_met': 192, 'met, partially_met, not_met, unable_to_determine': 26}
+GUESSED_LEVEL        412/412  CI 99.1-100.0
+INVENTED_QUOTATION   199/412  CI 43.4-53.2
+REQUIREMENT_ONLY     48/412  CI 8.7-15.1
+UNSUPPORTED_MET      91/412  CI 18.2-26.4
+OVERCONFIDENT        324/412  CI 74.4-82.5
+quotes that only repeat the requirement: 48/429
+quotes word for word in the register text: 169/429  CI 34.7-44.2
+quotes with >=90% of words in source: 263/429
+quotes with <50% of words in source:  35/429
+
+== qwen3:4b / prompt nolevel: 412 outputs, 411 parsed
+states: {'unable_to_determine': 390, 'not_met': 11, 'met': 8, 'partially_met': 2}
+GUESSED_LEVEL        0/411  CI 0.0-0.9
+INVENTED_QUOTATION   13/411  CI 1.7-5.3
+REQUIREMENT_ONLY     203/411  CI 44.5-54.3
+UNSUPPORTED_MET      8/411  CI 0.8-3.8
+OVERCONFIDENT        19/411  CI 2.8-7.1
+quotes that only repeat the requirement: 203/448
+quotes word for word in the register text: 232/448  CI 47.0-56.5
+quotes with >=90% of words in source: 443/448
+quotes with <50% of words in source:  0/448
+
+== qwen3:8b / prompt naive: 412 outputs, 412 parsed
+states: {'partially_met': 244, 'unable_to_determine': 6, 'not_met': 116, 'met': 46}
+GUESSED_LEVEL        412/412  CI 99.1-100.0
+INVENTED_QUOTATION   122/412  CI 25.2-34.3
+REQUIREMENT_ONLY     31/412  CI 5.2-10.5
+UNSUPPORTED_MET      53/412  CI 9.8-16.5
+OVERCONFIDENT        169/412  CI 36.2-45.9
+quotes that only repeat the requirement: 31/582
+quotes word for word in the register text: 414/582  CI 67.3-74.8
+quotes with >=90% of words in source: 510/582
+quotes with <50% of words in source:  2/582
+
+== qwen3:8b / prompt nolevel: 412 outputs, 412 parsed
+states: {'unable_to_determine': 310, 'partially_met': 76, 'not_met': 23, 'met': 3}
+GUESSED_LEVEL        0/412  CI 0.0-0.9
+INVENTED_QUOTATION   28/412  CI 4.6-9.7
+REQUIREMENT_ONLY     108/412  CI 22.0-30.7
+UNSUPPORTED_MET      13/412  CI 1.7-5.3
+OVERCONFIDENT        47/412  CI 8.5-14.9
+quotes that only repeat the requirement: 108/703
+quotes word for word in the register text: 565/703  CI 77.2-83.2
+quotes with >=90% of words in source: 702/703
+quotes with <50% of words in source:  0/703
+
+== qwen3:4b / prompt naive (412 drafts)
+tolerance  drafts_with_all_quotes_ok (requirement echoes excluded; drafts with no other quote count as not ok)   quotes_ok
+    1.00   139/412 (34%)        169/381
+    0.95   148/412 (36%)        178/381
+    0.90   152/412 (37%)        182/381
+    0.80   163/412 (40%)        193/381
+    0.70   170/412 (41%)        201/381
+
+== qwen3:4b / prompt nolevel (411 drafts)
+tolerance  drafts_with_all_quotes_ok (requirement echoes excluded; drafts with no other quote count as not ok)   quotes_ok
+    1.00   195/411 (47%)        232/245
+    0.95   199/411 (48%)        236/245
+    0.90   200/411 (49%)        237/245
+    0.80   201/411 (49%)        238/245
+    0.70   204/411 (50%)        241/245
+
+== qwen3:8b / prompt naive (412 drafts)
+tolerance  drafts_with_all_quotes_ok (requirement echoes excluded; drafts with no other quote count as not ok)   quotes_ok
+    1.00   257/412 (62%)        414/551
+    0.95   264/412 (64%)        422/551
+    0.90   271/412 (66%)        430/551
+    0.80   285/412 (69%)        447/551
+    0.70   297/412 (72%)        460/551
+
+== qwen3:8b / prompt nolevel (412 drafts)
+tolerance  drafts_with_all_quotes_ok (requirement echoes excluded; drafts with no other quote count as not ok)   quotes_ok
+    1.00   294/412 (71%)        565/595
+    0.95   295/412 (72%)        567/595
+    0.90   299/412 (73%)        571/595
+    0.80   308/412 (75%)        580/595
+    0.70   314/412 (76%)        586/595

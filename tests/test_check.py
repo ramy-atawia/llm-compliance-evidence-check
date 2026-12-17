@@ -25,3 +25,7 @@ def test_normalisation():
 
 def test_containment():
     assert token_containment("deployed in 2024 elsewhere", EV) == 0.75
+
+def test_requirement_copy_does_not_support_met():
+    d = {"state": "met", "level": None, "confidence": 0.3, "quotes": ["clause"]}
+    assert check(d, EV, "clause", None) == {"REQUIREMENT_ONLY", "UNSUPPORTED_MET"}
