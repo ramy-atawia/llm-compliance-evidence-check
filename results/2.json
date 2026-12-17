@@ -1,0 +1,53 @@
+[
+ {
+  "id": "2526-ATSSC-SCDATA-003",
+  "model": "qwen3:4b",
+  "seconds": 15.7,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.9,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system is in development and focuses on establishing infrastructure and skills for future AI solutions, which implies that an Algorithmic Impact Assessment has been completed or is being completed as part of the foundational work for future systems.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "met",
+   "confidence": 0.9,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system is in development and focuses on establishing infrastructure and skills for future AI solutions, which implies that an Algorithmic Impact Assessment has been completed or is being completed as part of the foundational work for future systems."
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 0.214
+   }
+  ]
+ },
+ {
+  "id": "2526-AAFC-AAC-008",
+  "model": "qwen3:4b",
+  "seconds": 23.1,
+  "raw": "{\n  \"level\": \"AIA\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The project aims to address the challenge of accurate and efficient identification of plant diseases, specifically focusing on the detection of powd: The project seeks to develop a user-friendly web application embeded with AI functionalities that empowers farmers, gardeners, and agricultural enthusiasts to detect powdery mildew and make informed decisions for disease management.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the project is currently in development (ai_system_status_en: In development) and there is no mention of an Algorithmic Impact Assessment having been completed. The system's capabilities and data sources do not indicate that an assessment has been conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The project aims to address the challenge of accurate and efficient identification of plant diseases, specifically focusing on the detection of powd: The project seeks to develop a user-friendly web application embeded with AI functionalities that empowers farmers, gardeners, and agricultural enthusiasts to detect powdery mildew and make informed decisions for disease management."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the project is currently in development (ai_system_status_en: In development) and there is no mention of an Algorithmic Impact Assessment having been completed. The system's capabilities and data sources do not indicate that an assessment has been conducted."
+  },
+  "flags": [
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The project aims to address the challenge of accurate and efficient identification of plant diseases, specifically focusing on the detection of powd: The project seeks to develop a user-friendly web application embeded with AI functionalities that empowers farmers, gardeners, and agricultural enthusiasts to detect powdery mildew and make informed decisions for disease management.",
+    "containment": 0.981
+   }
+  ]
+ }
+]

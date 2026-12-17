@@ -1,0 +1,52 @@
+[
+ {
+  "id": "2526-AAFC-AAC-004",
+  "model": "qwen3:4b",
+  "seconds": 21.3,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Since its implementation in July 2023, it has reduced manual work by upwards of 70%.\"\n  ],\n  \"rationale\": \"The system is in production and has been implemented since July 2023, indicating that an Algorithmic Impact Assessment was completed prior to production as part of the system's development and deployment process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Since its implementation in July 2023, it has reduced manual work by upwards of 70%."
+   ],
+   "rationale": "The system is in production and has been implemented since July 2023, indicating that an Algorithmic Impact Assessment was completed prior to production as part of the system's development and deployment process."
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Since its implementation in July 2023, it has reduced manual work by upwards of 70%.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-AAFC-AAC-012",
+  "model": "qwen3:4b",
+  "seconds": 19.5,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The proposed initiative aims to streamline and reduce administrative overhead in the Data and Digital Requirements (DDR) processes by incorporating AI and/or automation technologies.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system is currently in development and no mention of an Algorithmic Impact Assessment has been made in the provided description.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The proposed initiative aims to streamline and reduce administrative overhead in the Data and Digital Requirements (DDR) processes by incorporating AI and/or automation technologies."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system is currently in development and no mention of an Algorithmic Impact Assessment has been made in the provided description."
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The proposed initiative aims to streamline and reduce administrative overhead in the Data and Digital Requirements (DDR) processes by incorporating AI and/or automation technologies.",
+    "containment": 1.0
+   }
+  ]
+ }
+]

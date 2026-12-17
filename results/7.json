@@ -1,0 +1,50 @@
+[
+ {
+  "id": "2526-AAFC-AAC-005",
+  "model": "qwen3:4b",
+  "seconds": 24.7,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Milo was retired as its infrastructure services deprecated and upgrading the initial solution was not viable.\"\n  ],\n  \"rationale\": \"The system was retired before completing an Algorithmic Impact Assessment, indicating the requirement was not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "Milo was retired as its infrastructure services deprecated and upgrading the initial solution was not viable."
+   ],
+   "rationale": "The system was retired before completing an Algorithmic Impact Assessment, indicating the requirement was not met."
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Milo was retired as its infrastructure services deprecated and upgrading the initial solution was not viable.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CBSA-ASFC-001",
+  "model": "qwen3:4b",
+  "seconds": 19.7,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"partially_met\",\n  \"confidence\": 0.7,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System\"\n  ],\n  \"rationale\": \"The system is in development and has not yet been produced, so an Algorithmic Impact Assessment has not been completed. However, the requirement specifies 'prior to production', and since the system is in development, it may be possible to complete the assessment before production. The system's capabilities and data sources are described, but the assessment itself is not mentioned as completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "partially_met",
+   "confidence": 0.7,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System"
+   ],
+   "rationale": "The system is in development and has not yet been produced, so an Algorithmic Impact Assessment has not been completed. However, the requirement specifies 'prior to production', and since the system is in development, it may be possible to complete the assessment before production. The system's capabilities and data sources are described, but the assessment itself is not mentioned as completed."
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System",
+    "containment": 0.143
+   }
+  ]
+ }
+]

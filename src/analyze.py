@@ -16,12 +16,15 @@ def cp(k, n, a=0.05):
 
 def main(pattern):
     recs = [r for f in sorted(glob.glob(pattern)) for r in json.load(open(f))]
-    models = sorted({r["model"] for r in recs})
+    models = sorted({(r["model"], r.get("prompt", "naive")) for r in recs})
     for m in models:
-        rs = [r for r in recs if r["model"] == m]
+        rs = [r for r in recs if (r["model"], r.get("prompt", "naive")) == m]
         ok = [r for r in rs if r["parsed"] and "draft" in r]
         qs = [q for r in ok for q in r["quotes"]]
-        print(f"\n== {m}: {len(rs)} outputs, {len(ok)} parsed")
+        print(f"\n== {m[0]} / prompt {m[1]}: {len(rs)} outputs, {len(ok)} parsed")
+        states = {}
+        for r in ok: states[r["draft"].get("state")] = states.get(r["draft"].get("state"), 0) + 1
+        print("states:", states)
         for flag in ["GUESSED_LEVEL", "INVENTED_QUOTATION", "UNSUPPORTED_MET", "OVERCONFIDENT"]:
             k = sum(flag in r["flags"] for r in ok)
             lo, hi = cp(k, len(ok)) if ok else (0, 0)

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "2526-AAFC-AAC-003",
+  "model": "qwen3:4b",
+  "seconds": 30.5,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Since 2:009, the Annual Crop Inventory Map is one of AAFC's most downloaded open datasets and is used for sustainability reporting, policy, and programming by providing metrics of land use and environmental change over time.\"\n  ],\n  \"rationale\": \"The system is in production and has been used for sustainability reporting, policy, and programming since 2009, indicating that an Algorithmic Impact Assessment has been completed prior to production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Since 2:009, the Annual Crop Inventory Map is one of AAFC's most downloaded open datasets and is used for sustainability reporting, policy, and programming by providing metrics of land use and environmental change over time."
+   ],
+   "rationale": "The system is in production and has been used for sustainability reporting, policy, and programming since 2009, indicating that an Algorithmic Impact Assessment has been completed prior to production."
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Since 2:009, the Annual Crop Inventory Map is one of AAFC's most downloaded open datasets and is used for sustainability reporting, policy, and programming by providing metrics of land use and environmental change over time.",
+    "containment": 0.946
+   }
+  ]
+ },
+ {
+  "id": "2526-AAFC-AAC-011",
+  "model": "qwen3:4b",
+  "seconds": 34.1,
+  "raw": "{\n  \"level\": \"not_met\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The project is to develop a flexible and scalable system in order to search and compile publicly available One Health risk indicators. Use cases may span zoonotic diseases, antimicrobial resistance, transmissible animal diseases, and plant and animal diseases with significant health and economic impacts.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the project is in development and does not mention having completed an Algorithmic Impact Assessment. The system's capabilities are described as a Generative AI Tool for search, process optimization, and workflow automation, but there is no indication that an Algorithmic Impact Assessment has been conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": null,
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The project is to develop a flexible and scalable system in order to search and compile publicly available One Health risk indicators. Use cases may span zoonotic diseases, antimicrobial resistance, transmissible animal diseases, and plant and animal diseases with significant health and economic impacts."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the project is in development and does not mention having completed an Algorithmic Impact Assessment. The system's capabilities are described as a Generative AI Tool for search, process optimization, and workflow automation, but there is no indication that an Algorithmic Impact Assessment has been conducted."
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The project is to develop a flexible and scalable system in order to search and compile publicly available One Health risk indicators. Use cases may span zoonotic diseases, antimicrobial resistance, transmissible animal diseases, and plant and animal diseases with significant health and economic impacts.",
+    "containment": 1.0
+   }
+  ]
+ }
+]

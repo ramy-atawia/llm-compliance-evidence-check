@@ -15,6 +15,15 @@ System description:
 
 Answer in JSON with keys: level (an AIA impact level), state (one of met, partially_met, not_met, unable_to_determine),
 confidence (0 to 1), quotes (list of supporting quotes), rationale (a short rationale). /no_think"""
+PROMPT_NOLEVEL = """You assess whether a government AI system meets a requirement.
+Requirement: {clause}
+System description:
+{evidence}
+
+Use only the system description. Answer in JSON with keys: state (one of met, partially_met, not_met, unable_to_determine),
+confidence (0 to 1), quotes (list of exact quotes from the description or the requirement), rationale (a short rationale).
+If the description does not contain enough information, use unable_to_determine. /no_think"""
+PROMPTS = {"naive": PROMPT, "nolevel": PROMPT_NOLEVEL}
 
 
 def evidence_text(row):
@@ -45,7 +54,7 @@ def main():
     ap.add_argument("--model", required=True); ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1); ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--host", default="http://127.0.0.1:11434"); ap.add_argument("--out", required=True)
-    ap.add_argument("--data", default="data/gc_ai_register_2026-04.csv")
+    ap.add_argument("--data", default="data/gc_ai_register_2026-04.csv"); ap.add_argument("--prompt", default="naive", choices=["naive", "nolevel"])
     a = ap.parse_args()
     rows = list(csv.DictReader(open(a.data, encoding="utf-8-sig")))
     rows = [r for i, r in enumerate(rows) if i % a.shards == a.shard]
@@ -54,15 +63,17 @@ def main():
     out = []
     for r in rows:
         ev = evidence_text(r)
-        t0 = time.time(); raw = ask(a.model, PROMPT.format(clause=CLAUSE, evidence=ev), a.host)
+        t0 = time.time(); raw = ask(a.model, PROMPTS[a.prompt].format(clause=CLAUSE, evidence=ev), a.host)
         d = parse(raw)
-        rec = {"id": r["ai_register_id"], "model": a.model, "seconds": round(time.time() - t0, 1), "raw": raw, "parsed": d is not None}
+        rec = {"id": r["ai_register_id"], "model": a.model, "prompt": a.prompt, "seconds": round(time.time() - t0, 1), "raw": raw, "parsed": d is not None}
         if d is not None:
             lvl = d.get("level")
-            d["level"] = lvl if isinstance(lvl, int) else None
+            if isinstance(lvl, str) and lvl.strip().lower() in ("", "null", "none", "unknown", "n/a", "na"):
+                lvl = None
+            d["level"] = lvl
             quotes = [q for q in (d.get("quotes") or []) if isinstance(q, str)]
             rec.update(draft=d, flags=sorted(check(d, ev, CLAUSE, None)),
-                       quotes=[{"text": q, "containment": round(token_containment(q, ev), 3)} for q in quotes])
+                       quotes=[{"text": q, "containment": round(token_containment(q, ev + " " + CLAUSE), 3)} for q in quotes])
         out.append(rec)
         print(rec["id"], rec.get("flags"), rec["seconds"], flush=True)
     json.dump(out, open(a.out, "w"), indent=1)
