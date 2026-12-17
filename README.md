@@ -16,3 +16,10 @@ Notes
 - The impact level of most register entries is not recorded, so the "guessed level" flag fires whenever a model gives one.
 - Code licence: not yet chosen (all rights reserved until then).
 - Run `python3 -m pytest tests` for the unit tests of the check.
+
+## ContractNLI benchmark (second policy domain, human-labelled)
+
+`src/run_cnli.py` asks a local model to judge the 17 fixed hypotheses of ContractNLI (Koreeda and Manning, 2021,
+CC BY 4.0, https://stanfordnlp.github.io/contract-nli/) against each contract and keep its quotations.
+`src/score_cnli.py` scores the verdicts and quotes against the gold labels and gold evidence spans.
+The dataset is downloaded by the workflow (`cnli.yml`) from the authors' repository; it is not copied here.

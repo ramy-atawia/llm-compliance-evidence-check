@@ -1,0 +1,84 @@
+name: cnli
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Ollama model tag"
+        default: "qwen3:4b"
+      prompt:
+        description: "Prompt variant: plain or strict"
+        default: "plain"
+      docs:
+        description: "Contracts to sample from the test split (0 = all 123)"
+        default: "48"
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get ContractNLI (CC BY 4.0, Koreeda and Manning 2021)
+        run: |
+          git clone --depth 1 https://github.com/stanfordnlp/contract-nli "$RUNNER_TEMP/cnli-src"
+          mkdir -p "$RUNNER_TEMP/cnli" && unzip -q "$RUNNER_TEMP/cnli-src/resources/contract-nli.zip" -d "$RUNNER_TEMP/cnli"
+          ls "$RUNNER_TEMP/cnli/contract-nli"
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-${{ inputs.model }}
+      - name: Install Ollama
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zstd
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama --version
+      - name: Start server and pull model
+        run: |
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
+          ollama pull "${{ inputs.model }}"
+          mkdir -p results
+          ollama list | tee "results/model_${{ matrix.shard }}.txt"
+      - name: Run shard
+        run: |
+          python3 src/run_cnli.py --data "$RUNNER_TEMP/cnli/contract-nli/test.json" --model "${{ inputs.model }}" \
+            --prompt "${{ inputs.prompt }}" --docs ${{ inputs.docs }} --shard ${{ matrix.shard }} --shards 8 \
+            --out "results/${{ matrix.shard }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.shard }}
+          path: results/
+  summarize:
+    needs: run
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get ContractNLI
+        run: |
+          git clone --depth 1 https://github.com/stanfordnlp/contract-nli "$RUNNER_TEMP/cnli-src"
+          mkdir -p "$RUNNER_TEMP/cnli" && unzip -q "$RUNNER_TEMP/cnli-src/resources/contract-nli.zip" -d "$RUNNER_TEMP/cnli"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: results
+          merge-multiple: true
+      - name: Score
+        run: |
+          python3 src/score_cnli.py "results/[0-9]*.json" --data "$RUNNER_TEMP/cnli/contract-nli/test.json" --out summary.json | tee summary.txt
+          cat summary.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results to a branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "results-${{ github.run_id }}"
+          git add -f results summary.txt summary.json
+          git commit -m "ContractNLI results of run ${{ github.run_id }} (${{ inputs.model }}, ${{ inputs.prompt }})"
+          git push origin "results-${{ github.run_id }}"
