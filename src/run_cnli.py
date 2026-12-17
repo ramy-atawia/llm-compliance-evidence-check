@@ -94,11 +94,22 @@ def main():
             hyp = labels[key]["hypothesis"]
             gold = ann[key]
             t0 = time.time()
-            raw = ask(a.model, head + TAILS[a.prompt].format(hyp=hyp), a.host, a.num_ctx, a.num_predict)
-            d = parse(raw)
+            raw, err = "", None
+            for attempt in range(3):  # the local server sometimes answers 500; retry, then record the error
+                try:
+                    raw = ask(a.model, head + TAILS[a.prompt].format(hyp=hyp), a.host, a.num_ctx, a.num_predict)
+                    err = None
+                    break
+                except Exception as e:
+                    err = f"{type(e).__name__}: {e}"
+                    print("retry", doc["id"], key, err, flush=True)
+                    time.sleep(10)
+            d = parse(raw) if err is None else None
             rec = {"doc": doc["id"], "doc_index": i, "key": key, "model": a.model, "prompt": a.prompt,
                    "gold": gold["choice"], "gold_spans": [doc["spans"][s] for s in gold["spans"]],
                    "seconds": round(time.time() - t0, 1), "raw": raw, "parsed": d is not None}
+            if err:
+                rec["error"] = err
             if d is not None:
                 rec["verdict"] = norm_verdict(d.get("verdict"))
                 rec["draft"] = d

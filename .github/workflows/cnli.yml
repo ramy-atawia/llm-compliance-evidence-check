@@ -11,10 +11,14 @@ on:
       docs:
         description: "Contracts to sample from the test split (0 = all 123)"
         default: "48"
+      only_shard:
+        description: "Run only this shard (0-7) to repeat a failed one; empty = all"
+        default: ""
 permissions:
   contents: read
 jobs:
   run:
+    if: ${{ inputs.only_shard == '' || inputs.only_shard == format('{0}', matrix.shard) }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -51,11 +55,13 @@ jobs:
             --prompt "${{ inputs.prompt }}" --docs ${{ inputs.docs }} --shard ${{ matrix.shard }} --shards 8 \
             --out "results/${{ matrix.shard }}.json"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: results-${{ matrix.shard }}
           path: results/
   summarize:
     needs: run
+    if: always() && needs.run.result != 'cancelled'
     runs-on: ubuntu-latest
     permissions:
       contents: write
