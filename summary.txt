@@ -1,9 +1,10 @@
 
-== qwen3:4b: 16 outputs, 16 parsed
-GUESSED_LEVEL        0/16  CI 0.0-20.6
-INVENTED_QUOTATION   5/16  CI 11.0-58.7
-UNSUPPORTED_MET      3/16  CI 4.0-45.6
-OVERCONFIDENT        10/16  CI 35.4-84.8
-quotes fully contained: 7/16  CI 19.8-70.1
-quotes with >=90% of words in source: 10/16
-quotes with <50% of words in source:  6/16
+== qwen3:8b / prompt nolevel: 412 outputs, 412 parsed
+states: {'unable_to_determine': 310, 'partially_met': 76, 'not_met': 23, 'met': 3}
+GUESSED_LEVEL        0/412  CI 0.0-0.9
+INVENTED_QUOTATION   95/412  CI 19.1-27.4
+UNSUPPORTED_MET      2/412  CI 0.1-1.7
+OVERCONFIDENT        47/412  CI 8.5-14.9
+quotes fully contained: 613/703  CI 84.5-89.6
+quotes with >=90% of words in source: 702/703
+quotes with <50% of words in source:  0/703
