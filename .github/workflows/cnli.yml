@@ -11,14 +11,10 @@ on:
       docs:
         description: "Contracts to sample from the test split (0 = all 123)"
         default: "48"
-      only_shard:
-        description: "Run only this shard (0-7) to repeat a failed one; empty = all"
-        default: ""
 permissions:
   contents: read
 jobs:
   run:
-    if: ${{ inputs.only_shard == '' || inputs.only_shard == format('{0}', matrix.shard) }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
