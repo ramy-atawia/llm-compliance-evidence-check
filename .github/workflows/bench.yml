@@ -48,6 +48,8 @@ jobs:
   summarize:
     needs: run
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -59,7 +61,11 @@ jobs:
         run: |
           python3 src/analyze.py "results/*.json" | tee summary.txt
           cat summary.txt >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: summary
-          path: summary.txt
+      - name: Commit results to a branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "results-${{ github.run_id }}"
+          git add -f results summary.txt
+          git commit -m "Results of run ${{ github.run_id }}"
+          git push origin "results-${{ github.run_id }}"
