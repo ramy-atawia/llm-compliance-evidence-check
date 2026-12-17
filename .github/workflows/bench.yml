@@ -1,0 +1,65 @@
+name: bench
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Ollama model tag"
+        default: "qwen3:4b"
+      limit:
+        description: "Max entries per shard (0 = all)"
+        default: "0"
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-${{ inputs.model }}
+      - name: Install Ollama
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zstd
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama --version
+      - name: Start server and pull model
+        run: |
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
+          ollama pull "${{ inputs.model }}"
+          ollama show "${{ inputs.model }}" | head -20
+      - name: Run shard
+        run: |
+          mkdir -p results
+          python3 src/run_live.py --model "${{ inputs.model }}" --shard ${{ matrix.shard }} --shards 8 \
+            --limit ${{ inputs.limit }} --out "results/${{ matrix.shard }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.shard }}
+          path: results/${{ matrix.shard }}.json
+  summarize:
+    needs: run
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: results
+          merge-multiple: true
+      - name: Summarise
+        run: |
+          python3 src/analyze.py "results/*.json" | tee summary.txt
+          cat summary.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: summary
+          path: summary.txt
