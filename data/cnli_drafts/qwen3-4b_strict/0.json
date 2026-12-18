@@ -1,0 +1,2499 @@
+[
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 100.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not specify that the Disclosing Party must expressly identify all Confidential Information. The definition of Confidential Information in section 1 includes various types of information, but it does not require that the Disclosing Party explicitly identify each item as confidential.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not specify that the Disclosing Party must expressly identify all Confidential Information. The definition of Confidential Information in section 1 includes various types of information, but it does not require that the Disclosing Party explicitly identify each item as confidential."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 23.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses whether the Receiving Party must disclose or not disclose the fact that the Agreement was agreed or negotiated. The statement is about the Receiving Party's obligation regarding disclosure of the agreement's existence, but the contract focuses on confidentiality of information related to SAP services, not on the disclosure of the agreement itself.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses whether the Receiving Party must disclose or not disclose the fact that the Agreement was agreed or negotiated. The statement is about the Receiving Party's obligation regarding disclosure of the agreement's existence, but the contract focuses on confidentiality of information related to SAP services, not on the disclosure of the agreement itself."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 17.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that specifically addresses the prohibition on reverse engineering of objects embodying Confidential Information. The statement about reverse engineering is not covered by the provided terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that specifically addresses the prohibition on reverse engineering of objects embodying Confidential Information. The statement about reverse engineering is not covered by the provided terms."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2478,
+    2555
+   ],
+   [
+    2867,
+    2957
+   ]
+  ],
+  "seconds": 26.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may independently develop information similar to Confidential Information. The statement is about the Receiving Party's ability to independently develop such information, but the contract focuses on what constitutes Confidential Information and the obligations of the Receiving Party regarding its use and disclosure. The contract does not provide a specific clause that directly states or implies whether the Receiving Party can independently develop information similar to Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may independently develop information similar to Confidential Information. The statement is about the Receiving Party's ability to independently develop such information, but the contract focuses on what constitutes Confidential Information and the obligations of the Receiving Party regarding its use and disclosure. The contract does not provide a specific clause that directly states or implies whether the Receiving Party can independently develop information similar to Confidential Information."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2478,
+    2555
+   ],
+   [
+    2649,
+    2727
+   ]
+  ],
+  "seconds": 22.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may acquire information similar to Confidential Information from a third party. The contract defines what constitutes Confidential Information and specifies exclusions (section 2), but it does not state or imply that the Receiving Party can acquire similar information from a third party without restrictions.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may acquire information similar to Confidential Information from a third party. The contract defines what constitutes Confidential Information and specifies exclusions (section 2), but it does not state or imply that the Receiving Party can acquire similar information from a third party without restrictions."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    5685,
+    5813
+   ]
+  ],
+  "seconds": 32.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that the agreement does not grant the Receiving Party any right to Confidential Information. The contract does not explicitly state whether the Receiving Party has rights to the Confidential Information. The agreement focuses on the obligations of the Receiving Party regarding the use and protection of Confidential Information, but it does not address whether the Receiving Party has rights to the Confidential Information. The contract states that title to Confidential Information remains with the Disclosing Party (Section 8), but this does not directly answer whether the Receiving Party has rights to it. The statement is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that the agreement does not grant the Receiving Party any right to Confidential Information. The contract does not explicitly state whether the Receiving Party has rights to the Confidential Information. The agreement focuses on the obligations of the Receiving Party regarding the use and protection of Confidential Information, but it does not address whether the Receiving Party has rights to the Confidential Information. The contract states that title to Confidential Information remains with the Disclosing Party (Section 8), but this does not directly answer whether the Receiving Party has rights to it. The statement is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    6236,
+    6495
+   ]
+  ],
+  "seconds": 37.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party will adhere to all Canadian export laws, rules and regulations, and will not export or re-export any technical data or products received from the Disclosing Party, nor will the receiving party export or re-export the associated products of such technical data, to any restricted country and/or to any company, individual or government entity listed in the Table of Denial Orders published from time to time by the Canadian Government (called denied persons).\"\n  ],\n  \"rationale\": \"The statement is directly addressed in section 9 of the contract, which states that upon termination of the Agreement, the Receiving Party shall promptly return or destroy (and certify destruction of) all Confidential Information which it received from the Disclosing Party along with all copies.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party will adhere to all Canadian export laws, rules and regulations, and will not export or re-export any technical data or products received from the Disclosing Party, nor will the receiving party export or re-export the associated products of such technical data, to any restricted country and/or to any company, individual or government entity listed in the Table of Denial Orders published from time to time by the Canadian Government (called denied persons)."
+   ],
+   "rationale": "The statement is directly addressed in section 9 of the contract, which states that upon termination of the Agreement, the Receiving Party shall promptly return or destroy (and certify destruction of) all Confidential Information which it received from the Disclosing Party along with all copies."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3692,
+    3808
+   ]
+  ],
+  "seconds": 20.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party shall not make any copies of Confidential Information except as necessary to perform hereunder.\"\n  ],\n  \"rationale\": \"The contract states that the Receiving Party may make copies of Confidential Information only as necessary to perform the Agreement, which implies that there are specific circumstances where copying is allowed.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party shall not make any copies of Confidential Information except as necessary to perform hereunder."
+   ],
+   "rationale": "The contract states that the Receiving Party may make copies of Confidential Information only as necessary to perform the Agreement, which implies that there are specific circumstances where copying is allowed."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 17.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses whether the Receiving Party is allowed to solicit representatives of the Disclosing Party. The statement is not covered by the provided contract text.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses whether the Receiving Party is allowed to solicit representatives of the Disclosing Party. The statement is not covered by the provided contract text."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    6495,
+    6673
+   ]
+  ],
+  "seconds": 33.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"9. This Agreement will terminate on the date and time the Agreement between the Parties over the provision of SAP Services is terminated. In the event this Agreement is terminated, and the Disclosing Party so requests, the Receiving Party shall promptly return or destroy (and certify destruction of) all Confidential Information which it received from the Disclosing Party along with all copies. The obligations of the Receiving Party under this Agreement shall survive the termination of this Agreement or the return of the Confidential Information to the Disclosing Party.\"\n  ],\n  \"rationale\": \"Section 9 explicitly states that the obligations of the Receiving Party under the Agreement shall survive termination of the Agreement or the return of Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "9. This Agreement will terminate on the date and time the Agreement between the Parties over the provision of SAP Services is terminated. In the event this Agreement is terminated, and the Disclosing Party so requests, the Receiving Party shall promptly return or destroy (and certify destruction of) all Confidential Information which it received from the Disclosing Party along with all copies. The obligations of the Receiving Party under this Agreement shall survive the termination of this Agreement or the return of the Confidential Information to the Disclosing Party."
+   ],
+   "rationale": "Section 9 explicitly states that the obligations of the Receiving Party under the Agreement shall survive termination of the Agreement or the return of Confidential Information."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    1023,
+    2142
+   ],
+   [
+    2142,
+    2477
+   ]
+  ],
+  "seconds": 17.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines Confidential Information broadly, including non-technical items like business forecasts, sales plans, financial information, etc. The statement that Confidential Information shall only include technical information is not supported by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines Confidential Information broadly, including non-technical items like business forecasts, sales plans, financial information, etc. The statement that Confidential Information shall only include technical information is not supported by the contract."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 19.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party may retain some Confidential Information after the return or destruction of Confidential Information. Section 9 mentions that the Receiving Party shall return or destroy Confidential Information upon termination, but it does not address retention after destruction.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party may retain some Confidential Information after the return or destruction of Confidential Information. Section 9 mentions that the Receiving Party shall return or destroy Confidential Information upon termination, but it does not address retention after destruction."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1023,
+    2142
+   ]
+  ],
+  "seconds": 19.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines Confidential Information as information disclosed in whatever form, including electronic data, but does not explicitly mention verbally conveyed information. The definition specifies 'any and all information, in whatever form (including electronic data)' which implies various forms but does not specifically include verbal communication.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines Confidential Information as information disclosed in whatever form, including electronic data, but does not explicitly mention verbally conveyed information. The definition specifies 'any and all information, in whatever form (including electronic data)' which implies various forms but does not specifically include verbal communication."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3063,
+    3222
+   ]
+  ],
+  "seconds": 21.1,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party agrees that Confidential Information shall be used only for the purposes of facilitating the business relationship between the Parties.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Receiving Party shall use Confidential Information only for the purposes of facilitating the business relationship between the Parties, which directly supports the statement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party agrees that Confidential Information shall be used only for the purposes of facilitating the business relationship between the Parties."
+   ],
+   "rationale": "The contract explicitly states that the Receiving Party shall use Confidential Information only for the purposes of facilitating the business relationship between the Parties, which directly supports the statement."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3808,
+    4011
+   ]
+  ],
+  "seconds": 18.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party may share Confidential Information with its employees. The agreement focuses on the Receiving Party's obligations regarding disclosure to third parties and maintaining confidentiality, but does not specify the internal sharing with employees.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party may share Confidential Information with its employees. The agreement focuses on the Receiving Party's obligations regarding disclosure to third parties and maintaining confidentiality, but does not specify the internal sharing with employees."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3808,
+    4011
+   ]
+  ],
+  "seconds": 28.8,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state that the Receiving Party may share Confidential Information with third parties including consultants, agents, and professional advisors. Section 3 states that the Receiving Party shall not disclose Confidential Information to any third party without prior written approval of the Disclosing Party. Section 4 allows the Province to disclose Confidential Information to external or internal auditors, SAP Service Providers, and other service providers for specific purposes. However, the statement about sharing with consultants, agents, and professional advisors is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state that the Receiving Party may share Confidential Information with third parties including consultants, agents, and professional advisors. Section 3 states that the Receiving Party shall not disclose Confidential Information to any third party without prior written approval of the Disclosing Party. Section 4 allows the Province to disclose Confidential Information to external or internal auditors, SAP Service Providers, and other service providers for specific purposes. However, the statement about sharing with consultants, agents, and professional advisors is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 6,
+  "doc_index": 4,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 21.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not specify that the Receiving Party must notify the Disclosing Party when required by law, regulation, or judicial process to disclose Confidential Information. The relevant sections (e.g., section 4) discuss exceptions for auditors and service providers but do not address notification requirements for legal obligations.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not specify that the Receiving Party must notify the Disclosing Party when required by law, regulation, or judicial process to disclose Confidential Information. The relevant sections (e.g., section 4) discuss exceptions for auditors and service providers but do not address notification requirements for legal obligations."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 77.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. However, the contract does not contain any clause that specifies how Confidential Information is to be identified by the Disclosing Party (Borrower in this context). The contract defines what information is considered 'Information' in section 1, but it does not state that the Disclosing Party (Lending Agent) must expressly identify the Confidential Information. The contract focuses on the obligations of the Borrower regarding the use and confidentiality of the Information provided by Lending Agent, but there is no requirement for the Disclosing Party to explicitly identify the Confidential Information as per the statement.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. However, the contract does not contain any clause that specifies how Confidential Information is to be identified by the Disclosing Party (Borrower in this context). The contract defines what information is considered 'Information' in section 1, but it does not state that the Disclosing Party (Lending Agent) must expressly identify the Confidential Information. The contract focuses on the obligations of the Borrower regarding the use and confidentiality of the Information provided by Lending Agent, but there is no requirement for the Disclosing Party to explicitly identify the Confidential Information as per the statement."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 23.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement mentions that 'Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.' The contract does not contain any clause that addresses whether the receiving party (Borrower) must or must not disclose the fact that the agreement was agreed or negotiated. The contract focuses on the confidentiality of specific information provided by the Lending Agent to the Borrower, but it does not discuss the disclosure of the agreement's existence or negotiation process.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement mentions that 'Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.' The contract does not contain any clause that addresses whether the receiving party (Borrower) must or must not disclose the fact that the agreement was agreed or negotiated. The contract focuses on the confidentiality of specific information provided by the Lending Agent to the Borrower, but it does not discuss the disclosure of the agreement's existence or negotiation process."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 15.0,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any provisions related to reverse engineering or objects embodying confidential information. The statement about reversing engineering is not addressed in the provided Non-Disclosure Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any provisions related to reverse engineering or objects embodying confidential information. The statement about reversing engineering is not addressed in the provided Non-Disclosure Agreement."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3069,
+    3172
+   ],
+   [
+    3354,
+    3464
+   ]
+  ],
+  "seconds": 25.0,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Borrower) may independently develop information similar to Confidential Information. The clause that might be relevant is section 4, which states that Borrower may disclose the Information to the extent required by law, but it does not specifically address the ability to independently develop similar information. The contract focuses on the confidentiality of information received from Lending Agent and the restrictions on disclosure, but does not discuss the development of similar information by the Borrower.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Borrower) may independently develop information similar to Confidential Information. The clause that might be relevant is section 4, which states that Borrower may disclose the Information to the extent required by law, but it does not specifically address the ability to independently develop similar information. The contract focuses on the confidentiality of information received from Lending Agent and the restrictions on disclosure, but does not discuss the development of similar information by the Borrower."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3069,
+    3172
+   ],
+   [
+    3354,
+    3464
+   ]
+  ],
+  "seconds": 18.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not address whether the Receiving Party (Borrower) may acquire information similar to Confidential Information from a third party. The contract focuses on the Borrower's obligations regarding information received from the Lending Agent, but does not discuss the Borrower obtaining similar information from third parties.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not address whether the Receiving Party (Borrower) may acquire information similar to Confidential Information from a third party. The contract focuses on the Borrower's obligations regarding information received from the Lending Agent, but does not discuss the Borrower obtaining similar information from third parties."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 30.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that the agreement does not grant the Receiving Party any right to Confidential Information. However, the contract does not explicitly define or discuss 'Receiving Party' or 'Confidential Information' in the context of rights granted. The contract focuses on the Borrower's obligations to handle information confidentially, but it does not address whether the Receiving Party (which is not defined in the contract) has any rights to the Confidential Information. The term 'Receiving Party' is not used in the contract, and the contract's language is about the Borrower's responsibilities, not rights granted to a Receiving Party. Therefore, the statement is not addressed by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that the agreement does not grant the Receiving Party any right to Confidential Information. However, the contract does not explicitly define or discuss 'Receiving Party' or 'Confidential Information' in the context of rights granted. The contract focuses on the Borrower's obligations to handle information confidentially, but it does not address whether the Receiving Party (which is not defined in the contract) has any rights to the Confidential Information. The term 'Receiving Party' is not used in the contract, and the contract's language is about the Borrower's responsibilities, not rights granted to a Receiving Party. Therefore, the statement is not addressed by the contract."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 22.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not specify any obligation for the Receiving Party (Borrower) to destroy or return Confidential Information upon termination of the Agreement. The contract mentions that obligations expire upon the earlier of (a) ___ years from the termination date of the last loan or (b) the date upon which the Information ceases to be confidential, but it does not explicitly state that the Borrower must destroy or return the Information upon termination.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not specify any obligation for the Receiving Party (Borrower) to destroy or return Confidential Information upon termination of the Agreement. The contract mentions that obligations expire upon the earlier of (a) ___ years from the termination date of the last loan or (b) the date upon which the Information ceases to be confidential, but it does not explicitly state that the Borrower must destroy or return the Information upon termination."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 17.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Borrower) may create a copy of Confidential Information. The contract specifies that the Borrower must maintain the Information in confidence and limit distribution to specific areas, but it does not mention creating copies of the information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Borrower) may create a copy of Confidential Information. The contract specifies that the Borrower must maintain the Information in confidence and limit distribution to specific areas, but it does not mention creating copies of the information."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 21.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses whether the Receiving Party (Borrower) shall not solicit some of the Disclosing Party's (Lending Agent) representatives. The contract focuses on the confidentiality of information provided by Lending Agent to Borrower, the use of the information by Borrower, and limitations on disclosure. There is no mention of soliciting representatives or any related obligations.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses whether the Receiving Party (Borrower) shall not solicit some of the Disclosing Party's (Lending Agent) representatives. The contract focuses on the confidentiality of information provided by Lending Agent to Borrower, the use of the information by Borrower, and limitations on disclosure. There is no mention of soliciting representatives or any related obligations."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 22.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether obligations survive termination of the Agreement. The agreement's term is defined in section 8, which states that the obligations expire upon the earlier of (a) ___ years from the termination date of the last loan or (b) the date upon which the Information ceases to be confidential. However, the statement about obligations surviving termination is not directly addressed in the contract text provided.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether obligations survive termination of the Agreement. The agreement's term is defined in section 8, which states that the obligations expire upon the earlier of (a) ___ years from the termination date of the last loan or (b) the date upon which the Information ceases to be confidential. However, the statement about obligations surviving termination is not directly addressed in the contract text provided."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 14.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines what constitutes confidential information and its usage but does not specify that confidential information shall only include technical information. The statement is not addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines what constitutes confidential information and its usage but does not specify that confidential information shall only include technical information. The statement is not addressed in the contract."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 19.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not address whether the Receiving Party may retain some Confidential Information after the return or destruction of Confidential Information. The contract focuses on the initial handling and confidentiality obligations of the Information provided by Lending Agent to Borrower, but does not specify any retention period or conditions for retaining information after the return or destruction of the Information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not address whether the Receiving Party may retain some Confidential Information after the return or destruction of Confidential Information. The contract focuses on the initial handling and confidentiality obligations of the Information provided by Lending Agent to Borrower, but does not specify any retention period or conditions for retaining information after the return or destruction of the Information."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 20.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines 'Confidential Information' in the context of information provided by Lending Agent to Borrower, but does not explicitly state whether verbally conveyed information is included. The contract specifies types of information (e.g., Name, Tax ID, address, financial information, etc.) but does not mention verbal communication as a source or form of confidential information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines 'Confidential Information' in the context of information provided by Lending Agent to Borrower, but does not explicitly state whether verbally conveyed information is included. The contract specifies types of information (e.g., Name, Tax ID, address, financial information, etc.) but does not mention verbal communication as a source or form of confidential information."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1743,
+    2186
+   ]
+  ],
+  "seconds": 29.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Borrower shall use the Information solely in its credit, risk management and net capital processes, including, without limitation, functions such as concentration limit monitoring, compliance or legal review, or senior management oversight as Borrower may reasonably deem necessary to comply with regulatory requirements including, without limitation, regulatory capital computation, regulatory reporting and concentration limit monitoring.\"\n  ],\n  \"rationale\": \"The contract explicitly states that Borrower shall use the Information solely for specific purposes: credit, risk management, net capital processes, and related regulatory compliance functions. This directly supports the statement that the Receiving Party (Borrower) shall not use Confidential Information for any purpose other than those stated in the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Borrower shall use the Information solely in its credit, risk management and net capital processes, including, without limitation, functions such as concentration limit monitoring, compliance or legal review, or senior management oversight as Borrower may reasonably deem necessary to comply with regulatory requirements including, without limitation, regulatory capital computation, regulatory reporting and concentration limit monitoring."
+   ],
+   "rationale": "The contract explicitly states that Borrower shall use the Information solely for specific purposes: credit, risk management, net capital processes, and related regulatory compliance functions. This directly supports the statement that the Receiving Party (Borrower) shall not use Confidential Information for any purpose other than those stated in the Agreement."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2187,
+    2387
+   ]
+  ],
+  "seconds": 20.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party (Borrower) may share Confidential Information with some of its employees. The contract specifies that the Borrower shall limit the distribution of the Information within the firm to only those credit, risk management, regulatory reporting and compliance areas who perform the functions described above, and does not mention sharing with employees in general.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party (Borrower) may share Confidential Information with some of its employees. The contract specifies that the Borrower shall limit the distribution of the Information within the firm to only those credit, risk management, regulatory reporting and compliance areas who perform the functions described above, and does not mention sharing with employees in general."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2629,
+    2693
+   ]
+  ],
+  "seconds": 23.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract specifies that the Borrower must maintain the Information in confidence and not disclose it to any third party without consent of Lending Agent (Section 4). It also states that Borrower may disclose the Information to legal counsel (Section 3). However, the statement refers to sharing with consultants, agents, and professional advisors, which is not explicitly covered in the contract. The contract does not mention these specific third parties beyond legal counsel, so the statement is not addressed.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract specifies that the Borrower must maintain the Information in confidence and not disclose it to any third party without consent of Lending Agent (Section 4). It also states that Borrower may disclose the Information to legal counsel (Section 3). However, the statement refers to sharing with consultants, agents, and professional advisors, which is not explicitly covered in the contract. The contract does not mention these specific third parties beyond legal counsel, so the statement is not addressed."
+  }
+ },
+ {
+  "doc": 31,
+  "doc_index": 15,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 22.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement requires that the Receiving Party (Borrower) must notify the Disclosing Party (Lending Agent) when required by law to disclose Confidential Information. However, the contract does not specify any obligation for Borrower to notify Lending Agent in such cases. The contract mentions that Borrower may disclose the Information to regulatory bodies or courts without consent, but it does not require notification to Lending Agent in those scenarios.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement requires that the Receiving Party (Borrower) must notify the Disclosing Party (Lending Agent) when required by law to disclose Confidential Information. However, the contract does not specify any obligation for Borrower to notify Lending Agent in such cases. The contract mentions that Borrower may disclose the Information to regulatory bodies or courts without consent, but it does not require notification to Lending Agent in those scenarios."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 311.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. However, the contract does not specify that the Disclosing Party (Receiver) must expressly identify all Confidential Information. The contract defines 'Confidential Information' in Section 1(b) but does not require the Disclosing Party to explicitly identify it. The contract focuses on the Recipient's obligations regarding handling and protecting the Confidential Information, not on the Disclosing Party's requirement to identify it.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. However, the contract does not specify that the Disclosing Party (Receiver) must expressly identify all Confidential Information. The contract defines 'Confidential Information' in Section 1(b) but does not require the Disclosing Party to explicitly identify it. The contract focuses on the Recipient's obligations regarding handling and protecting the Confidential Information, not on the Disclosing Party's requirement to identify it."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2472,
+    2509
+   ],
+   [
+    4696,
+    4803
+   ]
+  ],
+  "seconds": 36.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party must disclose the fact that an agreement was agreed or negotiated. The statement is about the Receiving Party's obligation to disclose the fact that an agreement was agreed or negotiated, but the contract focuses on confidentiality of information related to the transaction and does not specifically mention disclosure of the fact that an agreement was agreed or negotiated.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party must disclose the fact that an agreement was agreed or negotiated. The statement is about the Receiving Party's obligation to disclose the fact that an agreement was agreed or negotiated, but the contract focuses on confidentiality of information related to the transaction and does not specifically mention disclosure of the fact that an agreement was agreed or negotiated."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 29.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that specifically addresses reverse engineering of objects embodying Confidential Information. The statement is about reverse engineering, but the contract focuses on confidentiality, non-disclosure, and specific uses of Confidential Information without mentioning reverse engineering.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that specifically addresses reverse engineering of objects embodying Confidential Information. The statement is about reverse engineering, but the contract focuses on confidentiality, non-disclosure, and specific uses of Confidential Information without mentioning reverse engineering."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 29.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may independently develop information similar to Confidential Information. The contract focuses on the treatment and protection of existing Confidential Information but does not discuss the development of new information that is similar to the Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may independently develop information similar to Confidential Information. The contract focuses on the treatment and protection of existing Confidential Information but does not discuss the development of new information that is similar to the Confidential Information."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    5204,
+    5269
+   ],
+   [
+    5270,
+    5749
+   ]
+  ],
+  "seconds": 32.8,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party can acquire information similar to Confidential Information from a third party. The contract focuses on the obligations of the Recipient regarding Confidential Information received from the Receiver, but does not discuss the Recipient's ability to obtain similar information from third parties.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party can acquire information similar to Confidential Information from a third party. The contract focuses on the obligations of the Recipient regarding Confidential Information received from the Receiver, but does not discuss the Recipient's ability to obtain similar information from third parties."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    8584,
+    8671
+   ],
+   [
+    8671,
+    8925
+   ]
+  ],
+  "seconds": 59.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that the Agreement shall not grant Receiving Party any right to Confidential Information. The contract defines 'Confidential Information' and outlines obligations for the Recipient to handle it, but it does not explicitly state that the Receiving Party (Receiver) has no right to the Confidential Information. Instead, the contract states that the Confidential Information remains the property of the Company (Section 5), and the Receiver is providing it to the Recipient for the Permitted Purpose. The statement is about the Receiving Party's rights, but the contract focuses on the Recipient's obligations regarding the Confidential Information, not on the Receiver's rights. The contract does not address whether the Receiving Party has rights to the Confidential Information, so the statement is not mentioned in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that the Agreement shall not grant Receiving Party any right to Confidential Information. The contract defines 'Confidential Information' and outlines obligations for the Recipient to handle it, but it does not explicitly state that the Receiving Party (Receiver) has no right to the Confidential Information. Instead, the contract states that the Confidential Information remains the property of the Company (Section 5), and the Receiver is providing it to the Recipient for the Permitted Purpose. The statement is about the Receiving Party's rights, but the contract focuses on the Recipient's obligations regarding the Confidential Information, not on the Receiver's rights. The contract does not address whether the Receiving Party has rights to the Confidential Information, so the statement is not mentioned in the contract."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 66.0,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Following any request by the Receiver or any of its Representatives, the Recipient agrees (i) to promptly re-deliver to the Receiver all written Confidential Information and any other written material containing or reflecting any of the Confidential Information in the possession of the Recipient or the Recipient's Representatives, (ii) the Recipient and the Recipient's Representatives will not retain any copies, extracts or other reproductions in whole or in part, mechanical or electronic, of such written material, and (iii) all Notes prepared by the Recipient or the Recipient's Representatives will be destroyed, with all such destruction being confirmed by the Recipient to the Receiver in writing.\"\n  ],\n  \"rationale\": \"The contract specifies that upon a request from the Receiver, the Recipient must re-deliver written Confidential Information and destroy Notes, indicating that the Recipient shall destroy or return some Confidential Information upon termination or request.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Following any request by the Receiver or any of its Representatives, the Recipient agrees (i) to promptly re-deliver to the Receiver all written Confidential Information and any other written material containing or reflecting any of the Confidential Information in the possession of the Recipient or the Recipient's Representatives, (ii) the Recipient and the Recipient's Representatives will not retain any copies, extracts or other reproductions in whole or in part, mechanical or electronic, of such written material, and (iii) all Notes prepared by the Recipient or the Recipient's Representatives will be destroyed, with all such destruction being confirmed by the Recipient to the Receiver in writing."
+   ],
+   "rationale": "The contract specifies that upon a request from the Receiver, the Recipient must re-deliver written Confidential Information and destroy Notes, indicating that the Recipient shall destroy or return some Confidential Information upon termination or request."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    14839,
+    15237
+   ]
+  ],
+  "seconds": 53.5,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.9,\n  \"quotes\": [\n    \"The Recipient may disclose Confidential Information only to the limited group of the Recipient's Representatives, who are actually engaged in and need to know the Confidential Information for the Permitted Purpose, who have been informed of the confidential nature of the Confidential Information, and who agree to keep such information confidential and not use such Confidential Information for any purpose other than the Permitted Purpose.\"\n  ],\n  \"rationale\": \"The contract states that the Recipient may disclose Confidential Information to a limited group of Representatives who need to know it for the Permitted Purpose. This implies that in some circumstances (when the Representatives are engaged in the Permitted Purpose), the Recipient may create copies of Confidential Information.\"\n  }",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.9,
+   "quotes": [
+    "The Recipient may disclose Confidential Information only to the limited group of the Recipient's Representatives, who are actually engaged in and need to know the Confidential Information for the Permitted Purpose, who have been informed of the confidential nature of the Confidential Information, and who agree to keep such information confidential and not use such Confidential Information for any purpose other than the Permitted Purpose."
+   ],
+   "rationale": "The contract states that the Recipient may disclose Confidential Information to a limited group of Representatives who need to know it for the Permitted Purpose. This implies that in some circumstances (when the Representatives are engaged in the Permitted Purpose), the Recipient may create copies of Confidential Information."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 34.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Recipient) is prohibited from soliciting some of the Disclosing Party's (Receiver) representatives. The contract focuses on confidentiality, use of information, and obligations of the Recipient, but there is no specific clause that states the Recipient cannot solicit the Receiver's representatives.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Recipient) is prohibited from soliciting some of the Disclosing Party's (Receiver) representatives. The contract focuses on confidentiality, use of information, and obligations of the Recipient, but there is no specific clause that states the Recipient cannot solicit the Receiver's representatives."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    15666,
+    15864
+   ],
+   [
+    23267,
+    23365
+   ]
+  ],
+  "seconds": 56.4,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Notwithstanding Section 9 or anything to the contrary in this Agreement, the Recipient and its Representatives are not required to destroy any computer files containing the Confidential Information that are created during automatic computer system backup, provided that such files are stored securely by the Recipient and its Representatives, cannot be destroyed without undue efforts, and access to such files are limited. With respect to such backup computer files, the non-use and confidentiality obligations set forth in this Agreement shall apply in perpetuity and survive expiration or termination of this Agreement.\"\n  ],\n  \"rationale\": \"Section 11 states that the non-use and confidentiality obligations for backup computer files shall apply in perpetuity and survive expiration or termination of the Agreement, indicating that some obligations survive termination.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Notwithstanding Section 9 or anything to the contrary in this Agreement, the Recipient and its Representatives are not required to destroy any computer files containing the Confidential Information that are created during automatic computer system backup, provided that such files are stored securely by the Recipient and its Representatives, cannot be destroyed without undue efforts, and access to such files are limited. With respect to such backup computer files, the non-use and confidentiality obligations set forth in this Agreement shall apply in perpetuity and survive expiration or termination of this Agreement."
+   ],
+   "rationale": "Section 11 states that the non-use and confidentiality obligations for backup computer files shall apply in perpetuity and survive expiration or termination of the Agreement, indicating that some obligations survive termination."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    2510,
+    4440
+   ],
+   [
+    4696,
+    4803
+   ]
+  ],
+  "seconds": 34.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines 'Confidential Information' in section 1(b) with a detailed list of examples including technical information but also many other types of information. The statement claims that Confidential Information shall only include technical information, which is not supported by the contract as the definition explicitly includes a wide range of information beyond technical information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines 'Confidential Information' in section 1(b) with a detailed list of examples including technical information but also many other types of information. The statement claims that Confidential Information shall only include technical information, which is not supported by the contract as the definition explicitly includes a wide range of information beyond technical information."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    15238,
+    15666
+   ]
+  ],
+  "seconds": 42.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may retain some Confidential Information after the return or destruction of Confidential Information. The contract specifies that the Recipient must return or destroy Confidential Information under certain conditions (Section 9), but it does not state that the Recipient may retain some Confidential Information after the return or destruction process. The contract focuses on the conditions for returning or destroying Confidential Information, but does not provide information about retaining some Confidential Information after these actions.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may retain some Confidential Information after the return or destruction of Confidential Information. The contract specifies that the Recipient must return or destroy Confidential Information under certain conditions (Section 9), but it does not state that the Recipient may retain some Confidential Information after the return or destruction process. The contract focuses on the conditions for returning or destroying Confidential Information, but does not provide information about retaining some Confidential Information after these actions."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2510,
+    4440
+   ]
+  ],
+  "seconds": 117.7,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"all data and information, in whatever form communicated or maintained, whether orally, in writing, electronically, in computer readable form or otherwise, that the Receiver or any of its Representatives (in each case on behalf of the Company) and/or the Company or any of the Company's Representatives discloses or has disclosed to, or that is gathered by inspection by, the Recipient or any of the Recipient's Representatives, whether provided before or after the date of this Agreement, including, information that contains or otherwise reflects information concerning the Company, the Assets, the business or affairs, operations, prospects, activities, and intellectual property rights of the Company and specifically includes, without limitation, all data, records, reports, studies, projections, knowledge, patents, theories, information (financial, corporate, business or otherwise), intellectual property, designs, drawings, plans, opportunities, prototypes, specifications, manuals, photographs, software, hardware, equipment, printouts, reports, market research, business plans, customer lists, supply sources, trade secrets, information relating to existing and potential financiers and investors, trade lists, processes, techniques, ideas, improvements, innovations, know-how, research and development, calculations, opinions, and documents, and any information provided to the Receiver, the Company or any of their Representatives by third parties under circumstances in which the Receiver, the Company or any of their respective Representatives has an obligation to protect the confidentiality of such information, including all information received by the Receiver and/or the Receiver's Representatives (on behalf of the Company) or the Company in connection with the Company, the Assets, or its business and disclosed and communicated to, or gathered by, the Recipient or any of the Recipient's Representatives;\"\n  ],\n  \"rationale\": \"The definition of 'Confidential Information' explicitly states that it includes 'all data and information",
+  "parsed": false
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    7466,
+    7613
+   ]
+  ],
+  "seconds": 45.5,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Recipient hereby recognizes and acknowledges the competitive value and confidential nature of the Confidential Information and the damage that would result to the Company, if any of the Confidential Information is disclosed to any third party. Accordingly, the Recipient hereby agrees that the Confidential Information will be used solely for the Permitted Purpose and not any other purpose.\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Recipient agrees the Confidential Information will be used solely for the Permitted Purpose and not any other purpose, which directly supports the statement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Recipient hereby recognizes and acknowledges the competitive value and confidential nature of the Confidential Information and the damage that would result to the Company, if any of the Confidential Information is disclosed to any third party. Accordingly, the Recipient hereby agrees that the Confidential Information will be used solely for the Permitted Purpose and not any other purpose."
+   ],
+   "rationale": "The contract explicitly states that the Recipient agrees the Confidential Information will be used solely for the Permitted Purpose and not any other purpose, which directly supports the statement."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2510,
+    4440
+   ],
+   [
+    7614,
+    8059
+   ]
+  ],
+  "seconds": 59.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Recipient may disclose Confidential Information only to the limited group of the Recipient's Representatives, who are actually engaged in and need to know the Confidential Information for the Permitted Purpose, who have been informed of the confidential nature of the Confidential Information, and who agree to keep such information confidential and not use such Confidential Information for any purpose other than the Permitted Purpose.\"\n  ],\n  \"rationale\": \"The contract states that the Recipient may disclose Confidential Information only to a limited group of their Representatives who are engaged in and need to know the information for the Permitted Purpose. This directly supports the statement that the Receiving Party may share some Confidential Information with some of their employees, as employees can be considered as part of the 'Representatives' who are engaged in the Permitted Purpose.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Recipient may disclose Confidential Information only to the limited group of the Recipient's Representatives, who are actually engaged in and need to know the Confidential Information for the Permitted Purpose, who have been informed of the confidential nature of the Confidential Information, and who agree to keep such information confidential and not use such Confidential Information for any purpose other than the Permitted Purpose."
+   ],
+   "rationale": "The contract states that the Recipient may disclose Confidential Information only to a limited group of their Representatives who are engaged in and need to know the information for the Permitted Purpose. This directly supports the statement that the Receiving Party may share some Confidential Information with some of their employees, as employees can be considered as part of the 'Representatives' who are engaged in the Permitted Purpose."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    7215,
+    7466
+   ]
+  ],
+  "seconds": 65.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party (Recipient) may share Confidential Information with third parties including consultants, agents, and professional advisors. The contract specifies that the Recipient may disclose Confidential Information only to a limited group of Recipient's Representatives who are engaged in and need to know the Confidential Information for the Permitted Purpose (Section 4). However, it does not explicitly mention third parties outside of the Recipient's Representatives, such as consultants, agents, and professional advisors. The contract also states that the Recipient must ensure that each of the Recipient's Representatives will observe all terms and conditions of this Agreement (Section 4), but it does not specify whether third parties like consultants, agents, and professional advisors are included in the Recipient's Representatives or if they can be shared with. The statement is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party (Recipient) may share Confidential Information with third parties including consultants, agents, and professional advisors. The contract specifies that the Recipient may disclose Confidential Information only to a limited group of Recipient's Representatives who are engaged in and need to know the Confidential Information for the Permitted Purpose (Section 4). However, it does not explicitly mention third parties outside of the Recipient's Representatives, such as consultants, agents, and professional advisors. The contract also states that the Recipient must ensure that each of the Recipient's Representatives will observe all terms and conditions of this Agreement (Section 4), but it does not specify whether third parties like consultants, agents, and professional advisors are included in the Recipient's Representatives or if they can be shared with. The statement is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 68,
+  "doc_index": 39,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 90.1,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"In the event you or any of the Recipient's Representatives become legally compelled (by deposition, interrogatory, request for documents, subpoena, civil investigation, demand, order or other legal process) to disclose any of the contents of the Confidential Information, or either the fact that discussions or negotiations are taking place concerning a possible Transaction between the Receiver and you, or any of the terms, conditions or other facts with respect to any such possible Transaction, including the status thereof, the Company agrees that you and the Recipient's Representatives may do so without liability, provided you (i) cooperate with the Receiver in any attempts it may make to obtain a protective order or other appropriate assurance that confidential treatment will be afforded the Confidential Information, and (ii) if no protective order is obtained and disclosure is required, (a) furnish only that portion of the Confidential Information that, in your counsel's opinion, you are legally compelled to disclose, and (b) take all reasonable measures to obtain reliable assurance that confidential treatment will be accorded the Confidential Information.\"\n  ],\n  \"rationale\": \"The contract specifies that if the Recipient is legally compelled to disclose Confidential Information, they must cooperate with the Receiver to obtain protective measures and disclose only the necessary portion. This implies the Recipient must notify the Receiver when legally compelled to disclose Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "In the event you or any of the Recipient's Representatives become legally compelled (by deposition, interrogatory, request for documents, subpoena, civil investigation, demand, order or other legal process) to disclose any of the contents of the Confidential Information, or either the fact that discussions or negotiations are taking place concerning a possible Transaction between the Receiver and you, or any of the terms, conditions or other facts with respect to any such possible Transaction, including the status thereof, the Company agrees that you and the Recipient's Representatives may do so without liability, provided you (i) cooperate with the Receiver in any attempts it may make to obtain a protective order or other appropriate assurance that confidential treatment will be afforded the Confidential Information, and (ii) if no protective order is obtained and disclosure is required, (a) furnish only that portion of the Confidential Information that, in your counsel's opinion, you are legally compelled to disclose, and (b) take all reasonable measures to obtain reliable assurance that confidential treatment will be accorded the Confidential Information."
+   ],
+   "rationale": "The contract specifies that if the Recipient is legally compelled to disclose Confidential Information, they must cooperate with the Receiver to obtain protective measures and disclose only the necessary portion. This implies the Recipient must notify the Receiver when legally compelled to disclose Confidential Information."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    856,
+    897
+   ],
+   [
+    898,
+    904
+   ],
+   [
+    904,
+    1142
+   ],
+   [
+    1143,
+    1149
+   ],
+   [
+    1149,
+    1334
+   ]
+  ],
+  "seconds": 74.0,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that all Confidential Information must be expressly identified by the Disclosing Party. The contract defines 'Confidential Information' in section 1.1, stating that it includes information marked or designated as confidential, but it does not require that all Confidential Information must be expressly identified by the Disclosing Party. The contract allows for information to be considered confidential if it is marked or designated as such, or if it is imparted orally with the Discloser indicating it is confidential. However, the contract does not specify that the Disclosing Party must expressly identify all Confidential Information beforehand. Therefore, the statement is not addressed by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that all Confidential Information must be expressly identified by the Disclosing Party. The contract defines 'Confidential Information' in section 1.1, stating that it includes information marked or designated as confidential, but it does not require that all Confidential Information must be expressly identified by the Disclosing Party. The contract allows for information to be considered confidential if it is marked or designated as such, or if it is imparted orally with the Discloser indicating it is confidential. However, the contract does not specify that the Disclosing Party must expressly identify all Confidential Information beforehand. Therefore, the statement is not addressed by the contract."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 19.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses whether the Receiving Party (Recipient) must or must not disclose the fact that the Agreement was agreed or negotiated. The contract focuses on confidentiality of information provided during the Purpose, but there is no mention of the Recipient's obligation regarding the disclosure of the agreement's existence or negotiation process.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses whether the Receiving Party (Recipient) must or must not disclose the fact that the Agreement was agreed or negotiated. The contract focuses on confidentiality of information provided during the Purpose, but there is no mention of the Recipient's obligation regarding the disclosure of the agreement's existence or negotiation process."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 13.0,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses reverse engineering or the prohibition on reversing engineering objects that embody Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses reverse engineering or the prohibition on reversing engineering objects that embody Confidential Information."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 21.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Recipient) may independently develop information similar to Confidential Information. The contract focuses on the confidentiality of information provided by the Discloser, but does not specify any restrictions on the Recipient developing similar information. The clauses cover confidentiality obligations, exceptions, and intellectual property, but there is no clause that directly addresses the Recipient's ability to independently develop similar information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Recipient) may independently develop information similar to Confidential Information. The contract focuses on the confidentiality of information provided by the Discloser, but does not specify any restrictions on the Recipient developing similar information. The clauses cover confidentiality obligations, exceptions, and intellectual property, but there is no clause that directly addresses the Recipient's ability to independently develop similar information."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 18.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not address whether the Receiving Party (Recipient) may acquire information similar to Confidential Information from a third party. The contract focuses on the Recipient's obligations regarding Confidential Information provided by the Discloser, but there is no clause that discusses the Recipient's ability to obtain similar information from third parties.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not address whether the Receiving Party (Recipient) may acquire information similar to Confidential Information from a third party. The contract focuses on the Recipient's obligations regarding Confidential Information provided by the Discloser, but there is no clause that discusses the Recipient's ability to obtain similar information from third parties."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3169,
+    3260
+   ],
+   [
+    3261,
+    3443
+   ],
+   [
+    3448,
+    3604
+   ],
+   [
+    3609,
+    3650
+   ],
+   [
+    3657,
+    3796
+   ]
+  ],
+  "seconds": 24.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that the agreement does not grant the Receiving Party (Recipient) any right to Confidential Information. The contract specifies that the Recipient acknowledges the intellectual property and copyright in the Confidential Information belongs to the Discloser (Section 5.1), but it does not explicitly state that the Recipient has no right to the Confidential Information. The contract focuses on the Recipient's obligations (confidentiality, usage) rather than granting rights. The statement is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that the agreement does not grant the Receiving Party (Recipient) any right to Confidential Information. The contract specifies that the Recipient acknowledges the intellectual property and copyright in the Confidential Information belongs to the Discloser (Section 5.1), but it does not explicitly state that the Recipient has no right to the Confidential Information. The contract focuses on the Recipient's obligations (confidentiality, usage) rather than granting rights. The statement is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2759,
+    2813
+   ],
+   [
+    2820,
+    3028
+   ]
+  ],
+  "seconds": 24.3,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"4.1.1 The Recipient will, on request from the Discloser, return all copies and records of the Confidential Information to the Discloser and will not retain any copies or records of the Confidential Information;\"\n  ],\n  \"rationale\": \"The contract specifies that upon termination of services, the Recipient must return all copies and records of Confidential Information to the Discloser and not retain any copies, which directly supports the statement that the Receiving Party shall destroy or return some Confidential Information upon termination of Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "4.1.1 The Recipient will, on request from the Discloser, return all copies and records of the Confidential Information to the Discloser and will not retain any copies or records of the Confidential Information;"
+   ],
+   "rationale": "The contract specifies that upon termination of services, the Recipient must return all copies and records of Confidential Information to the Discloser and not retain any copies, which directly supports the statement that the Receiving Party shall destroy or return some Confidential Information upon termination of Agreement."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 20.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party (Recipient) may create a copy of Confidential Information. The clause 4.1.1 requires the Recipient to return all copies and records of the Confidential Information upon termination, but this does not address whether the Recipient may create copies during the term of the agreement. The statement is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party (Recipient) may create a copy of Confidential Information. The clause 4.1.1 requires the Recipient to return all copies and records of the Confidential Information upon termination, but this does not address whether the Recipient may create copies during the term of the agreement. The statement is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 19.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that addresses whether the Receiving Party (Recipient) is allowed to solicit the Disclosing Party's (Discloser) representatives. The statement is about the Recipient not soliciting the Discloser's representatives, but the contract focuses on confidentiality, intellectual property, and termination of services without mentioning solicitation of representatives.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that addresses whether the Receiving Party (Recipient) is allowed to solicit the Disclosing Party's (Discloser) representatives. The statement is about the Recipient not soliciting the Discloser's representatives, but the contract focuses on confidentiality, intellectual property, and termination of services without mentioning solicitation of representatives."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 21.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"4.1.1 The Recipient will, on request from the Discloser, return all copies and records of the Confidential Information to the Discloser and will not retain any copies or records of the Confidential Information;\"\n  ],\n  \"rationale\": \"The clause 4.1.1 states that the Recipient must return all copies and records of Confidential Information upon termination of services, indicating that obligations related to Confidential Information continue after termination.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "4.1.1 The Recipient will, on request from the Discloser, return all copies and records of the Confidential Information to the Discloser and will not retain any copies or records of the Confidential Information;"
+   ],
+   "rationale": "The clause 4.1.1 states that the Recipient must return all copies and records of Confidential Information upon termination of services, indicating that obligations related to Confidential Information continue after termination."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1335,
+    1588
+   ]
+  ],
+  "seconds": 16.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines 'Confidential Information' broadly to include information provided in documentary form, electronically, orally, and covers commercial, financial, technical, and other matters. The statement claims it only includes technical information, which is not supported by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines 'Confidential Information' broadly to include information provided in documentary form, electronically, orally, and covers commercial, financial, technical, and other matters. The statement claims it only includes technical information, which is not supported by the contract."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    2759,
+    2813
+   ],
+   [
+    2820,
+    3028
+   ]
+  ],
+  "seconds": 20.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party may retain Confidential Information after the return or destruction of Confidential Information. The clause 4.1.1 states that the Recipient will return all copies and records of the Confidential Information upon termination, but it does not address whether the Receiving Party may retain some Confidential Information after the return or destruction.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party may retain Confidential Information after the return or destruction of Confidential Information. The clause 4.1.1 states that the Recipient will return all copies and records of the Confidential Information upon termination, but it does not address whether the Receiving Party may retain some Confidential Information after the return or destruction."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    856,
+    897
+   ],
+   [
+    1143,
+    1149
+   ],
+   [
+    1149,
+    1334
+   ],
+   [
+    1335,
+    1588
+   ]
+  ],
+  "seconds": 19.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"1.1.2 In respect of Information that is imparted orally, any Information that the Discloser or its representatives informed the Recipient at the time of disclosure was imparted in confidence;\"\n  ],\n  \"rationale\": \"The contract explicitly states that verbally conveyed information (imparted orally) is considered Confidential Information if it was imparted in confidence at the time of disclosure.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "1.1.2 In respect of Information that is imparted orally, any Information that the Discloser or its representatives informed the Recipient at the time of disclosure was imparted in confidence;"
+   ],
+   "rationale": "The contract explicitly states that verbally conveyed information (imparted orally) is considered Confidential Information if it was imparted in confidence at the time of disclosure."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1815,
+    1860
+   ],
+   [
+    2010,
+    2078
+   ]
+  ],
+  "seconds": 19.7,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"2.1.2 Use the Confidential Information only for the Permitted Purpose;\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Recipient must use Confidential Information only for the Permitted Purpose, which aligns with the statement that the Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "2.1.2 Use the Confidential Information only for the Permitted Purpose;"
+   ],
+   "rationale": "The contract explicitly states that the Recipient must use Confidential Information only for the Permitted Purpose, which aligns with the statement that the Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in the Agreement."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 21.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party (Recipient) may share Confidential Information with their employees. The clause 2.1.1 states that the Recipient must not disclose Confidential Information to any third party without written consent, but it does not specify whether employees are considered 'third parties' or if there are exceptions for employees. The contract does not provide clear guidance on this specific scenario.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party (Recipient) may share Confidential Information with their employees. The clause 2.1.1 states that the Recipient must not disclose Confidential Information to any third party without written consent, but it does not specify whether employees are considered 'third parties' or if there are exceptions for employees. The contract does not provide clear guidance on this specific scenario."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    1815,
+    1860
+   ],
+   [
+    1861,
+    2003
+   ]
+  ],
+  "seconds": 19.1,
+  "raw": "{\n  \"verdict\": \"contradiction\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"2.1.1 Receive and keep the Confidential Information secret and confidential and not disclose such Confidential Information to any third party;\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Recipient must not disclose Confidential Information to any third party, which directly contradicts the statement that the Receiving Party may share some Confidential Information with third parties.\"\n}",
+  "parsed": true,
+  "verdict": "Contradiction",
+  "draft": {
+   "verdict": "contradiction",
+   "confidence": 0.95,
+   "quotes": [
+    "2.1.1 Receive and keep the Confidential Information secret and confidential and not disclose such Confidential Information to any third party;"
+   ],
+   "rationale": "The contract explicitly states that the Recipient must not disclose Confidential Information to any third party, which directly contradicts the statement that the Receiving Party may share some Confidential Information with third parties."
+  }
+ },
+ {
+  "doc": 301,
+  "doc_index": 68,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 20.0,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not specify any obligation for the Receiving Party to notify the Disclosing Party when required by law, regulation, or judicial process to disclose Confidential Information. The relevant clauses (2.1.1, 2.1.2, 2.1.3) focus on confidentiality obligations but do not address legal requirements for disclosure.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not specify any obligation for the Receiving Party to notify the Disclosing Party when required by law, regulation, or judicial process to disclose Confidential Information. The relevant clauses (2.1.1, 2.1.2, 2.1.3) focus on confidentiality obligations but do not address legal requirements for disclosure."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2891,
+    3100
+   ],
+   [
+    3100,
+    3286
+   ],
+   [
+    3286,
+    3365
+   ],
+   [
+    3365,
+    3387
+   ],
+   [
+    3387,
+    3478
+   ],
+   [
+    3478,
+    3588
+   ],
+   [
+    3588,
+    3722
+   ]
+  ],
+  "seconds": 241.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. The contract defines 'Confidential Information' in Article 1.2, but it does not state that the Disclosing Party (which would be the Company in this context) must expressly identify all Confidential Information. The definition includes information that is marked as confidential, known to be confidential by the Covenantor, or reasonably assumed to be confidential, but it does not require the Disclosing Party to expressly identify all Confidential Information. The contract does not address whether the Disclosing Party must explicitly identify all Confidential Information as part of the agreement.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. The contract defines 'Confidential Information' in Article 1.2, but it does not state that the Disclosing Party (which would be the Company in this context) must expressly identify all Confidential Information. The definition includes information that is marked as confidential, known to be confidential by the Covenantor, or reasonably assumed to be confidential, but it does not require the Disclosing Party to expressly identify all Confidential Information. The contract does not address whether the Disclosing Party must explicitly identify all Confidential Information as part of the agreement."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 28.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement 'Receiving Party shall not disclose the fact that Agreement was agreed or negotiated' is not addressed in the provided contract. The contract focuses on non-compete and non-disclosure obligations but does not specify any requirement for the receiving party to not disclose that the agreement was agreed or negotiated.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement 'Receiving Party shall not disclose the fact that Agreement was agreed or negotiated' is not addressed in the provided contract. The contract focuses on non-compete and non-disclosure obligations but does not specify any requirement for the receiving party to not disclose that the agreement was agreed or negotiated."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 25.4,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that specifically addresses reverse engineering of objects embodying Confidential Information. The statement is about reverse engineering, but the contract focuses on non-compete, non-disclosure, and other restrictions without mentioning reverse engineering.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that specifically addresses reverse engineering of objects embodying Confidential Information. The statement is about reverse engineering, but the contract focuses on non-compete, non-disclosure, and other restrictions without mentioning reverse engineering."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 32.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Covenantor) may independently develop information similar to Confidential Information. The contract defines Confidential Information in Article 1.2 but does not specify restrictions on independently developed information that is similar to Confidential Information. The contract focuses on non-disclosure and non-compete obligations but does not address the specific scenario of independently developed information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Covenantor) may independently develop information similar to Confidential Information. The contract defines Confidential Information in Article 1.2 but does not specify restrictions on independently developed information that is similar to Confidential Information. The contract focuses on non-disclosure and non-compete obligations but does not address the specific scenario of independently developed information."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    4717,
+    4893
+   ],
+   [
+    4894,
+    4973
+   ],
+   [
+    4974,
+    5053
+   ],
+   [
+    5054,
+    5107
+   ]
+  ],
+  "seconds": 32.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Buyer) may acquire information similar to Confidential Information from a third party. The contract defines Confidential Information in Article 1.2 but does not specify restrictions on acquiring similar information from third parties. The statement is about the Receiving Party's ability to acquire such information, which is not covered by the contract's terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Buyer) may acquire information similar to Confidential Information from a third party. The contract defines Confidential Information in Article 1.2 but does not specify restrictions on acquiring similar information from third parties. The statement is about the Receiving Party's ability to acquire such information, which is not covered by the contract's terms."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    8481,
+    9000
+   ]
+  ],
+  "seconds": 39.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that the agreement does not grant the Receiving Party any right to Confidential Information. The contract defines 'Confidential Information' in Article 1.2 and states that Covenantor shall not disclose or use such information (Article 6). However, the contract does not explicitly state that the Receiving Party (Buyer) has no right to Confidential Information. The contract grants Buyer rights to Confidential Information as it describes the obligations of Covenantor to protect and not disclose such information. The statement is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that the agreement does not grant the Receiving Party any right to Confidential Information. The contract defines 'Confidential Information' in Article 1.2 and states that Covenantor shall not disclose or use such information (Article 6). However, the contract does not explicitly state that the Receiving Party (Buyer) has no right to Confidential Information. The contract grants Buyer rights to Confidential Information as it describes the obligations of Covenantor to protect and not disclose such information. The statement is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    8481,
+    9000
+   ]
+  ],
+  "seconds": 45.3,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Upon the termination of Covenantor's employment with Buyer, Covenantor shall immediately surrender to Buyer all notes, data, sketches, drawings, manuals, documents, records, data bases, programs, blueprints, memoranda, specifications, customer lists, financial reports, equipment and all other physical forms of expression incorporating or containing any Confidential Information, it being distinctly understood that all such writings, physical forms of expression and other things are the exclusive property of Buyer.\"\n  ],\n  \"rationale\": \"The contract specifies that upon termination of employment with Buyer, Covenantor must surrender all Confidential Information to Buyer, which entails destroying or returning the Confidential Information as required by the agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Upon the termination of Covenantor's employment with Buyer, Covenantor shall immediately surrender to Buyer all notes, data, sketches, drawings, manuals, documents, records, data bases, programs, blueprints, memoranda, specifications, customer lists, financial reports, equipment and all other physical forms of expression incorporating or containing any Confidential Information, it being distinctly understood that all such writings, physical forms of expression and other things are the exclusive property of Buyer."
+   ],
+   "rationale": "The contract specifies that upon termination of employment with Buyer, Covenantor must surrender all Confidential Information to Buyer, which entails destroying or returning the Confidential Information as required by the agreement."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 30.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may create a copy of Confidential Information. The contract defines Confidential Information in Article 1.2 but does not specify any restrictions on creating copies of Confidential Information. The statement is about the Receiving Party's ability to create copies, which is not covered by the contract's terms.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may create a copy of Confidential Information. The contract defines Confidential Information in Article 1.2 but does not specify any restrictions on creating copies of Confidential Information. The statement is about the Receiving Party's ability to create copies, which is not covered by the contract's terms."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    7497,
+    7571
+   ],
+   [
+    7571,
+    7650
+   ],
+   [
+    7650,
+    7821
+   ]
+  ],
+  "seconds": 36.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement 'Receiving Party shall not solicit some of Disclosing Party's representatives' is not directly addressed in the contract. The contract discusses non-compete and non-disclosure terms, but does not specifically mention a 'Receiving Party' or 'Disclosing Party' in the context of soliciting representatives. The relevant sections (e.g., Article 3 on Solicitation of Business) focus on customers and not representatives of the Disclosing Party.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement 'Receiving Party shall not solicit some of Disclosing Party's representatives' is not directly addressed in the contract. The contract discusses non-compete and non-disclosure terms, but does not specifically mention a 'Receiving Party' or 'Disclosing Party' in the context of soliciting representatives. The relevant sections (e.g., Article 3 on Solicitation of Business) focus on customers and not representatives of the Disclosing Party."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 103.3,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Upon the termination of Covenantor's employment with Buyer, Covenantor shall immediately surrender to Buyer all notes, data, sketches, drawings, manuals, documents, records, data bases, programs, blueprints, memoranda, specifications, customer lists, financial reports, equipment and all other physical forms of expression incorporating or containing any Confidential Information, it being distinctly understood that all such writings, physical forms of expression and other things are the exclusive property of Buyer.\",\n    \"If Covenantor breaches, or threatens to commit a breach of, any of the provisions of this Agreement (the \\\"Restrictive Covenants\\\"), Buyer shall have the following rights and remedies, each of which shall be in addition to, and not in lieu of, any other rights and remedies available to Buyer under law or in equity:\",\n    \"8.1 Specific Performance. The right and remedy to have the Restrictive Covenants specifically enforced or to have any actual or threatened breach thereof enjoined by any court having equity jurisdiction, all without the need to post a bond or any other security or to prove any amount of actual damage or that money damages would not provide an adequate remedy, it being acknowledged and agreed that any such breach or threatened breach will cause irreparable injury to Buyer and that monetary damages will not provide an adequate remedy to Buyer; and\",\n    \"8.2 Accounting and Indemnification. The right and remedy to require Covenantor (i) to account for and pay over to Buyer all compensation, profits, monies, accruals, increments or other benefits derived or received by Covenantor or any associated party deriving such benefits as a result of any such breach of the Restrictive Covenants; and (ii) to indemnify Buyer against any other losses, damages (including special and consequential damages), costs and expenses, including reasonable attorneys'",
+  "parsed": false
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    3722,
+    4454
+   ]
+  ],
+  "seconds": 30.2,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines 'Confidential Information' in Article 1.2, which includes a wide range of information types beyond just technical information, such as marketing techniques, financial information, customer lists, and more. The statement that 'Confidential Information shall only include technical information' is contradicted by the broad definition provided in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines 'Confidential Information' in Article 1.2, which includes a wide range of information types beyond just technical information, such as marketing techniques, financial information, customer lists, and more. The statement that 'Confidential Information shall only include technical information' is contradicted by the broad definition provided in the contract."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 30.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Buyer) may retain some Confidential Information after the return or destruction of Confidential Information. The contract focuses on the obligations of the Covenantor to return materials upon termination (Article 7) but does not specify any retention of Confidential Information by Buyer after the return or destruction process.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Buyer) may retain some Confidential Information after the return or destruction of Confidential Information. The contract focuses on the obligations of the Covenantor to return materials upon termination (Article 7) but does not specify any retention of Confidential Information by Buyer after the return or destruction process."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3722,
+    4454
+   ]
+  ],
+  "seconds": 57.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines 'Confidential Information' in Article 1.2, but it specifies that Confidential Information includes written information such as 'trade secrets, inventions, drawings, file data, documentation, diagrams, specifications, know how, processes, formulas, models, flow charts, software in various stages of development, source code, object code, research and development procedures, research or development and test results, marketing techniques and materials, marketing and development plans, price lists, pricing policies, business plans, information relating to customers and/or suppliers' identities, characteristics and agreements, financial information and projections, and employee files.' The definition does not explicitly mention verbally conveyed information, though it states that Confidential Information includes 'any information described above which the Company obtains from another party and which the Company treats as proprietary or is required to treat as Confidential Information.' However, the statement about verbally conveyed information is not directly addressed in the contract's definition.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines 'Confidential Information' in Article 1.2, but it specifies that Confidential Information includes written information such as 'trade secrets, inventions, drawings, file data, documentation, diagrams, specifications, know how, processes, formulas, models, flow charts, software in various stages of development, source code, object code, research and development procedures, research or development and test results, marketing techniques and materials, marketing and development plans, price lists, pricing policies, business plans, information relating to customers and/or suppliers' identities, characteristics and agreements, financial information and projections, and employee files.' The definition does not explicitly mention verbally conveyed information, though it states that Confidential Information includes 'any information described above which the Company obtains from another party and which the Company treats as proprietary or is required to treat as Confidential Information.' However, the statement about verbally conveyed information is not directly addressed in the contract's definition."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    8034,
+    8436
+   ]
+  ],
+  "seconds": 45.3,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement says 'Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in Agreement.' The contract defines 'Confidential Information' in Article 1.2 and specifies that it shall not be used except for the benefit of Buyer (Article 6). However, the statement refers to a 'Receiving Party' which is not defined in the contract. The contract does not explicitly state that the Receiving Party (which could be a third party) shall not use Confidential Information for any purpose other than those stated in the Agreement. The contract focuses on Covenantor's obligations, not a general 'Receiving Party' concept.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement says 'Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in Agreement.' The contract defines 'Confidential Information' in Article 1.2 and specifies that it shall not be used except for the benefit of Buyer (Article 6). However, the statement refers to a 'Receiving Party' which is not defined in the contract. The contract does not explicitly state that the Receiving Party (which could be a third party) shall not use Confidential Information for any purpose other than those stated in the Agreement. The contract focuses on Covenantor's obligations, not a general 'Receiving Party' concept."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 29.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party (Buyer) may share some Confidential Information with some of Receiving Party's employees. The contract focuses on Covenantor's obligations regarding Confidential Information, but does not specify the Receiving Party's (Buyer's) internal sharing practices with its employees.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party (Buyer) may share some Confidential Information with some of Receiving Party's employees. The contract focuses on Covenantor's obligations regarding Confidential Information, but does not specify the Receiving Party's (Buyer's) internal sharing practices with its employees."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 31.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party (Buyer) may share Confidential Information with third parties like consultants, agents, and professional advisors. The contract focuses on Covenantor's obligations regarding non-disclosure and non-compete, but does not address the Receiving Party's (Buyer's) right or obligation to share Confidential Information with third parties.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party (Buyer) may share Confidential Information with third parties like consultants, agents, and professional advisors. The contract focuses on Covenantor's obligations regarding non-disclosure and non-compete, but does not address the Receiving Party's (Buyer's) right or obligation to share Confidential Information with third parties."
+  }
+ },
+ {
+  "doc": 412,
+  "doc_index": 83,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 29.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any clause that specifies the notification requirements for the Receiving Party when required by law, regulation or judicial process to disclose Confidential Information. The contract covers non-compete and non-disclosure terms but does not address the specific obligation to notify the Disclosing Party in such scenarios.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any clause that specifies the notification requirements for the Receiving Party when required by law, regulation or judicial process to disclose Confidential Information. The contract covers non-compete and non-disclosure terms but does not address the specific obligation to notify the Disclosing Party in such scenarios."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-1",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 325.7,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. However, the contract does not specify that the Disclosing Party (The Talbots, Inc.) must expressly identify all Confidential Information. The contract defines 'Confidential Information' in Section 1(b) but does not require that the Disclosing Party explicitly identifies what constitutes Confidential Information. Instead, it states that the Receiving Party is to treat information as Confidential Information if it is furnished by or on behalf of the Company. The contract does not address whether the Disclosing Party must expressly identify Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that all Confidential Information shall be expressly identified by the Disclosing Party. However, the contract does not specify that the Disclosing Party (The Talbots, Inc.) must expressly identify all Confidential Information. The contract defines 'Confidential Information' in Section 1(b) but does not require that the Disclosing Party explicitly identifies what constitutes Confidential Information. Instead, it states that the Receiving Party is to treat information as Confidential Information if it is furnished by or on behalf of the Company. The contract does not address whether the Disclosing Party must expressly identify Confidential Information."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-10",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    6428,
+    6833
+   ]
+  ],
+  "seconds": 54.9,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Without the prior written consent of the Company or except as may be required by applicable law or regulation, the Receiving Party and its Representatives shall not disclose to any person that any discussions or negotiations are taking place between the parties concerning a possible Transaction, including the content, timing and status of such discussions or negotiations (the \\\"Discussion Information\\\").\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Receiving Party shall not disclose discussions or negotiations between the parties concerning a possible Transaction without prior written consent of the Company, except as required by law or regulation. This directly supports the statement that the Receiving Party shall not disclose the fact that the Agreement was agreed or negotiated.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Without the prior written consent of the Company or except as may be required by applicable law or regulation, the Receiving Party and its Representatives shall not disclose to any person that any discussions or negotiations are taking place between the parties concerning a possible Transaction, including the content, timing and status of such discussions or negotiations (the \"Discussion Information\")."
+   ],
+   "rationale": "The contract explicitly states that the Receiving Party shall not disclose discussions or negotiations between the parties concerning a possible Transaction without prior written consent of the Company, except as required by law or regulation. This directly supports the statement that the Receiving Party shall not disclose the fact that the Agreement was agreed or negotiated."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-11",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 27.6,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not contain any provisions related to reverse engineering or restrictions on reverse engineering of objects that embody Confidential Information. The statement about reverse engineering is not addressed in the provided contract text.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not contain any provisions related to reverse engineering or restrictions on reverse engineering of objects that embody Confidential Information. The statement about reverse engineering is not addressed in the provided contract text."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-12",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2901,
+    3001
+   ],
+   [
+    3398,
+    3527
+   ]
+  ],
+  "seconds": 39.9,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may independently develop information similar to Confidential Information. The section on Excluded Information (Section 2) mentions that information independently developed by the Receiving Party without reference to or use of Confidential Information is excluded from Confidential Information. However, the statement is about whether the Receiving Party may independently develop information similar to Confidential Information, which is not directly addressed in the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may independently develop information similar to Confidential Information. The section on Excluded Information (Section 2) mentions that information independently developed by the Receiving Party without reference to or use of Confidential Information is excluded from Confidential Information. However, the statement is about whether the Receiving Party may independently develop information similar to Confidential Information, which is not directly addressed in the contract."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-13",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    2901,
+    3001
+   ],
+   [
+    3527,
+    3704
+   ]
+  ],
+  "seconds": 33.5,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly address whether the Receiving Party may acquire information similar to Confidential Information from a third party. The contract focuses on the Receiving Party's obligations regarding Confidential Information provided by the Company, but does not discuss the Receiving Party's ability to obtain similar information from third parties.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly address whether the Receiving Party may acquire information similar to Confidential Information from a third party. The contract focuses on the Receiving Party's obligations regarding Confidential Information provided by the Company, but does not discuss the Receiving Party's ability to obtain similar information from third parties."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-15",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 51.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The statement claims that the Agreement shall not grant Receiving Party any right to Confidential Information. The contract defines Confidential Information as information provided by the Company to the Receiving Party for the purpose of evaluating a possible transaction. The contract does not explicitly state that the Receiving Party has no right to the Confidential Information; instead, it outlines obligations for handling and using the Confidential Information. The contract grants the Receiving Party access to Confidential Information under specific conditions (Section 1), but the statement's claim about the Receiving Party having no right to it is not directly addressed or contradicted by the contract.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The statement claims that the Agreement shall not grant Receiving Party any right to Confidential Information. The contract defines Confidential Information as information provided by the Company to the Receiving Party for the purpose of evaluating a possible transaction. The contract does not explicitly state that the Receiving Party has no right to the Confidential Information; instead, it outlines obligations for handling and using the Confidential Information. The contract grants the Receiving Party access to Confidential Information under specific conditions (Section 1), but the statement's claim about the Receiving Party having no right to it is not directly addressed or contradicted by the contract."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-16",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 54.1,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Promptly upon the written request of the Company, the Receiving Party will return all copies of the Confidential Information to the Company, and all notes, studies, reports, memoranda and other documents or materials prepared by the Receiving Party or its Representatives that contain or reflect any Confidential Information shall be destroyed.\"\n  ],\n  \"rationale\": \"The contract states that the Receiving Party must return all copies of Confidential Information to the Company and destroy any notes, studies, reports, etc. that contain or reflect Confidential Information upon the Company's written request. This directly supports the statement that the Receiving Party shall destroy or return some Confidential Information upon termination of the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Promptly upon the written request of the Company, the Receiving Party will return all copies of the Confidential Information to the Company, and all notes, studies, reports, memoranda and other documents or materials prepared by the Receiving Party or its Representatives that contain or reflect any Confidential Information shall be destroyed."
+   ],
+   "rationale": "The contract states that the Receiving Party must return all copies of Confidential Information to the Company and destroy any notes, studies, reports, etc. that contain or reflect Confidential Information upon the Company's written request. This directly supports the statement that the Receiving Party shall destroy or return some Confidential Information upon termination of the Agreement."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-17",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "NotMentioned",
+  "gold_spans": [],
+  "seconds": 30.0,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract does not explicitly state whether the Receiving Party may create a copy of Confidential Information. The contract discusses the return of Confidential Information and destruction of copies, but does not address the creation of copies in the context of the statement.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract does not explicitly state whether the Receiving Party may create a copy of Confidential Information. The contract discusses the return of Confidential Information and destruction of copies, but does not address the creation of copies in the context of the statement."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-18",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    5260,
+    5488
+   ],
+   [
+    5599,
+    5668
+   ],
+   [
+    5668,
+    5740
+   ],
+   [
+    5740,
+    5914
+   ],
+   [
+    5915,
+    6122
+   ]
+  ],
+  "seconds": 94.8,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party shall not (and shall cause its affiliates not to and shall cause its and their respective Representatives acting at its and their respective behalf not to): (a) in any manner acting alone or in concert with others, acquire, agree to acquire or make any proposal to acquire, directly or indirectly, by means of purchase, merger, business combination or in any other manner, beneficial ownership of any securities of the Company, direct or indirect rights to acquire any securities of the Company (including any derivative securities with economic equivalents of ownership of any of such securities), any right to vote or to direct the voting of any securities of the Company or any assets of the Company, (b) make, or in any way participate in, directly or indirectly, any \u201csolicitation\u201d of \u201cproxies\u201d (as such terms are used in the proxy rules of the Securities and Exchange Commission) or consents to vote, or seek to advise or influence any person with respect to the voting of, any voting securities of the Company, ...\"\n  ],\n  \"rationale\": \"The contract explicitly states that the Receiving Party shall not solicit any of the Disclosing Party's representatives, as it prohibits the Receiving Party from making or participating in any 'solicitation' of proxies or influencing voting of securities, which directly relates to soliciting representatives of the Disclosing Party (The Company).\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party shall not (and shall cause its affiliates not to and shall cause its and their respective Representatives acting at its and their respective behalf not to): (a) in any manner acting alone or in concert with others, acquire, agree to acquire or make any proposal to acquire, directly or indirectly, by means of purchase, merger, business combination or in any other manner, beneficial ownership of any securities of the Company, direct or indirect rights to acquire any securities of the Company (including any derivative securities with economic equivalents of ownership of any of such securities), any right to vote or to direct the voting of any securities of the Company or any assets of the Company, (b) make, or in any way participate in, directly or indirectly, any \u201csolicitation\u201d of \u201cproxies\u201d (as such terms are used in the proxy rules of the Securities and Exchange Commission) or consents to vote, or seek to advise or influence any person with respect to the voting of, any voting securities of the Company, ..."
+   ],
+   "rationale": "The contract explicitly states that the Receiving Party shall not solicit any of the Disclosing Party's representatives, as it prohibits the Receiving Party from making or participating in any 'solicitation' of proxies or influencing voting of securities, which directly relates to soliciting representatives of the Disclosing Party (The Company)."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-19",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    13114,
+    13398
+   ],
+   [
+    13398,
+    13429
+   ],
+   [
+    13429,
+    13796
+   ],
+   [
+    13796,
+    14174
+   ],
+   [
+    14174,
+    14182
+   ],
+   [
+    14182,
+    14318
+   ],
+   [
+    23204,
+    23392
+   ]
+  ],
+  "seconds": 43.6,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Notwithstanding the return to the Company or destruction of Confidential Information pursuant to this Section 7, the Receiving Party and its Representatives will continue to be bound by their confidentiality obligations and other obligations under this Agreement for the term hereof.\"\n  ],\n  \"rationale\": \"Section 7 states that even after returning or destroying Confidential Information, the Receiving Party remains bound by confidentiality obligations for the term of the Agreement. This implies that some obligations survive termination.\"\n  }",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Notwithstanding the return to the Company or destruction of Confidential Information pursuant to this Section 7, the Receiving Party and its Representatives will continue to be bound by their confidentiality obligations and other obligations under this Agreement for the term hereof."
+   ],
+   "rationale": "Section 7 states that even after returning or destroying Confidential Information, the Receiving Party remains bound by confidentiality obligations for the term of the Agreement. This implies that some obligations survive termination."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-2",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Contradiction",
+  "gold_spans": [
+   [
+    558,
+    1071
+   ],
+   [
+    1685,
+    2875
+   ]
+  ],
+  "seconds": 28.1,
+  "raw": "{\n  \"verdict\": \"not_mentioned\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"The contract defines Confidential Information broadly, including business, operations, strategy, prospects, financial information, and various materials. It does not restrict Confidential Information to only technical information.\"\n}",
+  "parsed": true,
+  "verdict": "NotMentioned",
+  "draft": {
+   "verdict": "not_mentioned",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": "The contract defines Confidential Information broadly, including business, operations, strategy, prospects, financial information, and various materials. It does not restrict Confidential Information to only technical information."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-20",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    13398,
+    13429
+   ],
+   [
+    13429,
+    13796
+   ],
+   [
+    13796,
+    14174
+   ],
+   [
+    14174,
+    14182
+   ],
+   [
+    14182,
+    14318
+   ]
+  ],
+  "seconds": 99.6,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Notwithstanding the return to the Company or destruction of Confidential Information pursuant to this Section 7, the Receiving Party and its Representatives will continue to be bound by their confidentiality obligations and other obligations under this Agreement for the term hereof. Notwithstanding the foregoing, (a) the Receiving Party\u2019s legal department and/or outside counsel may keep one copy of the Confidential Information (in electronic or paper form) and, with respect to the Receiving Party\u2019s Representatives who are accounting firms, such firms may keep one copy of the Confidential Information, in each case, if required to comply with applicable law or regulation and (b) the Receiving Party and its Representatives may retain Confidential Information to the extent it is \u201cbacked-up\u201d on its or their (as the case may be) electronic information management and communications systems or servers, is not available to an end user and cannot be expunged without considerable effort; provided, that any such information so retained pursuant to clauses (a) and (b) of this Section 7 shall be held in compliance with the terms of this Agreement for a period of eighteen months from the date hereof.\"\n  ],\n  \"rationale\": \"Section 7 of the contract explicitly states that even after returning or destroying Confidential Information, the Receiving Party may retain some Confidential Information under specific conditions, such as legal requirements or backed-up electronic systems.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "Notwithstanding the return to the Company or destruction of Confidential Information pursuant to this Section 7, the Receiving Party and its Representatives will continue to be bound by their confidentiality obligations and other obligations under this Agreement for the term hereof. Notwithstanding the foregoing, (a) the Receiving Party\u2019s legal department and/or outside counsel may keep one copy of the Confidential Information (in electronic or paper form) and, with respect to the Receiving Party\u2019s Representatives who are accounting firms, such firms may keep one copy of the Confidential Information, in each case, if required to comply with applicable law or regulation and (b) the Receiving Party and its Representatives may retain Confidential Information to the extent it is \u201cbacked-up\u201d on its or their (as the case may be) electronic information management and communications systems or servers, is not available to an end user and cannot be expunged without considerable effort; provided, that any such information so retained pursuant to clauses (a) and (b) of this Section 7 shall be held in compliance with the terms of this Agreement for a period of eighteen months from the date hereof."
+   ],
+   "rationale": "Section 7 of the contract explicitly states that even after returning or destroying Confidential Information, the Receiving Party may retain some Confidential Information under specific conditions, such as legal requirements or backed-up electronic systems."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-3",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1685,
+    2875
+   ]
+  ],
+  "seconds": 68.4,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"any written or oral analyses, business or strategic plans, compilations, studies, data, reports, interpretations, projections, forecasts, records, notes, copies, excerpts, memoranda, documents or other materials (in whatever form maintained or conveyed, whether documentary, computerized, verbal form or otherwise), that contain or otherwise reflect Confidential Information concerning the Company or its business, operations, strategic initiatives, financing, employees, strategies or prospects prepared by or on behalf of the Receiving Party, any of the Receiving Party\u2019s Representatives, the Company or any Company Representatives (as defined below) or that otherwise reflect any conversations with Company Representatives involving or relating to the Confidential Information.\"\n  ],\n  \"rationale\": \"The contract explicitly states that Confidential Information includes information conveyed in verbal form, as it mentions 'verbal form' and 'conversations' as part of the definition of Confidential Information.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "any written or oral analyses, business or strategic plans, compilations, studies, data, reports, interpretations, projections, forecasts, records, notes, copies, excerpts, memoranda, documents or other materials (in whatever form maintained or conveyed, whether documentary, computerized, verbal form or otherwise), that contain or otherwise reflect Confidential Information concerning the Company or its business, operations, strategic initiatives, financing, employees, strategies or prospects prepared by or on behalf of the Receiving Party, any of the Receiving Party\u2019s Representatives, the Company or any Company Representatives (as defined below) or that otherwise reflect any conversations with Company Representatives involving or relating to the Confidential Information."
+   ],
+   "rationale": "The contract explicitly states that Confidential Information includes information conveyed in verbal form, as it mentions 'verbal form' and 'conversations' as part of the definition of Confidential Information."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-4",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    3771,
+    3936
+   ]
+  ],
+  "seconds": 43.6,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party shall, and shall cause its Representatives to, use the Confidential Information solely for the purpose of evaluating a possible Transaction.\"\n  ],\n  \"rationale\": \"Section 3(a) of the contract explicitly states that the Receiving Party must use the Confidential Information solely for the purpose of evaluating a possible Transaction, which directly supports the statement that the Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in the Agreement.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party shall, and shall cause its Representatives to, use the Confidential Information solely for the purpose of evaluating a possible Transaction."
+   ],
+   "rationale": "Section 3(a) of the contract explicitly states that the Receiving Party must use the Confidential Information solely for the purpose of evaluating a possible Transaction, which directly supports the statement that the Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in the Agreement."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-5",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1071,
+    1684
+   ],
+   [
+    3771,
+    3936
+   ],
+   [
+    3936,
+    4160
+   ],
+   [
+    4602,
+    5116
+   ]
+  ],
+  "seconds": 43.5,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party shall, and shall cause its Representatives to, use the Confidential Information solely for the purpose of evaluating a possible Transaction.\"\n  ],\n  \"rationale\": \"The contract states that the Receiving Party must use Confidential Information solely for evaluating a possible Transaction and that it must cause its Representatives (which includes employees) to comply with the obligations. This implies that employees can access Confidential Information as part of the evaluation process, but only for that specific purpose.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party shall, and shall cause its Representatives to, use the Confidential Information solely for the purpose of evaluating a possible Transaction."
+   ],
+   "rationale": "The contract states that the Receiving Party must use Confidential Information solely for evaluating a possible Transaction and that it must cause its Representatives (which includes employees) to comply with the obligations. This implies that employees can access Confidential Information as part of the evaluation process, but only for that specific purpose."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-7",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    1071,
+    1684
+   ],
+   [
+    3771,
+    3936
+   ],
+   [
+    3936,
+    4160
+   ],
+   [
+    4602,
+    5116
+   ]
+  ],
+  "seconds": 50.3,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"the Receiving Party agrees to treat the Confidential Information strictly in accordance with the provisions of this Agreement and to otherwise comply, and to cause its Representatives to comply, with all obligations hereinafter set forth.\"\n  ],\n  \"rationale\": \"The contract states that the Receiving Party must treat Confidential Information strictly in accordance with the Agreement and cause its Representatives (which include consultants, agents, and professional advisors) to comply with the obligations. This implies that the Receiving Party may share Confidential Information with some third parties as long as those third parties comply with the confidentiality terms.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "the Receiving Party agrees to treat the Confidential Information strictly in accordance with the provisions of this Agreement and to otherwise comply, and to cause its Representatives to comply, with all obligations hereinafter set forth."
+   ],
+   "rationale": "The contract states that the Receiving Party must treat Confidential Information strictly in accordance with the Agreement and cause its Representatives (which include consultants, agents, and professional advisors) to comply with the obligations. This implies that the Receiving Party may share Confidential Information with some third parties as long as those third parties comply with the confidentiality terms."
+  }
+ },
+ {
+  "doc": 539,
+  "doc_index": 104,
+  "key": "nda-8",
+  "model": "qwen3:4b",
+  "prompt": "strict",
+  "gold": "Entailment",
+  "gold_spans": [
+   [
+    14892,
+    15285
+   ],
+   [
+    15285,
+    15387
+   ]
+  ],
+  "seconds": 50.7,
+  "raw": "{\n  \"verdict\": \"entailment\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The Receiving Party may make disclosure of information contained in the Confidential Information if required by applicable law, regulation or legal or regulatory process; provided, that the Receiving Party shall have first complied with the terms of Section 9 hereof\"\n  ],\n  \"rationale\": \"The contract states that the Receiving Party may disclose Confidential Information if required by law, regulation or judicial process, but must first comply with Section 9. This implies that the Receiving Party must notify the Disclosing Party (the Company) before making such disclosures, as per the condition in Section 9.\"\n}",
+  "parsed": true,
+  "verdict": "Entailment",
+  "draft": {
+   "verdict": "entailment",
+   "confidence": 0.95,
+   "quotes": [
+    "The Receiving Party may make disclosure of information contained in the Confidential Information if required by applicable law, regulation or legal or regulatory process; provided, that the Receiving Party shall have first complied with the terms of Section 9 hereof"
+   ],
+   "rationale": "The contract states that the Receiving Party may disclose Confidential Information if required by law, regulation or judicial process, but must first comply with Section 9. This implies that the Receiving Party must notify the Disclosing Party (the Company) before making such disclosures, as per the condition in Section 9."
+  }
+ }
+]

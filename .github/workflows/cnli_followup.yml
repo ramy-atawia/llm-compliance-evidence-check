@@ -1,0 +1,76 @@
+name: cnli-followup
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: "judge (support check + reviewer LLM) or revise (revision loop)"
+        default: "judge"
+      setting:
+        description: "Draft set, e.g. qwen3-8b_plain"
+        default: "qwen3-8b_plain"
+      model:
+        description: "Ollama model for the judge or the reviser"
+        default: "qwen3:8b"
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get ContractNLI (CC BY 4.0, Koreeda and Manning 2021)
+        run: |
+          git clone --depth 1 https://github.com/stanfordnlp/contract-nli "$RUNNER_TEMP/cnli-src"
+          mkdir -p "$RUNNER_TEMP/cnli" && unzip -q "$RUNNER_TEMP/cnli-src/resources/contract-nli.zip" -d "$RUNNER_TEMP/cnli"
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-${{ inputs.model }}
+      - name: Install Ollama
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zstd
+          curl -fsSL https://ollama.com/install.sh | sh
+      - name: Start server and pull model
+        run: |
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
+          ollama pull "${{ inputs.model }}"
+          mkdir -p results
+          ollama list | tee "results/model_${{ matrix.shard }}.txt"
+      - name: Run shard
+        run: |
+          python3 src/cnli_followup.py --phase "${{ inputs.phase }}" --data "$RUNNER_TEMP/cnli/contract-nli/test.json" \
+            --drafts "data/cnli_drafts/${{ inputs.setting }}" --model "${{ inputs.model }}" \
+            --shard ${{ matrix.shard }} --shards 8 --out "results/${{ matrix.shard }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.shard }}
+          path: results/
+  collect:
+    needs: run
+    if: always() && needs.run.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: results
+          merge-multiple: true
+      - name: Commit results to a branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "followup-${{ inputs.phase }}-${{ inputs.setting }}-${{ github.run_id }}"
+          git add -f results
+          git commit -m "ContractNLI ${{ inputs.phase }}, ${{ inputs.setting }}, ${{ inputs.model }}, run ${{ github.run_id }}"
+          git push origin "HEAD"
