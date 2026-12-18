@@ -1,0 +1,7928 @@
+{
+ "pages": {
+  "sp800_53": {
+   "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+   "links": [
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/csf-pf-to-sp800-53r5-mappings.xlsx",
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53-collaboration-index-template.xlsx",
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-appj-to-r5-comparison.xlsx",
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-to-r5-comparison-workbook.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/csf-pf-to-sp800-53r5-mappings.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53-collaboration-index-template.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-appj-to-r5-comparison.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-to-r5-comparison-workbook.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r5-potential-updates.xlsx",
+    "https://csrc.nist.gov/images/icons/manifest.json"
+   ]
+  },
+  "sp800_53_rev4": {
+   "url": "https://csrc.nist.gov/pubs/sp/800/53/r4/upd3/final",
+   "links": [
+    "https://csrc.nist.gov/images/icons/manifest.json"
+   ]
+  },
+  "csf_refs": {
+   "url": "https://www.nist.gov/cyberframework/informative-references",
+   "links": []
+  },
+  "csf_refs2": {
+   "url": "https://www.nist.gov/informative-references",
+   "links": []
+  },
+  "csf_main": {
+   "url": "https://www.nist.gov/cyberframework",
+   "links": []
+  },
+  "csf_pubs": {
+   "url": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
+   "links": [
+    "https://csrc.nist.gov/images/icons/manifest.json"
+   ]
+  }
+ },
+ "files": [
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/csf-pf-to-sp800-53r5-mappings.xlsx",
+   "page": "sp800_53",
+   "bytes": 201644,
+   "sha256": "8b09e8c5bd11dcfa494d2f5beec2d32d98df934285c0214712d020abefc162f1",
+   "sheets": {
+    "README": {
+     "max_row": 1,
+     "max_col": 1,
+     "first_rows": []
+    },
+    "CSF to SP 800-53r5": {
+     "max_row": 142,
+     "max_col": 8,
+     "first_rows": [
+      [
+       "NIST Cybersecurity Framework Version 1.1 to NIST Special Publication 800-53, Revision 5, Security and Privacy Controls for Information Systems and Organizations",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Function",
+       "Category",
+       "Subcategory",
+       "NIST SP 800-53, Revision 5 Control",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Identify (ID)",
+       "Asset Management (ID.AM): The data, personnel, devices, systems, and facilities that enable the organization to achieve business purposes are identified and man",
+       "ID.AM-1: Physical devices and systems within the organization are inventoried",
+       "CM-8, PM-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-2: Software platforms and applications within the organization are inventoried",
+       "CM-8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-3: Organizational communication and data flows are mapped",
+       "AC-4, CA-3, CA-9, PL-8, SA-17",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-4: External information systems are catalogued",
+       "AC-20, PM-5, SA-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-5: Resources (e.g., hardware, devices, data, time, personnel, and software) are prioritized based on their classification, criticality, and business value",
+       "CP-2, RA-2, RA-9, SA-20, SC-6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-6: Cybersecurity roles and responsibilities for the entire workforce and third-party stakeholders (e.g., suppliers, customers, partners) are established",
+       "CP-2, PS-7, PM-2, PM-29",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Business Environment (ID.BE): The organization\u2019s mission, objectives, stakeholders, and activities are understood and prioritized; this information is used to i",
+       "ID.BE-1: The organization\u2019s role in the supply chain is identified and communicated",
+       "SR-1, SR-3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-2: The organization\u2019s place in critical infrastructure and its industry sector is identified and communicated",
+       "PM-8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-3: Priorities for organizational mission, objectives, and activities are established and communicated",
+       "PM-11",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-4: Dependencies and critical functions for delivery of critical services are established",
+       "CP-2, CP-8, PE-9, PE-11, PM-8, RA-9, SA-20, SR-2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-5: Resilience requirements to support delivery of critical services are established for all operating states (e.g. under duress/attack, during recovery, n",
+       "CP-2, CP-11, RA-9, SA-8, SA-20 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Governance (ID.GV): The policies, procedures, and processes to manage and monitor the organization\u2019s regulatory, legal, risk, environmental, and operational req",
+       "ID.GV-1: Organizational cybersecurity policy is established and communicated",
+       " -1 controls from all security control families ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.GV-2: Cybersecurity roles and responsibilities are coordinated and aligned with internal roles and external partners",
+       "PS-7, PS-9, PM-1, PM-2, PM-29",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.GV-3: Legal and regulatory requirements regarding cybersecurity, including privacy and civil liberties obligations, are understood and managed",
+       " -1 controls from all security control families",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.GV-4: Governance and risk management processes address cybersecurity risks",
+       " PM-3, PM-7, PM-9, PM-10, PM-11, PM-28,  RA-1, RA-2, RA-3, SA-2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Risk Assessment (ID.RA): The organization understands the cybersecurity risk to organizational operations (including mission, functions, image, or reputation), ",
+       "ID.RA-1: Asset vulnerabilities are identified and documented",
+       " CA-2, CA-5, CA-7, CA-8, PM-4, PM-15, RA-3, RA-5, SA-5, SA-11, SI-2, SI-4, SI-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-2: Cyber threat intelligence is received from information sharing forums and sources",
+       "PM-15, PM-16, RA-10, SI-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-3: Threats, both internal and external, are identified and documented",
+       "PM-12, PM-16, RA-3, RA-10, SI-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-4: Potential business impacts and likelihoods are identified",
+       "CP-2, PM-9, PM-11, RA-2, RA-3, RA-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-5: Threats, vulnerabilities, likelihoods, and impacts are used to determine risk",
+       "CA-2, CA-7,  PM-16, PM-28, RA-2, RA-3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-6: Risk responses are identified and prioritized",
+       "CA-5, PM-4, PM-9, PM-28, RA-7",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Risk Management Strategy (ID.RM): The organization\u2019s priorities, constraints, risk tolerances, and assumptions are established and used to support operational r",
+       "ID.RM-1: Risk management processes are established, managed, and agreed to by organizational stakeholders",
+       "PM-9, PM-28",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RM-2: Organizational risk tolerance is determined and clearly expressed",
+       "PM-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RM-3: The organization\u2019s determination of risk tolerance is informed by its role in critical infrastructure and sector specific risk analysis",
+       "PM-8, PM-9, PM-11, RA-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Supply Chain Risk Management (ID.SC):\nThe organization\u2019s priorities, constraints, risk tolerances, and assumptions are established and used to support risk deci",
+       "ID.SC-1: Cyber supply chain risk management processes are identified, established, assessed, managed, and agreed to by organizational stakeholders",
+       "PM-30, SA-9, SR-1, SR-2, SR-3, SR-5 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-2: Suppliers and third party partners of information systems, components, and services are identified, prioritized, and assessed using a cyber supply chai",
+       "PM-9, RA-3, SA-15, SR-2, SR-3, SR-5, SR-6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-3: Contracts with suppliers and third-party partners are used to implement appropriate measures designed to meet the objectives of an organization\u2019s cyber",
+       "SA-4, SA-9, SR-2, SR-3, SR-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-4: Suppliers and third-party partners are routinely assessed using audits, test results, or other forms of evaluations to confirm they are meeting their c",
+       "AU-6,  CA-2, CA-7, PS-7, SA-9, SA-11 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-5: Response and recovery planning and testing are conducted with suppliers and third-party providers",
+       "CP-2, CP-4, IR-3, IR-4, IR-8, IR-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Protect (PR)",
+       "Identity Management, Authentication and Access Control (PR.AC): Access to physical and logical assets and associated facilities is limited to authorized users, ",
+       "PR.AC-1: Identities and credentials are issued, managed, verified, revoked, and audited for authorized devices, users and processes",
+       "IA-1, IA-2, IA-3, IA-4, IA-5, IA-7, IA-8, IA-9, IA-10, IA-11, IA-12 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-2: Physical access to assets is managed and protected",
+       "PE-1, PE-2, PE-3, PE-4, PE-5, PE-6, PE-8, PE-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-3: Remote access is managed",
+       "AC-1, AC-17, AC-19, AC-20, SC-15",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-4: Access permissions and authorizations are managed, incorporating the principles of least privilege and separation of duties",
+       "AC-1, AC-2, AC-3, AC-5, AC-6, AC-14, AC-16, AC-24",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-5: Network integrity is protected (e.g., network segregation, network segmentation)",
+       "AC-4, AC-10, SC-7, SC-10, SC-20",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-6: Identities are proofed and bound to credentials and asserted in interactions",
+       "AC-16, IA-1, IA-2, IA-4, IA-5, IA-8, IA-12, PE-2, PS-3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-7: Users, devices, and other assets are authenticated (e.g., single-factor, multi-factor) commensurate with the risk of the transaction (e.g., individuals",
+       "AC-14, IA-1, IA-2, IA-3, IA-5, IA-8, IA-9, IA-10, IA-11",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Awareness and Training (PR.AT): The organization\u2019s personnel and partners are provided cybersecurity awareness education and are trained to perform their cybers",
+       "PR.AT-1: All users are informed and trained ",
+       "AT-2, PM-13, PM-14",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AT-2: Privileged users understand their roles and responsibilities ",
+       "AT-3, PM-13",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    "PF to SP 800-53r5": {
+     "max_row": 16732,
+     "max_col": 205,
+     "first_rows": [
+      [
+       "NIST Privacy Framework Version 1.0 to NIST Special Publication 800-53, Revision 5, Security and Privacy Controls for Information Systems and Organizations",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "NIST Privacy Framework Core",
+       "",
+       "",
+       "",
+       "NIST SP 800-53, Revision 5, Control",
+       "Relationship of Subcategory to Cybersecurity Framework",
+       "Key for Column F:",
+       "",
+       "A crosswalk of the NIST Privacy Framework and the Framework for Improving Critical Infrastructure Cybersecurity V1.1 (Cybersecurity Framework) is available via ",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Function",
+       "",
+       "Category",
+       "Subcategory",
+       "",
+       "",
+       "",
+       "",
+       "https://www.nist.gov/privacy-framework/resource-repository/browse/crosswalks/cybersecurity-framework-crosswalk",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "IDENTIFY-P (ID-P): Develop the organizational understanding to manage privacy risk for individuals arising from data processing.",
+       "Inventory and Mapping (ID.IM-P): Data processing by systems, products, or services is understood and informs the management of privacy risk.",
+       "ID.IM-P1: Systems/products/services that process data are inventoried.",
+       "CM-8, CM-12, CM-13, PM-5",
+       "",
+       "The Privacy Framework Subcategory aligns with the Cybersecurity Framework Subcategory, but the text has been adapted for the Privacy Framework.",
+       "The Privacy Framework Subcategory is identical to the Cybersecurity Framework Subcategory.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P2: Owners or operators (e.g., the organization or third parties such as service providers, partners, customers, and developers) and their roles with resp",
+       "CM-8(4), CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P3: Categories of individuals (e.g., customers, employees or prospective employees, consumers) whose data are being processed are inventoried.",
+       "CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P4: Data actions of the systems/products/services are inventoried.",
+       "CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P5: The purposes for the data actions are inventoried.",
+       "CM-13, PT-1, PT-2, PT-3 ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P6: Data elements within the data actions are inventoried.",
+       "CM-13, PM-5(1), PT-7",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P7: The data processing environment is identified (e.g., geographic location, internal, cloud, third parties).",
+       "CM-8, CM-12, CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P8: Data processing is mapped, illustrating the data actions and associated data elements for systems/products/services, including components; roles of th",
+       "CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Business Environment (ID.BE-P): The organization\u2019s mission, objectives, stakeholders, and activities are understood and prioritized; this information is used to",
+       "ID.BE-P1: The organization\u2019s role(s) in the data processing ecosystem are identified and communicated.",
+       "SR-1, SR-3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.BE-P2: Priorities for organizational mission, objectives, and activities are established and communicated.",
+       "PM-11",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.BE-P3: Systems/products/services that support organizational priorities are identified and key requirements communicated.",
+       "RA-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Risk Assessment (ID.RA-P): The organization understands the privacy risks to individuals and how such privacy risks may create follow-on impacts on organization",
+       "ID.RA-P1: Contextual factors related to the systems/products/services and the data actions are identified (e.g., individuals\u2019 demographics and privacy interests",
+       "CM-13, PM-5(1), PT-7, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P2: Data analytic inputs and outputs are identified and evaluated for bias.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P3: Potential problematic data actions and associated problems are identified. ",
+       "CM-13, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P4: Problematic data actions, likelihoods, and impacts are used to determine and prioritize risk.",
+       "PM-28, RA-2, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P5: Risk responses are identified, prioritized, and implemented.",
+       "CA-5, PM-4, PM-9, PM-28, RA-7, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Data Processing Ecosystem Risk Management (ID.DE-P): The organization\u2019s priorities, constraints, risk tolerance, and assumptions are established and used to sup",
+       "ID.DE-P1: Data processing ecosystem risk management policies, processes, and procedures are identified, established, assessed, managed, and agreed to by organiz",
+       "PM-30, SA-9, SR-1, SR-2, SR-3, SR-4, SR-5",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P2: Data processing ecosystem parties (e.g., service providers, customers, partners, product manufacturers, application developers) are identified, priori",
+       "PM-9, RA-3, RA-8, SA-15, SR-2, SR-3, SR-5, SR-6",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P3: Contracts with data processing ecosystem parties are used to implement appropriate measures designed to meet the objectives of an organization\u2019s priva",
+       "SA-4, SA-9, SR-2, SR-3, SR-5, SR-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P4: Interoperability frameworks or similar multi-party approaches are used to manage data processing ecosystem privacy risks. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P5: Data processing ecosystem parties are routinely assessed using audits, test results, or other forms of evaluations to confirm they are meeting their c",
+       "AU-6, CA-2, CA-7, PS-7, SA-9, SA-11",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "GOVERN-P (GV-P): Develop\u00a0and implement\u00a0the organizational governance structure to enable an ongoing understanding of the organization\u2019s risk management prioriti",
+       "Governance Policies, Processes, and Procedures (GV.PO-P): The policies, processes, and procedures to manage and monitor the organization\u2019s regulatory, legal, ri",
+       "GV.PO-P1: Organizational privacy values and policies (e.g., conditions on data processing such as data uses or retention periods, individuals\u2019 prerogatives with",
+       "all -1 controls",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P2: Processes to instill organizational privacy values within system/product/service development and operations are established and in place.",
+       "PM-3, PM-23, SA-2, SA-3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P3: Roles and responsibilities for the workforce are established with respect to privacy. ",
+       "all -1 controls, CP-2, PM-2, PM-3, PM-13, PM-18, PM-19, PM-29, PS-7, PS-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P4: Privacy roles and responsibilities are coordinated and aligned with third-party stakeholders (e.g., service providers, customers, partners).",
+       "PM-18, PM-19, PM-29",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P5: Legal, regulatory, and contractual requirements regarding privacy are understood and managed.",
+       "all -1 controls",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P6: Governance and risk management policies, processes, and procedures address privacy risks.",
+       "PM-3, PM-7, PM-9, PM-10, PM-11, PM-18, PM-19, PM-23, PM-28, RA-1, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Risk Management Strategy (GV.RM-P): The organization\u2019s priorities, constraints, risk tolerances, and assumptions are established and used to support operational",
+       "GV.RM-P1: Risk management processes are established, managed, and agreed to by organizational stakeholders.",
+       "PM-9, PM-28",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.RM-P2: Organizational risk tolerance is determined and clearly expressed.",
+       "PM-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.RM-P3: The organization\u2019s determination of risk tolerance is informed by its role(s) in the data processing ecosystem.",
+       "PM-28",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Awareness and Training (GV.AT-P): The organization\u2019s workforce and third parties engaged in data processing are provided privacy awareness education and are tra",
+       "GV.AT-P1: The workforce is informed and trained on its roles and responsibilities. ",
+       "AT-2, AT-3, AT-3(3), AT-3(5), PM-13, PM-14",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.AT-P2: Senior executives understand their roles and responsibilities.",
+       "AT-3, PM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.AT-P3: Privacy personnel understand their roles and responsibilities.",
+       "AT-3, AT-3(3), AT-3(5), CP-3, IR-2, IR-2(3), PM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.AT-P4: Third parties (e.g., service providers, customers, partners) understand their roles and responsibilities.",
+       "AT-3, PS-7, SA-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Monitoring and Review (GV.MT-P): The policies, processes, and procedures for ongoing review of the organization\u2019s privacy posture are understood and inform the ",
+       "GV.MT-P1: Privacy risk is re-evaluated on an ongoing basis and as key factors, including the organization\u2019s business environment (e.g., introduction of new tech",
+       "CA-7, CA-7(4), CM-4, CM-13, PM-5(1), RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.MT-P2: Privacy values, policies, and training are reviewed and any updates are communicated. ",
+       "all -1 controls",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.MT-P3: Policies, processes, and procedures for assessing compliance with legal requirements and privacy policies are established and in place.",
+       "CA-2, CA-7, PM-14, PM-31",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53-collaboration-index-template.xlsx",
+   "page": "sp800_53",
+   "bytes": 111690,
+   "sha256": "164985d7d12a9591114acd269d0eb725348aa27567f3016275f309aa3e2437c7",
+   "sheets": {
+    "Description": {
+     "max_row": 30,
+     "max_col": 2,
+     "first_rows": [
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       "Security and Privacy Control Collaboration Index Template\n\nThis collaboration index template supports information security and privacy program collaboration to "
+      ],
+      [
+       "",
+       "NIST SP 800-53, Revision 5 can be accessed from: https://doi.org/10.6028/NIST.SP.800-53r5 "
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ]
+    },
+    "Collaboration Index Template": {
+     "max_row": 1250,
+     "max_col": 3,
+     "first_rows": [
+      [
+       "ACCESS CONTROL FAMILY",
+       "",
+       ""
+      ],
+      [
+       "Control",
+       "Control Name",
+       "Collaboration Index Value"
+      ],
+      [
+       "Number",
+       "Control Enhancement Name",
+       ""
+      ],
+      [
+       "AC-1",
+       "Policy and Procedures  ",
+       ""
+      ],
+      [
+       "AC-2",
+       "Account Management",
+       ""
+      ],
+      [
+       "AC-2(1)",
+       "automated system account management",
+       ""
+      ],
+      [
+       "AC-2(2)",
+       "automated temporary and emergency account management",
+       ""
+      ],
+      [
+       "AC-2(3)",
+       "disable accounts",
+       ""
+      ],
+      [
+       "AC-2(4)",
+       "automated audit actions",
+       ""
+      ],
+      [
+       "AC-2(5)",
+       "inactivity logout",
+       ""
+      ],
+      [
+       "AC-2(6)",
+       "dynamic privilege management",
+       ""
+      ],
+      [
+       "AC-2(7)",
+       "privileged user accounts",
+       ""
+      ],
+      [
+       "AC-2(8)",
+       "dynamic account management",
+       ""
+      ],
+      [
+       "AC-2(9)",
+       "restrictions on use of shared and group accounts",
+       ""
+      ],
+      [
+       "AC-2(10)",
+       "shared and group account credential change",
+       ""
+      ],
+      [
+       "AC-2(11)",
+       "",
+       ""
+      ],
+      [
+       "AC-2(12)",
+       "account monitoring for atypical usage",
+       ""
+      ],
+      [
+       "AC-2(13)",
+       "disable accounts for high-risk individuals",
+       ""
+      ],
+      [
+       "AC-3",
+       "Access Enforcement",
+       ""
+      ],
+      [
+       "AC-3(1)",
+       "restricted access to privileged function",
+       ""
+      ],
+      [
+       "AC-3(2)",
+       "dual authorization",
+       ""
+      ],
+      [
+       "AC-3(3)",
+       "mandatory access control",
+       ""
+      ],
+      [
+       "AC-3(4)",
+       "discretionary access control",
+       ""
+      ],
+      [
+       "AC-3(5)",
+       "security-relevant information",
+       ""
+      ],
+      [
+       "AC-3(6)",
+       "protection of user and system information",
+       ""
+      ],
+      [
+       "AC-3(7)",
+       "role-based access control",
+       ""
+      ],
+      [
+       "AC-3(8)",
+       "revocation of access authorizations",
+       ""
+      ],
+      [
+       "AC-3(9)",
+       "controlled release",
+       ""
+      ],
+      [
+       "AC-3(10)",
+       "audited override of access control mechanisms",
+       ""
+      ],
+      [
+       "AC-3(11)",
+       "restrict access to specific information types",
+       ""
+      ],
+      [
+       "AC-3(12)",
+       "assert and enforce application access",
+       ""
+      ],
+      [
+       "AC-3(13)",
+       "attribute-based access control",
+       ""
+      ],
+      [
+       "AC-3(14)",
+       "individual access",
+       ""
+      ],
+      [
+       "AC-3(15)",
+       "discretionary and mandatory access control",
+       ""
+      ],
+      [
+       "AC-4",
+       "Information Flow Enforcement",
+       ""
+      ],
+      [
+       "AC-4(1)",
+       "object security and privacy attributes",
+       ""
+      ],
+      [
+       "AC-4(2)",
+       "processing domains",
+       ""
+      ],
+      [
+       "AC-4(3)",
+       "dynamic information flow control",
+       ""
+      ],
+      [
+       "AC-4(4)",
+       "flow control of encrypted information",
+       ""
+      ],
+      [
+       "AC-4(5)",
+       "embedded data types",
+       ""
+      ]
+     ]
+    },
+    "Printable": {
+     "max_row": 1210,
+     "max_col": 3,
+     "first_rows": [
+      [
+       "AWARENESS AND TRAINING FAMILY",
+       "",
+       ""
+      ],
+      [
+       "Control",
+       "Control Name",
+       "Collaboration Index Value"
+      ],
+      [
+       "Number",
+       "Control Enhancement Name",
+       ""
+      ],
+      [
+       "AC-1",
+       "Policy and Procedures  ",
+       ""
+      ],
+      [
+       "AC-2",
+       "Account Management",
+       ""
+      ],
+      [
+       "AC-2(1)",
+       "automated system account management",
+       ""
+      ],
+      [
+       "AC-2(2)",
+       "automated temporary and emergency account management",
+       ""
+      ],
+      [
+       "AC-2(3)",
+       "disable accounts",
+       ""
+      ],
+      [
+       "AC-2(4)",
+       "automated audit actions",
+       ""
+      ],
+      [
+       "AC-2(5)",
+       "inactivity logout",
+       ""
+      ],
+      [
+       "AC-2(6)",
+       "dynamic privilege management",
+       ""
+      ],
+      [
+       "AC-2(7)",
+       "privileged user accounts",
+       ""
+      ],
+      [
+       "AC-2(8)",
+       "dynamic account management",
+       ""
+      ],
+      [
+       "AC-2(9)",
+       "restrictions on use of shared and group accounts",
+       ""
+      ],
+      [
+       "AC-2(10)",
+       "shared and group account credential change",
+       ""
+      ],
+      [
+       "AC-2(11)",
+       "usage conditions",
+       ""
+      ],
+      [
+       "AC-2(12)",
+       "account monitoring for atypical usage",
+       ""
+      ],
+      [
+       "AC-2(13)",
+       "disable accounts for high-risk individuals",
+       ""
+      ],
+      [
+       "AC-3",
+       "Access Enforcement",
+       ""
+      ],
+      [
+       "AC-3(1)",
+       "restricted access to privileged function",
+       ""
+      ],
+      [
+       "AC-3(2)",
+       "dual authorization",
+       ""
+      ],
+      [
+       "AC-3(3)",
+       "mandatory access control",
+       ""
+      ],
+      [
+       "AC-3(4)",
+       "discretionary access control",
+       ""
+      ],
+      [
+       "AC-3(5)",
+       "security-relevant information",
+       ""
+      ],
+      [
+       "AC-3(6)",
+       "protection of user and system information",
+       ""
+      ],
+      [
+       "AC-3(7)",
+       "role-based access control",
+       ""
+      ],
+      [
+       "AC-3(8)",
+       "revocation of access authorizations",
+       ""
+      ],
+      [
+       "AC-3(9)",
+       "controlled release",
+       ""
+      ],
+      [
+       "AC-3(10)",
+       "audited override of access control mechanisms",
+       ""
+      ],
+      [
+       "AC-3(11)",
+       "restrict access to specific information types",
+       ""
+      ],
+      [
+       "AC-3(12)",
+       "assert and enforce application access",
+       ""
+      ],
+      [
+       "AC-3(13)",
+       "attribute-based access control",
+       ""
+      ],
+      [
+       "AC-3(14)",
+       "individual access",
+       ""
+      ],
+      [
+       "AC-3(15)",
+       "discretionary and mandatory access control",
+       ""
+      ],
+      [
+       "AC-4",
+       "Information Flow Enforcement",
+       ""
+      ],
+      [
+       "AC-4(1)",
+       "object security and privacy attributes",
+       ""
+      ],
+      [
+       "AC-4(2)",
+       "processing domains",
+       ""
+      ],
+      [
+       "AC-4(3)",
+       "dynamic information flow control",
+       ""
+      ],
+      [
+       "AC-4(4)",
+       "flow control of encrypted information",
+       ""
+      ],
+      [
+       "AC-4(5)",
+       "embedded data types",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-appj-to-r5-comparison.xlsx",
+   "page": "sp800_53",
+   "bytes": 170848,
+   "sha256": "d6307e5ca1e74863efb0c3fc086f757d431157de76c6e6e664cdf50754f3bf75",
+   "sheets": {
+    "SP 800-53 Rev 4 App J to Rev 5": {
+     "max_row": 7275,
+     "max_col": 6,
+     "first_rows": [
+      [
+       "800-53 Rev. 4 (Appendix J) Control  ",
+       "800-53 Rev. 5 Controls",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AP-1: Authority to Collect",
+       "PT-2: Authority to Process Personally Identifiable Information",
+       "",
+       "NIST SP 800-53, Revision 4 (Appendix J) Privacy Controls Comparison to Revision 5",
+       "",
+       ""
+      ],
+      [
+       "AP-2: Purpose Specification",
+       "PT-3: Personally Identifiable Information Processing Purposes",
+       "",
+       "This document is intended to support organizations who have been using the privacy controls in Appendix J in NIST Special Publication (SP) 800-53, Security and ",
+       "",
+       ""
+      ],
+      [
+       "AR-1: Governance and Privacy Program",
+       "PM-3: Information Security and Privacy Resources\nPM-18: Privacy Program Plan\nPM-19: Privacy Program Leadership Role",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-2: Privacy Impact and Risk Assessment",
+       "RA-3: Risk Assessment\nRA-8: Privacy Impact Assessment",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-3: Privacy Requirements for Contractors and Service Providers",
+       "SA-1: Policies and Procedures\nSA-4: Acquisition Process\nSA-9: External System Services",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-4: Privacy Monitoring and Auditing",
+       "CA-2: Control Assessments",
+       "",
+       "Note: This document is only intended to provide pointers to how Appendix J controls evolved in the integrated catalog of security and privacy controls for Revis",
+       "",
+       ""
+      ],
+      [
+       "AR-5: Privacy Awareness and Training",
+       "AT-1: Policies and Procedures\nAT-2: Literacy Training and Awareness\nAT-3: Role-based Training\nPL-4: Rules of Behavior",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-6: Privacy Reporting",
+       "PM-27: Privacy Reporting",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-7: Privacy-Enhanced System Design and Development",
+       "No specific control reflects AR-7, but there are discretionary control enhancements that relate to automation.",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-8: Accounting of Disclosures",
+       "PM-21: Accounting of Disclosures",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DI-1: Data Quality  ",
+       "PM-22: Personally Identifiable Information Quality Management\nSI-18: Personally Identifiable Information Quality Operations",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DI-2: Data Integrity and Data Integrity Board",
+       "PM-24: Data Integrity Board\nSI-1: Policies and Procedures",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DM-1: Minimization of Personally Identifiable Information",
+       "SA-8(33): Security and Privacy Engineering Principles | Minimization\nPM-5(1): System Inventory | Inventory of Personally Identifiable Information\nSI-12(1): Info",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DM-2: Data Retention and Disposal",
+       "MP-6: Media Sanitization\nSI-12: Information Management and Retention\nSI-12(3): Information Management and Retention |Information Disposal",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DM-3: Minimization of PII used in Testing, Training, and Research",
+       "PM-25: Minimization of Personally Identifiable Information used in Testing, Training, and Research\nSI-12(2): Information Management and Retention | Minimize Per",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-1: Consent",
+       "PT-4: Consent",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-2: Individual Access",
+       "AC-1: Policies and Procedures\nAC-3(14): Access Enforcement | Individual Access\nPM-20: Dissemination of Privacy Program Information\nPT-5: Privacy Notice\nPT-6: Sy",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-3: Redress",
+       "PM-22: Personally Identifiable Information Quality Management\nSI-18: Personally Identifiable Information Quality Operations\nSI-18(4): Personally Identifiable In",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-4: Complaint Management",
+       "PM-26: Complaint Management",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "SE-1: Inventory of Personally Identifiable Information",
+       "PM-5(1): System Inventory | Inventory of Personally Identifiable Information",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "SE-2: Privacy Incident Response",
+       "IR-8: Incident Response Plan\nIR-8(1): Incident Response Plan | Breaches ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "TR-1: Privacy Notice",
+       "PT-5: Privacy Notice\nPT-5(1): Privacy Notice | Just-In-Time Notice",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "TR-2: System of Records Notices and Privacy Act Statements",
+       "PT-5(2): Privacy Notice | Privacy Act Statements\nPT-6: System of Records Notice",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "TR-3: Dissemination of Privacy Program Information",
+       "PM-20: Dissemination of Privacy Program Information",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "UL-1: Internal Use",
+       "PT-3: Personally Identifiable Information Processing Purposes",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "UL-2: Information Sharing with Third Parties",
+       "AC-21: Information Sharing\nAT-3(5): Role-based Training | Processing Personally Identifiable Information\nAU-2: Event Logging\nPT-2: Authority to Process Personal",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-to-r5-comparison-workbook.xlsx",
+   "page": "sp800_53",
+   "bytes": 167183,
+   "sha256": "94465ffc5584e0c968342cfe0492f1c31b2854bed8b61914bf517651a5664570",
+   "sheets": {
+    "Introduction": {
+     "max_row": 237,
+     "max_col": 16,
+     "first_rows": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Introduction",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Purpose",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Worksheets:",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Legend",
+       "",
+       "Defines the nomenclature used in the various worksheets",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Rev4 - Rev5 Compared",
+       "",
+       "Detail of changes between the versions",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Reference documents:",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "NIST Special Publication 800-53 Revision 4   Security and Privacy Controls for Federal Information Systems and Organizations, April 2013 (with 15 January 2014 u",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "NIST Special Publication 800-53 Revision 5   Security and Privacy Controls for Federal Information Systems and Organizations, September 2020",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Acknowledgements",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Thanks to the diligent and insightful contributors to this project: ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "David Black",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Jason Bober",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Christopher Buehler",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Martin Falck",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Eric Mann",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Pam Miller",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    "Legend": {
+     "max_row": 24,
+     "max_col": 5,
+     "first_rows": [
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Change Notation",
+       "Explanation",
+       "",
+       "Column Heading",
+       "Explanation"
+      ],
+      [
+       "New base control",
+       "A base control that did not exist in Rev 4.",
+       "",
+       "Rev 5 Control\nNumber",
+       "Rev 5 Control number"
+      ],
+      [
+       "New control enhancement",
+       "A new enhancement either of a Rev 4 base control or a new base control.",
+       "",
+       "Rev 5 Control Name",
+       "Rev 5 Control name"
+      ],
+      [
+       "Withdrawn",
+       "Withdrawn in Rev5. Previously withdrawn controls (in Rev4) are considered unchanged.\u00a0\nDetail column will typically include, \u201cIncorporated into Control AA-n(k)\u201d",
+       "",
+       "More than editorial or administrative change? \n(Y/N)",
+       "Any change that is deemed to impact the implementation or testing of controls in SP 800-53, or significant changes to security documentation, is marked \"Y\"\nNote"
+      ],
+      [
+       "Changes title",
+       "A control whose title has been modified",
+       "",
+       "Changes\n",
+       "This field contains either a \"N\", or one or more notations taken from the Change Notation column. \n"
+      ],
+      [
+       "Adds control text",
+       "Additional text has been added to the definition of the control, whether base control or enhancement. Changes and additions to parameters are considered separat",
+       "",
+       "Change Details",
+       "This field contains a brief description of the change.\n"
+      ],
+      [
+       "Adds parameter",
+       "A new parameter has been added. Typically, the new parameter is quoted or characterized in the detail column.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Changes control text",
+       "Refers to the definition of the control, whether base control or enhancement. ",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Changes parameter",
+       "The text of an existing parameter has been modified.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Removes parameter",
+       "Typically, the removed parameter is given in the detail column.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Adds discussion",
+       "Where none existed in Rev4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Changes discussion",
+       "Changes to existing discussion are typically characterized (e.g., \u201cadds privacy references\u201d).",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Adds to Privacy Control Baseline (SP 800-53B)",
+       "Control or control enhancement added to the SP 800-53B Privacy Control Baseline\n\nNote: Inclusion in the New Privacy Control Baseline is indicated as \"N\" for \"Mo",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Adds to [(selection: one or more) L, M, H] Security Control Baseline(s) (SP 800-53B)",
+       "Control or control enhancement added to the SP 800-53B Security Control Baseline",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Salmon Pink Shading",
+       "Used to identify controls and enhancements new to Rev5.  \n\nThese new control and control enhancements are also indicated in the Change Elements Column (Column H",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Dark Gray Shading",
+       "Used to identify controls and enhancements that were withdrawn in Rev5.  \n\nWithdrawn control and control enhancements are also indicated in the Change Elements ",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Light Gray Shading",
+       "Used to identify controls and enhancement that were withdrawn in previous versions.\n\nWithdrawn control and control enhancements are also indicated in the Change",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "No Shading",
+       "Used to identify controls and control enhancements that are unchanged from Rev4 to Rev5.  \n\nControls and control enhancemnets that were unchanged are also indic",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    "Rev4 Rev5 Compared": {
+     "max_row": 1191,
+     "max_col": 12,
+     "first_rows": [
+      [
+       "Rev 5\nUpdate",
+       "NIST SP 800-53 Rev 5 Controls",
+       "NIST SP 800-53B Control Baselines",
+       "",
+       "",
+       "",
+       " More than editorial or administrative change? \n(Y/N)",
+       "Changed Elements",
+       "Change Details",
+       "SORT-AS",
+       "",
+       ""
+      ],
+      [
+       "ID",
+       "TITLE",
+       "Privacy",
+       "L",
+       "M",
+       "H",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AC-1",
+       "(Access Control)\nPolicy and Procedures",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Y",
+       "Changes title\nChanges control text\nAdds control text\nAdds parameter\nChanges discussion\nAdds to Privacy Control Baseline (SP 800-53B)",
+       "Title changed from 'Access Control Policy and Procedures'\nRequires selection (one or more) of organization-level; mission/business process-level; system-level A",
+       "AC-01-00",
+       "",
+       ""
+      ],
+      [
+       "AC-2",
+       "Account Management",
+       "",
+       "X",
+       "X",
+       "X",
+       "Y",
+       "\nRemoves parameter\nAdds parameter\nChanges discussion",
+       "Removes parameter for system account types \nAdds prerequisite and criteria parameter for group and role membership\nAdds access authorizations parameter for attr",
+       "AC-02-00",
+       "",
+       ""
+      ],
+      [
+       "AC-2(1)",
+       "Account Management | Automated System Account Management",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Changes control text\nAdds parameter\nChanges discussion",
+       "New parameter requires specifying the automated mechanisms used to support the management of system accounts",
+       "AC-02-01",
+       "",
+       ""
+      ],
+      [
+       "AC-2(2)",
+       "Account Management | Automated Temporary and Emergency Account Management ",
+       "",
+       "",
+       "X",
+       "X",
+       "N",
+       "Changes title\nChanges discussion\n",
+       "Title changed from 'Removal of Temporary / Emergency Accounts'\nAmplifies the benefits of automated removal or disabling\n",
+       "AC-02-02",
+       "",
+       ""
+      ],
+      [
+       "AC-2(3)",
+       "Account Management | Disable Accounts",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Changes title\nChanges control text\n",
+       "Title changed from 'Disable Inactive Accounts'\nControl text enumerates conditions upon which to disable accounts, beyond those that are inactive",
+       "AC-02-03",
+       "",
+       ""
+      ],
+      [
+       "AC-2(4)",
+       "Account Management | Automated Audit Actions",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Changes control text\nRemoves parameter\nAdds discussion",
+       "Removes parameter for notifying organization-defined personnel or roles",
+       "AC-02-04",
+       "",
+       ""
+      ],
+      [
+       "AC-2(5)",
+       "Account Management | Inactivity Logout",
+       "",
+       "",
+       "X",
+       "X",
+       "N",
+       "Adds discussion\nAdds to M Security Control Baseline (SP 800-53B)",
+       "Discussion explains this is user-required behavior rather than automated, which is covered by AC-11",
+       "AC-02-05",
+       "",
+       ""
+      ],
+      [
+       "AC-2(6)",
+       "Account Management | Dynamic Privilege Management",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-02-06",
+       "",
+       ""
+      ],
+      [
+       "AC-2(7)",
+       "Account Management | Privileged User Accounts",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes control text\nAdds parameter\nRemoves parameter\nChanges discussion",
+       "New parameter requires the use of either role-based or  attribute-based access scheme to establish and administer privileged user accounts \nNew control text add",
+       "AC-02-07",
+       "",
+       ""
+      ],
+      [
+       "AC-2(8)",
+       "Account Management | Dynamic Account Management",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes title\nChanges control text\nChanges discussion",
+       "Title changed from 'Dynamic Account Creation'\nControl text addresses the full life cycle of account management, not just account creation ",
+       "AC-02-08",
+       "",
+       ""
+      ],
+      [
+       "AC-2(9)",
+       "Account Management | Restrictions On Use of Shared and Group Accounts",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Adds discussion",
+       "Amplifies the\u00a0need for organizations to consider the increased risk due to the lack of accountability with such accounts",
+       "AC-02-09",
+       "",
+       ""
+      ],
+      [
+       "AC-2(10)",
+       "Account Management | Shared and Group Account Credential Change",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Withdrawn",
+       "Incorporated into AC-2k",
+       "AC-02-10",
+       "",
+       ""
+      ],
+      [
+       "AC-2(11)",
+       "Account Management | Usage Conditions",
+       "",
+       "",
+       "",
+       "X",
+       "Y",
+       "Changes parameter\nChanges discussion\n",
+       "Changes parameter from \u201cinformation system accounts\u201d to more generic \u201csystem account\u201d \nDiscussion amplifies the benefits of usage conditions",
+       "AC-02-11",
+       "",
+       ""
+      ],
+      [
+       "AC-2(12)",
+       "Account Management | Account Monitoring for Atypical Usage",
+       "",
+       "",
+       "",
+       "X",
+       "N",
+       "Changes discussion",
+       "Discussion amplifies the impact to privacy",
+       "AC-02-12",
+       "",
+       ""
+      ],
+      [
+       "AC-2(13)",
+       "Account Management | Disable Accounts for High-Risk Individuals",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Adds parameter\nAdds to M Security Control Baseline (SP 800-53B)\n",
+       "New parameter addresses specifically significant risks for individuals",
+       "AC-02-13",
+       "",
+       ""
+      ],
+      [
+       "AC-3",
+       "Access Enforcement",
+       "",
+       "X",
+       "X",
+       "X",
+       "N",
+       "Changes discussion",
+       "Adds 'privacy'",
+       "AC-03-00",
+       "",
+       ""
+      ],
+      [
+       "AC-3(1)",
+       "Access Enforcement | Restricted Access to Privileged Functions",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "Previously withdrawn in Rev4; Incorporated into AC-6",
+       "AC-03-01",
+       "",
+       ""
+      ],
+      [
+       "AC-3(2)",
+       "Access Enforcement | Dual Authorization",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Discusses meaning and use of dual authorization",
+       "AC-03-02",
+       "",
+       ""
+      ],
+      [
+       "AC-3(3)",
+       "Access Enforcement | Mandatory Access Control",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Expands discussion of MAC",
+       "AC-03-03",
+       "",
+       ""
+      ],
+      [
+       "AC-3(4)",
+       "Access Enforcement | Discretionary Access Control",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Changes \"sensitivity level\" to \"impact or classification level\"",
+       "AC-03-04",
+       "",
+       ""
+      ],
+      [
+       "AC-3(5)",
+       "Access Enforcement | Security-Relevant Information",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-03-05",
+       "",
+       ""
+      ],
+      [
+       "AC-3(6)",
+       "Access Enforcement | Protection of User and System Information",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "Previously withdrawn in Rev4; Incorporated into MP-4 and SC-28 ",
+       "AC-03-06",
+       "",
+       ""
+      ],
+      [
+       "AC-3(7)",
+       "Access Enforcement | Role-Based Access Control",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Adds discussion of potential for RBAC to increase privacy and security risk",
+       "AC-03-07",
+       "",
+       ""
+      ],
+      [
+       "AC-3(8)",
+       "Access Enforcement | Revocation of Access Authorizations",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "\u00a0",
+       "AC-03-08",
+       "",
+       ""
+      ],
+      [
+       "AC-3(9)",
+       "Access Enforcement | Controlled Release",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes control text\nChanges discussion",
+       "Does not change intent",
+       "AC-03-09",
+       "",
+       ""
+      ],
+      [
+       "AC-3(10)",
+       "Access Enforcement | Audited Override of Access Control Mechanisms",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Adds parameter\nAdds discussion",
+       "Adds parameter for roles\u00a0that can override automated access control mechanisms ",
+       "AC-03-10",
+       "",
+       ""
+      ],
+      [
+       "AC-3(11)",
+       "Access Enforcement | Restrict Access to Specific Information Types",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Restrict direct access to data repositories containing specific data types",
+       "AC-03-11",
+       "",
+       ""
+      ],
+      [
+       "AC-3(12)",
+       "Access Enforcement | Assert and Enforce Application Access",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Require applications to assert, as part of the installation process, the access needed to the following system applications and functions\nProvide an enforcement",
+       "AC-03-12",
+       "",
+       ""
+      ],
+      [
+       "AC-3(13)",
+       "Access Enforcement | Attribute-Based Access Control",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Enforce attribute-based access control policy over defined subjects and objects and control access based upon attributes to assume access permissions",
+       "AC-03-13",
+       "",
+       ""
+      ],
+      [
+       "AC-3(14)",
+       "Access Enforcement | Individual Access",
+       "X",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement\nAdds to Privacy Control Baseline (SP 800-53B)",
+       "Mechanisms for individuals to have access to PII\nIncorporates individual access elements of withdrawn App J control IP-2",
+       "AC-03-14",
+       "",
+       ""
+      ],
+      [
+       "AC-3(15)",
+       "Access Enforcement | Discretionary and Mandatory Access Control",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Enforce mandatory and discretionary policy over covered subjects and objects as specified in the policy",
+       "AC-03-15",
+       "",
+       ""
+      ],
+      [
+       "AC-4",
+       "Information Flow Enforcement",
+       "",
+       "",
+       "X",
+       "X",
+       "N",
+       "Changes discussion",
+       "Provides detailed discussion of information flow and information flow enforcement policies. Adds explicit applicability to DNS and routing.\u00a0",
+       "AC-04-00",
+       "",
+       ""
+      ],
+      [
+       "AC-4(1)",
+       "Information Flow Enforcement | Object Security and Privacy Attributes",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes title \nAdds control text\nChanges discussion",
+       "Title changed from 'Object Security Attributes'\nAdds privacy to control text\nDiscussion includes PII",
+       "AC-04-01",
+       "",
+       ""
+      ],
+      [
+       "AC-4(2)",
+       "Information Flow Enforcement | Processing Domains",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-04-02",
+       "",
+       ""
+      ],
+      [
+       "AC-4(3)",
+       "Information Flow Enforcement | Dynamic Information Flow Control",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes control text\nChanges parameter",
+       "Drops 'dynamic' from the control text\nRevised parameter that now specifies 'information flow control'",
+       "AC-04-03",
+       "",
+       ""
+      ],
+      [
+       "AC-4(4)",
+       "Information Flow Enforcement | Flow Control of Encrypted Information",
+       "",
+       "",
+       "",
+       "X",
+       "Y",
+       "Changes title\nAdds parameter\nAdds to H Security Control Baseline (SP 800-53B)",
+       "Title changed from 'Content Check Encrypted Information'\nAdded parameter for information flow control mechanisms ",
+       "AC-04-04",
+       "",
+       ""
+      ],
+      [
+       "AC-4(5)",
+       "Information Flow Enforcement | Embedded Data Types",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-04-05",
+       "",
+       ""
+      ],
+      [
+       "AC-4(6)",
+       "Information Flow Enforcement | Metadata",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-04-06",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/csf-pf-to-sp800-53r5-mappings.xlsx",
+   "page": "sp800_53",
+   "bytes": 201644,
+   "sha256": "8b09e8c5bd11dcfa494d2f5beec2d32d98df934285c0214712d020abefc162f1",
+   "sheets": {
+    "README": {
+     "max_row": 1,
+     "max_col": 1,
+     "first_rows": []
+    },
+    "CSF to SP 800-53r5": {
+     "max_row": 142,
+     "max_col": 8,
+     "first_rows": [
+      [
+       "NIST Cybersecurity Framework Version 1.1 to NIST Special Publication 800-53, Revision 5, Security and Privacy Controls for Information Systems and Organizations",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Function",
+       "Category",
+       "Subcategory",
+       "NIST SP 800-53, Revision 5 Control",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Identify (ID)",
+       "Asset Management (ID.AM): The data, personnel, devices, systems, and facilities that enable the organization to achieve business purposes are identified and man",
+       "ID.AM-1: Physical devices and systems within the organization are inventoried",
+       "CM-8, PM-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-2: Software platforms and applications within the organization are inventoried",
+       "CM-8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-3: Organizational communication and data flows are mapped",
+       "AC-4, CA-3, CA-9, PL-8, SA-17",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-4: External information systems are catalogued",
+       "AC-20, PM-5, SA-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-5: Resources (e.g., hardware, devices, data, time, personnel, and software) are prioritized based on their classification, criticality, and business value",
+       "CP-2, RA-2, RA-9, SA-20, SC-6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.AM-6: Cybersecurity roles and responsibilities for the entire workforce and third-party stakeholders (e.g., suppliers, customers, partners) are established",
+       "CP-2, PS-7, PM-2, PM-29",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Business Environment (ID.BE): The organization\u2019s mission, objectives, stakeholders, and activities are understood and prioritized; this information is used to i",
+       "ID.BE-1: The organization\u2019s role in the supply chain is identified and communicated",
+       "SR-1, SR-3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-2: The organization\u2019s place in critical infrastructure and its industry sector is identified and communicated",
+       "PM-8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-3: Priorities for organizational mission, objectives, and activities are established and communicated",
+       "PM-11",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-4: Dependencies and critical functions for delivery of critical services are established",
+       "CP-2, CP-8, PE-9, PE-11, PM-8, RA-9, SA-20, SR-2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.BE-5: Resilience requirements to support delivery of critical services are established for all operating states (e.g. under duress/attack, during recovery, n",
+       "CP-2, CP-11, RA-9, SA-8, SA-20 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Governance (ID.GV): The policies, procedures, and processes to manage and monitor the organization\u2019s regulatory, legal, risk, environmental, and operational req",
+       "ID.GV-1: Organizational cybersecurity policy is established and communicated",
+       " -1 controls from all security control families ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.GV-2: Cybersecurity roles and responsibilities are coordinated and aligned with internal roles and external partners",
+       "PS-7, PS-9, PM-1, PM-2, PM-29",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.GV-3: Legal and regulatory requirements regarding cybersecurity, including privacy and civil liberties obligations, are understood and managed",
+       " -1 controls from all security control families",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.GV-4: Governance and risk management processes address cybersecurity risks",
+       " PM-3, PM-7, PM-9, PM-10, PM-11, PM-28,  RA-1, RA-2, RA-3, SA-2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Risk Assessment (ID.RA): The organization understands the cybersecurity risk to organizational operations (including mission, functions, image, or reputation), ",
+       "ID.RA-1: Asset vulnerabilities are identified and documented",
+       " CA-2, CA-5, CA-7, CA-8, PM-4, PM-15, RA-3, RA-5, SA-5, SA-11, SI-2, SI-4, SI-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-2: Cyber threat intelligence is received from information sharing forums and sources",
+       "PM-15, PM-16, RA-10, SI-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-3: Threats, both internal and external, are identified and documented",
+       "PM-12, PM-16, RA-3, RA-10, SI-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-4: Potential business impacts and likelihoods are identified",
+       "CP-2, PM-9, PM-11, RA-2, RA-3, RA-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-5: Threats, vulnerabilities, likelihoods, and impacts are used to determine risk",
+       "CA-2, CA-7,  PM-16, PM-28, RA-2, RA-3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RA-6: Risk responses are identified and prioritized",
+       "CA-5, PM-4, PM-9, PM-28, RA-7",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Risk Management Strategy (ID.RM): The organization\u2019s priorities, constraints, risk tolerances, and assumptions are established and used to support operational r",
+       "ID.RM-1: Risk management processes are established, managed, and agreed to by organizational stakeholders",
+       "PM-9, PM-28",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RM-2: Organizational risk tolerance is determined and clearly expressed",
+       "PM-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.RM-3: The organization\u2019s determination of risk tolerance is informed by its role in critical infrastructure and sector specific risk analysis",
+       "PM-8, PM-9, PM-11, RA-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Supply Chain Risk Management (ID.SC):\nThe organization\u2019s priorities, constraints, risk tolerances, and assumptions are established and used to support risk deci",
+       "ID.SC-1: Cyber supply chain risk management processes are identified, established, assessed, managed, and agreed to by organizational stakeholders",
+       "PM-30, SA-9, SR-1, SR-2, SR-3, SR-5 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-2: Suppliers and third party partners of information systems, components, and services are identified, prioritized, and assessed using a cyber supply chai",
+       "PM-9, RA-3, SA-15, SR-2, SR-3, SR-5, SR-6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-3: Contracts with suppliers and third-party partners are used to implement appropriate measures designed to meet the objectives of an organization\u2019s cyber",
+       "SA-4, SA-9, SR-2, SR-3, SR-5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-4: Suppliers and third-party partners are routinely assessed using audits, test results, or other forms of evaluations to confirm they are meeting their c",
+       "AU-6,  CA-2, CA-7, PS-7, SA-9, SA-11 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "ID.SC-5: Response and recovery planning and testing are conducted with suppliers and third-party providers",
+       "CP-2, CP-4, IR-3, IR-4, IR-8, IR-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Protect (PR)",
+       "Identity Management, Authentication and Access Control (PR.AC): Access to physical and logical assets and associated facilities is limited to authorized users, ",
+       "PR.AC-1: Identities and credentials are issued, managed, verified, revoked, and audited for authorized devices, users and processes",
+       "IA-1, IA-2, IA-3, IA-4, IA-5, IA-7, IA-8, IA-9, IA-10, IA-11, IA-12 ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-2: Physical access to assets is managed and protected",
+       "PE-1, PE-2, PE-3, PE-4, PE-5, PE-6, PE-8, PE-9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-3: Remote access is managed",
+       "AC-1, AC-17, AC-19, AC-20, SC-15",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-4: Access permissions and authorizations are managed, incorporating the principles of least privilege and separation of duties",
+       "AC-1, AC-2, AC-3, AC-5, AC-6, AC-14, AC-16, AC-24",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-5: Network integrity is protected (e.g., network segregation, network segmentation)",
+       "AC-4, AC-10, SC-7, SC-10, SC-20",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-6: Identities are proofed and bound to credentials and asserted in interactions",
+       "AC-16, IA-1, IA-2, IA-4, IA-5, IA-8, IA-12, PE-2, PS-3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AC-7: Users, devices, and other assets are authenticated (e.g., single-factor, multi-factor) commensurate with the risk of the transaction (e.g., individuals",
+       "AC-14, IA-1, IA-2, IA-3, IA-5, IA-8, IA-9, IA-10, IA-11",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Awareness and Training (PR.AT): The organization\u2019s personnel and partners are provided cybersecurity awareness education and are trained to perform their cybers",
+       "PR.AT-1: All users are informed and trained ",
+       "AT-2, PM-13, PM-14",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "PR.AT-2: Privileged users understand their roles and responsibilities ",
+       "AT-3, PM-13",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    "PF to SP 800-53r5": {
+     "max_row": 16732,
+     "max_col": 205,
+     "first_rows": [
+      [
+       "NIST Privacy Framework Version 1.0 to NIST Special Publication 800-53, Revision 5, Security and Privacy Controls for Information Systems and Organizations",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "NIST Privacy Framework Core",
+       "",
+       "",
+       "",
+       "NIST SP 800-53, Revision 5, Control",
+       "Relationship of Subcategory to Cybersecurity Framework",
+       "Key for Column F:",
+       "",
+       "A crosswalk of the NIST Privacy Framework and the Framework for Improving Critical Infrastructure Cybersecurity V1.1 (Cybersecurity Framework) is available via ",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Function",
+       "",
+       "Category",
+       "Subcategory",
+       "",
+       "",
+       "",
+       "",
+       "https://www.nist.gov/privacy-framework/resource-repository/browse/crosswalks/cybersecurity-framework-crosswalk",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "IDENTIFY-P (ID-P): Develop the organizational understanding to manage privacy risk for individuals arising from data processing.",
+       "Inventory and Mapping (ID.IM-P): Data processing by systems, products, or services is understood and informs the management of privacy risk.",
+       "ID.IM-P1: Systems/products/services that process data are inventoried.",
+       "CM-8, CM-12, CM-13, PM-5",
+       "",
+       "The Privacy Framework Subcategory aligns with the Cybersecurity Framework Subcategory, but the text has been adapted for the Privacy Framework.",
+       "The Privacy Framework Subcategory is identical to the Cybersecurity Framework Subcategory.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P2: Owners or operators (e.g., the organization or third parties such as service providers, partners, customers, and developers) and their roles with resp",
+       "CM-8(4), CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P3: Categories of individuals (e.g., customers, employees or prospective employees, consumers) whose data are being processed are inventoried.",
+       "CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P4: Data actions of the systems/products/services are inventoried.",
+       "CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P5: The purposes for the data actions are inventoried.",
+       "CM-13, PT-1, PT-2, PT-3 ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P6: Data elements within the data actions are inventoried.",
+       "CM-13, PM-5(1), PT-7",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P7: The data processing environment is identified (e.g., geographic location, internal, cloud, third parties).",
+       "CM-8, CM-12, CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.IM-P8: Data processing is mapped, illustrating the data actions and associated data elements for systems/products/services, including components; roles of th",
+       "CM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Business Environment (ID.BE-P): The organization\u2019s mission, objectives, stakeholders, and activities are understood and prioritized; this information is used to",
+       "ID.BE-P1: The organization\u2019s role(s) in the data processing ecosystem are identified and communicated.",
+       "SR-1, SR-3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.BE-P2: Priorities for organizational mission, objectives, and activities are established and communicated.",
+       "PM-11",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.BE-P3: Systems/products/services that support organizational priorities are identified and key requirements communicated.",
+       "RA-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Risk Assessment (ID.RA-P): The organization understands the privacy risks to individuals and how such privacy risks may create follow-on impacts on organization",
+       "ID.RA-P1: Contextual factors related to the systems/products/services and the data actions are identified (e.g., individuals\u2019 demographics and privacy interests",
+       "CM-13, PM-5(1), PT-7, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P2: Data analytic inputs and outputs are identified and evaluated for bias.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P3: Potential problematic data actions and associated problems are identified. ",
+       "CM-13, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P4: Problematic data actions, likelihoods, and impacts are used to determine and prioritize risk.",
+       "PM-28, RA-2, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.RA-P5: Risk responses are identified, prioritized, and implemented.",
+       "CA-5, PM-4, PM-9, PM-28, RA-7, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Data Processing Ecosystem Risk Management (ID.DE-P): The organization\u2019s priorities, constraints, risk tolerance, and assumptions are established and used to sup",
+       "ID.DE-P1: Data processing ecosystem risk management policies, processes, and procedures are identified, established, assessed, managed, and agreed to by organiz",
+       "PM-30, SA-9, SR-1, SR-2, SR-3, SR-4, SR-5",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P2: Data processing ecosystem parties (e.g., service providers, customers, partners, product manufacturers, application developers) are identified, priori",
+       "PM-9, RA-3, RA-8, SA-15, SR-2, SR-3, SR-5, SR-6",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P3: Contracts with data processing ecosystem parties are used to implement appropriate measures designed to meet the objectives of an organization\u2019s priva",
+       "SA-4, SA-9, SR-2, SR-3, SR-5, SR-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P4: Interoperability frameworks or similar multi-party approaches are used to manage data processing ecosystem privacy risks. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "ID.DE-P5: Data processing ecosystem parties are routinely assessed using audits, test results, or other forms of evaluations to confirm they are meeting their c",
+       "AU-6, CA-2, CA-7, PS-7, SA-9, SA-11",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "GOVERN-P (GV-P): Develop\u00a0and implement\u00a0the organizational governance structure to enable an ongoing understanding of the organization\u2019s risk management prioriti",
+       "Governance Policies, Processes, and Procedures (GV.PO-P): The policies, processes, and procedures to manage and monitor the organization\u2019s regulatory, legal, ri",
+       "GV.PO-P1: Organizational privacy values and policies (e.g., conditions on data processing such as data uses or retention periods, individuals\u2019 prerogatives with",
+       "all -1 controls",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P2: Processes to instill organizational privacy values within system/product/service development and operations are established and in place.",
+       "PM-3, PM-23, SA-2, SA-3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P3: Roles and responsibilities for the workforce are established with respect to privacy. ",
+       "all -1 controls, CP-2, PM-2, PM-3, PM-13, PM-18, PM-19, PM-29, PS-7, PS-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P4: Privacy roles and responsibilities are coordinated and aligned with third-party stakeholders (e.g., service providers, customers, partners).",
+       "PM-18, PM-19, PM-29",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P5: Legal, regulatory, and contractual requirements regarding privacy are understood and managed.",
+       "all -1 controls",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.PO-P6: Governance and risk management policies, processes, and procedures address privacy risks.",
+       "PM-3, PM-7, PM-9, PM-10, PM-11, PM-18, PM-19, PM-23, PM-28, RA-1, RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Risk Management Strategy (GV.RM-P): The organization\u2019s priorities, constraints, risk tolerances, and assumptions are established and used to support operational",
+       "GV.RM-P1: Risk management processes are established, managed, and agreed to by organizational stakeholders.",
+       "PM-9, PM-28",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.RM-P2: Organizational risk tolerance is determined and clearly expressed.",
+       "PM-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.RM-P3: The organization\u2019s determination of risk tolerance is informed by its role(s) in the data processing ecosystem.",
+       "PM-28",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Awareness and Training (GV.AT-P): The organization\u2019s workforce and third parties engaged in data processing are provided privacy awareness education and are tra",
+       "GV.AT-P1: The workforce is informed and trained on its roles and responsibilities. ",
+       "AT-2, AT-3, AT-3(3), AT-3(5), PM-13, PM-14",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.AT-P2: Senior executives understand their roles and responsibilities.",
+       "AT-3, PM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.AT-P3: Privacy personnel understand their roles and responsibilities.",
+       "AT-3, AT-3(3), AT-3(5), CP-3, IR-2, IR-2(3), PM-13",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.AT-P4: Third parties (e.g., service providers, customers, partners) understand their roles and responsibilities.",
+       "AT-3, PS-7, SA-9",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Monitoring and Review (GV.MT-P): The policies, processes, and procedures for ongoing review of the organization\u2019s privacy posture are understood and inform the ",
+       "GV.MT-P1: Privacy risk is re-evaluated on an ongoing basis and as key factors, including the organization\u2019s business environment (e.g., introduction of new tech",
+       "CA-7, CA-7(4), CM-4, CM-13, PM-5(1), RA-3, RA-8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.MT-P2: Privacy values, policies, and training are reviewed and any updates are communicated. ",
+       "all -1 controls",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "GV.MT-P3: Policies, processes, and procedures for assessing compliance with legal requirements and privacy policies are established and in place.",
+       "CA-2, CA-7, PM-14, PM-31",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53-collaboration-index-template.xlsx",
+   "page": "sp800_53",
+   "bytes": 111690,
+   "sha256": "164985d7d12a9591114acd269d0eb725348aa27567f3016275f309aa3e2437c7",
+   "sheets": {
+    "Description": {
+     "max_row": 30,
+     "max_col": 2,
+     "first_rows": [
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       "Security and Privacy Control Collaboration Index Template\n\nThis collaboration index template supports information security and privacy program collaboration to "
+      ],
+      [
+       "",
+       "NIST SP 800-53, Revision 5 can be accessed from: https://doi.org/10.6028/NIST.SP.800-53r5 "
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ]
+    },
+    "Collaboration Index Template": {
+     "max_row": 1250,
+     "max_col": 3,
+     "first_rows": [
+      [
+       "ACCESS CONTROL FAMILY",
+       "",
+       ""
+      ],
+      [
+       "Control",
+       "Control Name",
+       "Collaboration Index Value"
+      ],
+      [
+       "Number",
+       "Control Enhancement Name",
+       ""
+      ],
+      [
+       "AC-1",
+       "Policy and Procedures  ",
+       ""
+      ],
+      [
+       "AC-2",
+       "Account Management",
+       ""
+      ],
+      [
+       "AC-2(1)",
+       "automated system account management",
+       ""
+      ],
+      [
+       "AC-2(2)",
+       "automated temporary and emergency account management",
+       ""
+      ],
+      [
+       "AC-2(3)",
+       "disable accounts",
+       ""
+      ],
+      [
+       "AC-2(4)",
+       "automated audit actions",
+       ""
+      ],
+      [
+       "AC-2(5)",
+       "inactivity logout",
+       ""
+      ],
+      [
+       "AC-2(6)",
+       "dynamic privilege management",
+       ""
+      ],
+      [
+       "AC-2(7)",
+       "privileged user accounts",
+       ""
+      ],
+      [
+       "AC-2(8)",
+       "dynamic account management",
+       ""
+      ],
+      [
+       "AC-2(9)",
+       "restrictions on use of shared and group accounts",
+       ""
+      ],
+      [
+       "AC-2(10)",
+       "shared and group account credential change",
+       ""
+      ],
+      [
+       "AC-2(11)",
+       "",
+       ""
+      ],
+      [
+       "AC-2(12)",
+       "account monitoring for atypical usage",
+       ""
+      ],
+      [
+       "AC-2(13)",
+       "disable accounts for high-risk individuals",
+       ""
+      ],
+      [
+       "AC-3",
+       "Access Enforcement",
+       ""
+      ],
+      [
+       "AC-3(1)",
+       "restricted access to privileged function",
+       ""
+      ],
+      [
+       "AC-3(2)",
+       "dual authorization",
+       ""
+      ],
+      [
+       "AC-3(3)",
+       "mandatory access control",
+       ""
+      ],
+      [
+       "AC-3(4)",
+       "discretionary access control",
+       ""
+      ],
+      [
+       "AC-3(5)",
+       "security-relevant information",
+       ""
+      ],
+      [
+       "AC-3(6)",
+       "protection of user and system information",
+       ""
+      ],
+      [
+       "AC-3(7)",
+       "role-based access control",
+       ""
+      ],
+      [
+       "AC-3(8)",
+       "revocation of access authorizations",
+       ""
+      ],
+      [
+       "AC-3(9)",
+       "controlled release",
+       ""
+      ],
+      [
+       "AC-3(10)",
+       "audited override of access control mechanisms",
+       ""
+      ],
+      [
+       "AC-3(11)",
+       "restrict access to specific information types",
+       ""
+      ],
+      [
+       "AC-3(12)",
+       "assert and enforce application access",
+       ""
+      ],
+      [
+       "AC-3(13)",
+       "attribute-based access control",
+       ""
+      ],
+      [
+       "AC-3(14)",
+       "individual access",
+       ""
+      ],
+      [
+       "AC-3(15)",
+       "discretionary and mandatory access control",
+       ""
+      ],
+      [
+       "AC-4",
+       "Information Flow Enforcement",
+       ""
+      ],
+      [
+       "AC-4(1)",
+       "object security and privacy attributes",
+       ""
+      ],
+      [
+       "AC-4(2)",
+       "processing domains",
+       ""
+      ],
+      [
+       "AC-4(3)",
+       "dynamic information flow control",
+       ""
+      ],
+      [
+       "AC-4(4)",
+       "flow control of encrypted information",
+       ""
+      ],
+      [
+       "AC-4(5)",
+       "embedded data types",
+       ""
+      ]
+     ]
+    },
+    "Printable": {
+     "max_row": 1210,
+     "max_col": 3,
+     "first_rows": [
+      [
+       "AWARENESS AND TRAINING FAMILY",
+       "",
+       ""
+      ],
+      [
+       "Control",
+       "Control Name",
+       "Collaboration Index Value"
+      ],
+      [
+       "Number",
+       "Control Enhancement Name",
+       ""
+      ],
+      [
+       "AC-1",
+       "Policy and Procedures  ",
+       ""
+      ],
+      [
+       "AC-2",
+       "Account Management",
+       ""
+      ],
+      [
+       "AC-2(1)",
+       "automated system account management",
+       ""
+      ],
+      [
+       "AC-2(2)",
+       "automated temporary and emergency account management",
+       ""
+      ],
+      [
+       "AC-2(3)",
+       "disable accounts",
+       ""
+      ],
+      [
+       "AC-2(4)",
+       "automated audit actions",
+       ""
+      ],
+      [
+       "AC-2(5)",
+       "inactivity logout",
+       ""
+      ],
+      [
+       "AC-2(6)",
+       "dynamic privilege management",
+       ""
+      ],
+      [
+       "AC-2(7)",
+       "privileged user accounts",
+       ""
+      ],
+      [
+       "AC-2(8)",
+       "dynamic account management",
+       ""
+      ],
+      [
+       "AC-2(9)",
+       "restrictions on use of shared and group accounts",
+       ""
+      ],
+      [
+       "AC-2(10)",
+       "shared and group account credential change",
+       ""
+      ],
+      [
+       "AC-2(11)",
+       "usage conditions",
+       ""
+      ],
+      [
+       "AC-2(12)",
+       "account monitoring for atypical usage",
+       ""
+      ],
+      [
+       "AC-2(13)",
+       "disable accounts for high-risk individuals",
+       ""
+      ],
+      [
+       "AC-3",
+       "Access Enforcement",
+       ""
+      ],
+      [
+       "AC-3(1)",
+       "restricted access to privileged function",
+       ""
+      ],
+      [
+       "AC-3(2)",
+       "dual authorization",
+       ""
+      ],
+      [
+       "AC-3(3)",
+       "mandatory access control",
+       ""
+      ],
+      [
+       "AC-3(4)",
+       "discretionary access control",
+       ""
+      ],
+      [
+       "AC-3(5)",
+       "security-relevant information",
+       ""
+      ],
+      [
+       "AC-3(6)",
+       "protection of user and system information",
+       ""
+      ],
+      [
+       "AC-3(7)",
+       "role-based access control",
+       ""
+      ],
+      [
+       "AC-3(8)",
+       "revocation of access authorizations",
+       ""
+      ],
+      [
+       "AC-3(9)",
+       "controlled release",
+       ""
+      ],
+      [
+       "AC-3(10)",
+       "audited override of access control mechanisms",
+       ""
+      ],
+      [
+       "AC-3(11)",
+       "restrict access to specific information types",
+       ""
+      ],
+      [
+       "AC-3(12)",
+       "assert and enforce application access",
+       ""
+      ],
+      [
+       "AC-3(13)",
+       "attribute-based access control",
+       ""
+      ],
+      [
+       "AC-3(14)",
+       "individual access",
+       ""
+      ],
+      [
+       "AC-3(15)",
+       "discretionary and mandatory access control",
+       ""
+      ],
+      [
+       "AC-4",
+       "Information Flow Enforcement",
+       ""
+      ],
+      [
+       "AC-4(1)",
+       "object security and privacy attributes",
+       ""
+      ],
+      [
+       "AC-4(2)",
+       "processing domains",
+       ""
+      ],
+      [
+       "AC-4(3)",
+       "dynamic information flow control",
+       ""
+      ],
+      [
+       "AC-4(4)",
+       "flow control of encrypted information",
+       ""
+      ],
+      [
+       "AC-4(5)",
+       "embedded data types",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-appj-to-r5-comparison.xlsx",
+   "page": "sp800_53",
+   "bytes": 170848,
+   "sha256": "d6307e5ca1e74863efb0c3fc086f757d431157de76c6e6e664cdf50754f3bf75",
+   "sheets": {
+    "SP 800-53 Rev 4 App J to Rev 5": {
+     "max_row": 7275,
+     "max_col": 6,
+     "first_rows": [
+      [
+       "800-53 Rev. 4 (Appendix J) Control  ",
+       "800-53 Rev. 5 Controls",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AP-1: Authority to Collect",
+       "PT-2: Authority to Process Personally Identifiable Information",
+       "",
+       "NIST SP 800-53, Revision 4 (Appendix J) Privacy Controls Comparison to Revision 5",
+       "",
+       ""
+      ],
+      [
+       "AP-2: Purpose Specification",
+       "PT-3: Personally Identifiable Information Processing Purposes",
+       "",
+       "This document is intended to support organizations who have been using the privacy controls in Appendix J in NIST Special Publication (SP) 800-53, Security and ",
+       "",
+       ""
+      ],
+      [
+       "AR-1: Governance and Privacy Program",
+       "PM-3: Information Security and Privacy Resources\nPM-18: Privacy Program Plan\nPM-19: Privacy Program Leadership Role",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-2: Privacy Impact and Risk Assessment",
+       "RA-3: Risk Assessment\nRA-8: Privacy Impact Assessment",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-3: Privacy Requirements for Contractors and Service Providers",
+       "SA-1: Policies and Procedures\nSA-4: Acquisition Process\nSA-9: External System Services",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-4: Privacy Monitoring and Auditing",
+       "CA-2: Control Assessments",
+       "",
+       "Note: This document is only intended to provide pointers to how Appendix J controls evolved in the integrated catalog of security and privacy controls for Revis",
+       "",
+       ""
+      ],
+      [
+       "AR-5: Privacy Awareness and Training",
+       "AT-1: Policies and Procedures\nAT-2: Literacy Training and Awareness\nAT-3: Role-based Training\nPL-4: Rules of Behavior",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-6: Privacy Reporting",
+       "PM-27: Privacy Reporting",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-7: Privacy-Enhanced System Design and Development",
+       "No specific control reflects AR-7, but there are discretionary control enhancements that relate to automation.",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AR-8: Accounting of Disclosures",
+       "PM-21: Accounting of Disclosures",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DI-1: Data Quality  ",
+       "PM-22: Personally Identifiable Information Quality Management\nSI-18: Personally Identifiable Information Quality Operations",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DI-2: Data Integrity and Data Integrity Board",
+       "PM-24: Data Integrity Board\nSI-1: Policies and Procedures",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DM-1: Minimization of Personally Identifiable Information",
+       "SA-8(33): Security and Privacy Engineering Principles | Minimization\nPM-5(1): System Inventory | Inventory of Personally Identifiable Information\nSI-12(1): Info",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DM-2: Data Retention and Disposal",
+       "MP-6: Media Sanitization\nSI-12: Information Management and Retention\nSI-12(3): Information Management and Retention |Information Disposal",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DM-3: Minimization of PII used in Testing, Training, and Research",
+       "PM-25: Minimization of Personally Identifiable Information used in Testing, Training, and Research\nSI-12(2): Information Management and Retention | Minimize Per",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-1: Consent",
+       "PT-4: Consent",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-2: Individual Access",
+       "AC-1: Policies and Procedures\nAC-3(14): Access Enforcement | Individual Access\nPM-20: Dissemination of Privacy Program Information\nPT-5: Privacy Notice\nPT-6: Sy",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-3: Redress",
+       "PM-22: Personally Identifiable Information Quality Management\nSI-18: Personally Identifiable Information Quality Operations\nSI-18(4): Personally Identifiable In",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "IP-4: Complaint Management",
+       "PM-26: Complaint Management",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "SE-1: Inventory of Personally Identifiable Information",
+       "PM-5(1): System Inventory | Inventory of Personally Identifiable Information",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "SE-2: Privacy Incident Response",
+       "IR-8: Incident Response Plan\nIR-8(1): Incident Response Plan | Breaches ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "TR-1: Privacy Notice",
+       "PT-5: Privacy Notice\nPT-5(1): Privacy Notice | Just-In-Time Notice",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "TR-2: System of Records Notices and Privacy Act Statements",
+       "PT-5(2): Privacy Notice | Privacy Act Statements\nPT-6: System of Records Notice",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "TR-3: Dissemination of Privacy Program Information",
+       "PM-20: Dissemination of Privacy Program Information",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "UL-1: Internal Use",
+       "PT-3: Personally Identifiable Information Processing Purposes",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "UL-2: Information Sharing with Third Parties",
+       "AC-21: Information Sharing\nAT-3(5): Role-based Training | Processing Personally Identifiable Information\nAU-2: Event Logging\nPT-2: Authority to Process Personal",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-to-r5-comparison-workbook.xlsx",
+   "page": "sp800_53",
+   "bytes": 167183,
+   "sha256": "94465ffc5584e0c968342cfe0492f1c31b2854bed8b61914bf517651a5664570",
+   "sheets": {
+    "Introduction": {
+     "max_row": 237,
+     "max_col": 16,
+     "first_rows": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Introduction",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Purpose",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Worksheets:",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Legend",
+       "",
+       "Defines the nomenclature used in the various worksheets",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Rev4 - Rev5 Compared",
+       "",
+       "Detail of changes between the versions",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Reference documents:",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "NIST Special Publication 800-53 Revision 4   Security and Privacy Controls for Federal Information Systems and Organizations, April 2013 (with 15 January 2014 u",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "NIST Special Publication 800-53 Revision 5   Security and Privacy Controls for Federal Information Systems and Organizations, September 2020",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Acknowledgements",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Thanks to the diligent and insightful contributors to this project: ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "David Black",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Jason Bober",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Christopher Buehler",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Martin Falck",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Eric Mann",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Pam Miller",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    "Legend": {
+     "max_row": 24,
+     "max_col": 5,
+     "first_rows": [
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Change Notation",
+       "Explanation",
+       "",
+       "Column Heading",
+       "Explanation"
+      ],
+      [
+       "New base control",
+       "A base control that did not exist in Rev 4.",
+       "",
+       "Rev 5 Control\nNumber",
+       "Rev 5 Control number"
+      ],
+      [
+       "New control enhancement",
+       "A new enhancement either of a Rev 4 base control or a new base control.",
+       "",
+       "Rev 5 Control Name",
+       "Rev 5 Control name"
+      ],
+      [
+       "Withdrawn",
+       "Withdrawn in Rev5. Previously withdrawn controls (in Rev4) are considered unchanged.\u00a0\nDetail column will typically include, \u201cIncorporated into Control AA-n(k)\u201d",
+       "",
+       "More than editorial or administrative change? \n(Y/N)",
+       "Any change that is deemed to impact the implementation or testing of controls in SP 800-53, or significant changes to security documentation, is marked \"Y\"\nNote"
+      ],
+      [
+       "Changes title",
+       "A control whose title has been modified",
+       "",
+       "Changes\n",
+       "This field contains either a \"N\", or one or more notations taken from the Change Notation column. \n"
+      ],
+      [
+       "Adds control text",
+       "Additional text has been added to the definition of the control, whether base control or enhancement. Changes and additions to parameters are considered separat",
+       "",
+       "Change Details",
+       "This field contains a brief description of the change.\n"
+      ],
+      [
+       "Adds parameter",
+       "A new parameter has been added. Typically, the new parameter is quoted or characterized in the detail column.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Changes control text",
+       "Refers to the definition of the control, whether base control or enhancement. ",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Changes parameter",
+       "The text of an existing parameter has been modified.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Removes parameter",
+       "Typically, the removed parameter is given in the detail column.",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Adds discussion",
+       "Where none existed in Rev4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Changes discussion",
+       "Changes to existing discussion are typically characterized (e.g., \u201cadds privacy references\u201d).",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Adds to Privacy Control Baseline (SP 800-53B)",
+       "Control or control enhancement added to the SP 800-53B Privacy Control Baseline\n\nNote: Inclusion in the New Privacy Control Baseline is indicated as \"N\" for \"Mo",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Adds to [(selection: one or more) L, M, H] Security Control Baseline(s) (SP 800-53B)",
+       "Control or control enhancement added to the SP 800-53B Security Control Baseline",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Salmon Pink Shading",
+       "Used to identify controls and enhancements new to Rev5.  \n\nThese new control and control enhancements are also indicated in the Change Elements Column (Column H",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Dark Gray Shading",
+       "Used to identify controls and enhancements that were withdrawn in Rev5.  \n\nWithdrawn control and control enhancements are also indicated in the Change Elements ",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Light Gray Shading",
+       "Used to identify controls and enhancement that were withdrawn in previous versions.\n\nWithdrawn control and control enhancements are also indicated in the Change",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "No Shading",
+       "Used to identify controls and control enhancements that are unchanged from Rev4 to Rev5.  \n\nControls and control enhancemnets that were unchanged are also indic",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    "Rev4 Rev5 Compared": {
+     "max_row": 1191,
+     "max_col": 12,
+     "first_rows": [
+      [
+       "Rev 5\nUpdate",
+       "NIST SP 800-53 Rev 5 Controls",
+       "NIST SP 800-53B Control Baselines",
+       "",
+       "",
+       "",
+       " More than editorial or administrative change? \n(Y/N)",
+       "Changed Elements",
+       "Change Details",
+       "SORT-AS",
+       "",
+       ""
+      ],
+      [
+       "ID",
+       "TITLE",
+       "Privacy",
+       "L",
+       "M",
+       "H",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AC-1",
+       "(Access Control)\nPolicy and Procedures",
+       "X",
+       "X",
+       "X",
+       "X",
+       "Y",
+       "Changes title\nChanges control text\nAdds control text\nAdds parameter\nChanges discussion\nAdds to Privacy Control Baseline (SP 800-53B)",
+       "Title changed from 'Access Control Policy and Procedures'\nRequires selection (one or more) of organization-level; mission/business process-level; system-level A",
+       "AC-01-00",
+       "",
+       ""
+      ],
+      [
+       "AC-2",
+       "Account Management",
+       "",
+       "X",
+       "X",
+       "X",
+       "Y",
+       "\nRemoves parameter\nAdds parameter\nChanges discussion",
+       "Removes parameter for system account types \nAdds prerequisite and criteria parameter for group and role membership\nAdds access authorizations parameter for attr",
+       "AC-02-00",
+       "",
+       ""
+      ],
+      [
+       "AC-2(1)",
+       "Account Management | Automated System Account Management",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Changes control text\nAdds parameter\nChanges discussion",
+       "New parameter requires specifying the automated mechanisms used to support the management of system accounts",
+       "AC-02-01",
+       "",
+       ""
+      ],
+      [
+       "AC-2(2)",
+       "Account Management | Automated Temporary and Emergency Account Management ",
+       "",
+       "",
+       "X",
+       "X",
+       "N",
+       "Changes title\nChanges discussion\n",
+       "Title changed from 'Removal of Temporary / Emergency Accounts'\nAmplifies the benefits of automated removal or disabling\n",
+       "AC-02-02",
+       "",
+       ""
+      ],
+      [
+       "AC-2(3)",
+       "Account Management | Disable Accounts",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Changes title\nChanges control text\n",
+       "Title changed from 'Disable Inactive Accounts'\nControl text enumerates conditions upon which to disable accounts, beyond those that are inactive",
+       "AC-02-03",
+       "",
+       ""
+      ],
+      [
+       "AC-2(4)",
+       "Account Management | Automated Audit Actions",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Changes control text\nRemoves parameter\nAdds discussion",
+       "Removes parameter for notifying organization-defined personnel or roles",
+       "AC-02-04",
+       "",
+       ""
+      ],
+      [
+       "AC-2(5)",
+       "Account Management | Inactivity Logout",
+       "",
+       "",
+       "X",
+       "X",
+       "N",
+       "Adds discussion\nAdds to M Security Control Baseline (SP 800-53B)",
+       "Discussion explains this is user-required behavior rather than automated, which is covered by AC-11",
+       "AC-02-05",
+       "",
+       ""
+      ],
+      [
+       "AC-2(6)",
+       "Account Management | Dynamic Privilege Management",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-02-06",
+       "",
+       ""
+      ],
+      [
+       "AC-2(7)",
+       "Account Management | Privileged User Accounts",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes control text\nAdds parameter\nRemoves parameter\nChanges discussion",
+       "New parameter requires the use of either role-based or  attribute-based access scheme to establish and administer privileged user accounts \nNew control text add",
+       "AC-02-07",
+       "",
+       ""
+      ],
+      [
+       "AC-2(8)",
+       "Account Management | Dynamic Account Management",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes title\nChanges control text\nChanges discussion",
+       "Title changed from 'Dynamic Account Creation'\nControl text addresses the full life cycle of account management, not just account creation ",
+       "AC-02-08",
+       "",
+       ""
+      ],
+      [
+       "AC-2(9)",
+       "Account Management | Restrictions On Use of Shared and Group Accounts",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Adds discussion",
+       "Amplifies the\u00a0need for organizations to consider the increased risk due to the lack of accountability with such accounts",
+       "AC-02-09",
+       "",
+       ""
+      ],
+      [
+       "AC-2(10)",
+       "Account Management | Shared and Group Account Credential Change",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Withdrawn",
+       "Incorporated into AC-2k",
+       "AC-02-10",
+       "",
+       ""
+      ],
+      [
+       "AC-2(11)",
+       "Account Management | Usage Conditions",
+       "",
+       "",
+       "",
+       "X",
+       "Y",
+       "Changes parameter\nChanges discussion\n",
+       "Changes parameter from \u201cinformation system accounts\u201d to more generic \u201csystem account\u201d \nDiscussion amplifies the benefits of usage conditions",
+       "AC-02-11",
+       "",
+       ""
+      ],
+      [
+       "AC-2(12)",
+       "Account Management | Account Monitoring for Atypical Usage",
+       "",
+       "",
+       "",
+       "X",
+       "N",
+       "Changes discussion",
+       "Discussion amplifies the impact to privacy",
+       "AC-02-12",
+       "",
+       ""
+      ],
+      [
+       "AC-2(13)",
+       "Account Management | Disable Accounts for High-Risk Individuals",
+       "",
+       "",
+       "X",
+       "X",
+       "Y",
+       "Adds parameter\nAdds to M Security Control Baseline (SP 800-53B)\n",
+       "New parameter addresses specifically significant risks for individuals",
+       "AC-02-13",
+       "",
+       ""
+      ],
+      [
+       "AC-3",
+       "Access Enforcement",
+       "",
+       "X",
+       "X",
+       "X",
+       "N",
+       "Changes discussion",
+       "Adds 'privacy'",
+       "AC-03-00",
+       "",
+       ""
+      ],
+      [
+       "AC-3(1)",
+       "Access Enforcement | Restricted Access to Privileged Functions",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "Previously withdrawn in Rev4; Incorporated into AC-6",
+       "AC-03-01",
+       "",
+       ""
+      ],
+      [
+       "AC-3(2)",
+       "Access Enforcement | Dual Authorization",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Discusses meaning and use of dual authorization",
+       "AC-03-02",
+       "",
+       ""
+      ],
+      [
+       "AC-3(3)",
+       "Access Enforcement | Mandatory Access Control",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Expands discussion of MAC",
+       "AC-03-03",
+       "",
+       ""
+      ],
+      [
+       "AC-3(4)",
+       "Access Enforcement | Discretionary Access Control",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Changes \"sensitivity level\" to \"impact or classification level\"",
+       "AC-03-04",
+       "",
+       ""
+      ],
+      [
+       "AC-3(5)",
+       "Access Enforcement | Security-Relevant Information",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-03-05",
+       "",
+       ""
+      ],
+      [
+       "AC-3(6)",
+       "Access Enforcement | Protection of User and System Information",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "Previously withdrawn in Rev4; Incorporated into MP-4 and SC-28 ",
+       "AC-03-06",
+       "",
+       ""
+      ],
+      [
+       "AC-3(7)",
+       "Access Enforcement | Role-Based Access Control",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes discussion",
+       "Adds discussion of potential for RBAC to increase privacy and security risk",
+       "AC-03-07",
+       "",
+       ""
+      ],
+      [
+       "AC-3(8)",
+       "Access Enforcement | Revocation of Access Authorizations",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "\u00a0",
+       "AC-03-08",
+       "",
+       ""
+      ],
+      [
+       "AC-3(9)",
+       "Access Enforcement | Controlled Release",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "Changes control text\nChanges discussion",
+       "Does not change intent",
+       "AC-03-09",
+       "",
+       ""
+      ],
+      [
+       "AC-3(10)",
+       "Access Enforcement | Audited Override of Access Control Mechanisms",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Adds parameter\nAdds discussion",
+       "Adds parameter for roles\u00a0that can override automated access control mechanisms ",
+       "AC-03-10",
+       "",
+       ""
+      ],
+      [
+       "AC-3(11)",
+       "Access Enforcement | Restrict Access to Specific Information Types",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Restrict direct access to data repositories containing specific data types",
+       "AC-03-11",
+       "",
+       ""
+      ],
+      [
+       "AC-3(12)",
+       "Access Enforcement | Assert and Enforce Application Access",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Require applications to assert, as part of the installation process, the access needed to the following system applications and functions\nProvide an enforcement",
+       "AC-03-12",
+       "",
+       ""
+      ],
+      [
+       "AC-3(13)",
+       "Access Enforcement | Attribute-Based Access Control",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Enforce attribute-based access control policy over defined subjects and objects and control access based upon attributes to assume access permissions",
+       "AC-03-13",
+       "",
+       ""
+      ],
+      [
+       "AC-3(14)",
+       "Access Enforcement | Individual Access",
+       "X",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement\nAdds to Privacy Control Baseline (SP 800-53B)",
+       "Mechanisms for individuals to have access to PII\nIncorporates individual access elements of withdrawn App J control IP-2",
+       "AC-03-14",
+       "",
+       ""
+      ],
+      [
+       "AC-3(15)",
+       "Access Enforcement | Discretionary and Mandatory Access Control",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "New control enhancement",
+       "Enforce mandatory and discretionary policy over covered subjects and objects as specified in the policy",
+       "AC-03-15",
+       "",
+       ""
+      ],
+      [
+       "AC-4",
+       "Information Flow Enforcement",
+       "",
+       "",
+       "X",
+       "X",
+       "N",
+       "Changes discussion",
+       "Provides detailed discussion of information flow and information flow enforcement policies. Adds explicit applicability to DNS and routing.\u00a0",
+       "AC-04-00",
+       "",
+       ""
+      ],
+      [
+       "AC-4(1)",
+       "Information Flow Enforcement | Object Security and Privacy Attributes",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes title \nAdds control text\nChanges discussion",
+       "Title changed from 'Object Security Attributes'\nAdds privacy to control text\nDiscussion includes PII",
+       "AC-04-01",
+       "",
+       ""
+      ],
+      [
+       "AC-4(2)",
+       "Information Flow Enforcement | Processing Domains",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-04-02",
+       "",
+       ""
+      ],
+      [
+       "AC-4(3)",
+       "Information Flow Enforcement | Dynamic Information Flow Control",
+       "",
+       "",
+       "",
+       "",
+       "Y",
+       "Changes control text\nChanges parameter",
+       "Drops 'dynamic' from the control text\nRevised parameter that now specifies 'information flow control'",
+       "AC-04-03",
+       "",
+       ""
+      ],
+      [
+       "AC-4(4)",
+       "Information Flow Enforcement | Flow Control of Encrypted Information",
+       "",
+       "",
+       "",
+       "X",
+       "Y",
+       "Changes title\nAdds parameter\nAdds to H Security Control Baseline (SP 800-53B)",
+       "Title changed from 'Content Check Encrypted Information'\nAdded parameter for information flow control mechanisms ",
+       "AC-04-04",
+       "",
+       ""
+      ],
+      [
+       "AC-4(5)",
+       "Information Flow Enforcement | Embedded Data Types",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-04-05",
+       "",
+       ""
+      ],
+      [
+       "AC-4(6)",
+       "Information Flow Enforcement | Metadata",
+       "",
+       "",
+       "",
+       "",
+       "N",
+       "N",
+       "",
+       "AC-04-06",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r5-potential-updates.xlsx",
+   "page": "sp800_53",
+   "bytes": 22185,
+   "sha256": "7354865afdf3b22bf059eaab14c3ce6a8b4670df4f8f24509f07cf1322d9a304",
+   "sheets": {
+    "Sheet1": {
+     "max_row": 44,
+     "max_col": 8,
+     "first_rows": [
+      [
+       "Potential Updates",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Document:",
+       "NIST SP 800-53r5",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Publication Date:",
+       "September 2020 (includes updates as of December 10, 2020)",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Released:",
+       "2020-12-10 00:00:00",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "PDF:",
+       "https://doi.org/10.6028/NIST.SP.800-53r5",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Publication Details:",
+       "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "The following errors have been identified in the document. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "These errors were overlooked during the NIST review process. For example, they may include corrections for spelling or typographical errors. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Potential corrections attempt to remove ambiguity and improve interpretation of the document. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Potential corrections DO NOT introduce new technical requirements. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Potential corrections ARE NOT official changes, but may be corrected in a future errata update of the publication. ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "If there are a significant number of corrections, then NIST will determine whether to issue an errata update or a full revision of the publication.",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Date Identified",
+       "Location \n(Page, Section, etc.)",
+       "Issue Description",
+       "Potential Correction",
+       "Included in SP 800-53 Release 5.1.1 (11/7/23)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-08-28 00:00:00",
+       "p. 110",
+       "In paragraph two of the Acknowledgments section, the company name Synopsys is misspelled as \"Synopsis\"",
+       "\"\u2026Synopsys, the U.S. Navy,\u2026\"",
+       "No",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "All Controls and Control Enhancements",
+       "Add leading 0s to all controls and control enhancements to support better usability of the controls in other data formats.",
+       "For example, \"AC-1\" will be updated to \"AC-01,\" \"AC-2(2)\" will be updated to \"AC-02(02)\"",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "AC-02(02)\nAC-02(07)(a)\nAC-09(02)\nAU-05(04)\nCP-02(03)\nCP-02(05)\nCP-02(06)\nCP-02(08)\nIA-05(16)\nIA-14(05)\nMP-07a.\nPE-11(01)\nPE-11(02)\nPE-11(02)(c)\nSA-17(04)(b)\nSC-",
+       "For linking the organization defined parameters (ODP) in SP 800-53 and SP 800-53A in the Cybersecurity and Privacy Reference Tool (CPRT), update the selection o",
+       "Change from \"Selection: \" to \"Selection (one):\"",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "AC-24",
+       "Clarify language in AC-24 ODP for consistency with SP 800-53A.",
+       "Change from \"[Selection: Establish procedures; Implement mechanisms]\" to \n\"[Selection (one or more): Establish procedures; Implement mechanisms]\"",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "CA-02(03)",
+       "Grammatical error",
+       "Change from \"organization-defined external organization\" to \"organization-defined external organization(s)\"",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "CA-08(03)",
+       "Clarify language in CA-08(03) ODP for consistency with SP 800-53A.",
+       "Change from \" [Selection: announced; unannounced]\" to \n\"[Selection (one or more): announced; unannounced]\"",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "PM-31b",
+       "Clarify language in ODPs in PM-31b to link the ODPs between SP 800-53 and SP 800-53A in CPRT.\nNo change to ODP intent/outcome.",
+       "Change from: \"Establishing [Assignment: organization-defined frequencies] for monitoring and [Assignment: organization-defined frequencies] for assessment of co",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "SA-04(03)(b)",
+       "Restructure control item for consistency with corresponding assessment procedure. \n\n(Note that this was discovered in the development 800-53Ar5, and we made the",
+       "Change from \"Require the developer of the system, system component, or system service to demonstrate the use of a system development life cycle process that inc",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "SC-37 Discussion",
+       "ADD sentence to the existing discussion (added after the last setence) to provide a real-world example. ",
+       "For example, cryptographic keys for encrypted files are delivered using a different channel than the file.",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "Add new control and control enhancements\nIA-13\nIA-13(01)\nIA-13(02)\nIA-13(03)",
+       "To address a potential gap in the controls related to identity and access management systems. 2 primary updates were made to the base control based on public co",
+       "Refer to control and control enhancement text available at: https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/SP_800_53_5_1_1/home?element=IA-",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2023-10-17 00:00:00",
+       "AC-03\nIA-02\nIA-03\nIA-08\nIA-09\nIA-12\nSC-12\nSC-13",
+       "As a result of adding a new control and control enhancements, updates to related controls to reference IA-13 is needed.",
+       "Add IA-13 as related controls",
+       "Yes",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "aidev": {
+  "sha": "b8dc67df93e7c11f6f20c84129db7232eb1ec253",
+  "license": "cc-by-4.0",
+  "files": [
+   ".gitattributes",
+   ".gitignore",
+   "AIDev_new_figure.png",
+   "AIDev_new_table.png",
+   "README.md",
+   "aidev_logo.png",
+   "all_pull_request.parquet",
+   "all_repository.parquet",
+   "all_user.parquet",
+   "issue.parquet",
+   "pr_comments.parquet",
+   "pr_commit_details.parquet",
+   "pr_commits.parquet",
+   "pr_review_comments.parquet",
+   "pr_reviews.parquet",
+   "pr_timeline.parquet",
+   "pull_request.parquet",
+   "related_issue.parquet",
+   "repository.parquet",
+   "scripts/README.md",
+   "scripts/dataset_overview.py",
+   "scripts/language_usage.py",
+   "scripts/load_aidev.py",
+   "scripts/productivity.py",
+   "scripts/requirements.txt"
+  ],
+  "size": {
+   "dataset": {
+    "dataset": "hao-li/AIDev",
+    "num_bytes_original_files": 22362540242,
+    "num_bytes_parquet_files": 22362540242,
+    "num_bytes_memory": 60045346882,
+    "num_rows": 31461732,
+    "estimated_num_rows": null
+   },
+   "configs": [
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_pull_request",
+     "num_bytes_original_files": 6730346702,
+     "num_bytes_parquet_files": 6730346702,
+     "num_bytes_memory": 13556982257,
+     "num_rows": 7685281,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_repository",
+     "num_bytes_original_files": 58452322,
+     "num_bytes_parquet_files": 58452322,
+     "num_bytes_memory": 96412012,
+     "num_rows": 957209,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_user",
+     "num_bytes_original_files": 13646451,
+     "num_bytes_parquet_files": 13646451,
+     "num_bytes_memory": 20717663,
+     "num_rows": 399962,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "issue",
+     "num_bytes_original_files": 74957881,
+     "num_bytes_parquet_files": 74957881,
+     "num_bytes_memory": 163477114,
+     "num_rows": 72664,
+     "num_columns": 9,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_comments",
+     "num_bytes_original_files": 690491134,
+     "num_bytes_parquet_files": 690491134,
+     "num_bytes_memory": 1347076530,
+     "num_rows": 676098,
+     "num_columns": 7,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commit_details",
+     "num_bytes_original_files": 12449618050,
+     "num_bytes_parquet_files": 12449618050,
+     "num_bytes_memory": 39975138298,
+     "num_rows": 12116310,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commits",
+     "num_bytes_original_files": 341101690,
+     "num_bytes_parquet_files": 341101690,
+     "num_bytes_memory": 629161684,
+     "num_rows": 1718829,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_review_comments",
+     "num_bytes_original_files": 326309123,
+     "num_bytes_parquet_files": 326309123,
+     "num_bytes_memory": 858470192,
+     "num_rows": 291248,
+     "num_columns": 15,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_reviews",
+     "num_bytes_original_files": 212297906,
+     "num_bytes_parquet_files": 212297906,
+     "num_bytes_memory": 532905001,
+     "num_rows": 541831,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_timeline",
+     "num_bytes_original_files": 1100479400,
+     "num_bytes_parquet_files": 1100479400,
+     "num_bytes_memory": 2104298211,
+     "num_rows": 6515552,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pull_request",
+     "num_bytes_original_files": 362078556,
+     "num_bytes_parquet_files": 362078556,
+     "num_bytes_memory": 756554462,
+     "num_rows": 361296,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "related_issue",
+     "num_bytes_original_files": 1264494,
+     "num_bytes_parquet_files": 1264494,
+     "num_bytes_memory": 1564246,
+     "num_rows": 100050,
+     "num_columns": 3,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "repository",
+     "num_bytes_original_files": 1496533,
+     "num_bytes_parquet_files": 1496533,
+     "num_bytes_memory": 2589212,
+     "num_rows": 25402,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    }
+   ],
+   "splits": [
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_pull_request",
+     "split": "train",
+     "num_bytes_parquet_files": 6730346702,
+     "num_bytes_memory": 13556982257,
+     "num_rows": 7685281,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_repository",
+     "split": "train",
+     "num_bytes_parquet_files": 58452322,
+     "num_bytes_memory": 96412012,
+     "num_rows": 957209,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_user",
+     "split": "train",
+     "num_bytes_parquet_files": 13646451,
+     "num_bytes_memory": 20717663,
+     "num_rows": 399962,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "issue",
+     "split": "train",
+     "num_bytes_parquet_files": 74957881,
+     "num_bytes_memory": 163477114,
+     "num_rows": 72664,
+     "num_columns": 9,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_comments",
+     "split": "train",
+     "num_bytes_parquet_files": 690491134,
+     "num_bytes_memory": 1347076530,
+     "num_rows": 676098,
+     "num_columns": 7,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commit_details",
+     "split": "train",
+     "num_bytes_parquet_files": 12449618050,
+     "num_bytes_memory": 39975138298,
+     "num_rows": 12116310,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commits",
+     "split": "train",
+     "num_bytes_parquet_files": 341101690,
+     "num_bytes_memory": 629161684,
+     "num_rows": 1718829,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_review_comments",
+     "split": "train",
+     "num_bytes_parquet_files": 326309123,
+     "num_bytes_memory": 858470192,
+     "num_rows": 291248,
+     "num_columns": 15,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_reviews",
+     "split": "train",
+     "num_bytes_parquet_files": 212297906,
+     "num_bytes_memory": 532905001,
+     "num_rows": 541831,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_timeline",
+     "split": "train",
+     "num_bytes_parquet_files": 1100479400,
+     "num_bytes_memory": 2104298211,
+     "num_rows": 6515552,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pull_request",
+     "split": "train",
+     "num_bytes_parquet_files": 362078556,
+     "num_bytes_memory": 756554462,
+     "num_rows": 361296,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "related_issue",
+     "split": "train",
+     "num_bytes_parquet_files": 1264494,
+     "num_bytes_memory": 1564246,
+     "num_rows": 100050,
+     "num_columns": 3,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "repository",
+     "split": "train",
+     "num_bytes_parquet_files": 1496533,
+     "num_bytes_memory": 2589212,
+     "num_rows": 25402,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    }
+   ]
+  },
+  "tables": {
+   "all_pull_request": {
+    "columns": [
+     "id",
+     "number",
+     "title",
+     "user",
+     "user_id",
+     "state",
+     "created_at",
+     "closed_at",
+     "merged_at",
+     "repo_url",
+     "repo_id",
+     "html_url",
+     "body",
+     "agent"
+    ],
+    "sample": [
+     {
+      "id": "3256862307",
+      "number": "198",
+      "title": "Show package notifications",
+      "user": "VanDuc3724",
+      "user_id": "168082585",
+      "state": "closed",
+      "created_at": "2025-07-23T15:37:57Z",
+      "closed_at": "2025-07-23T15:38:07Z",
+      "merged_at": "2025-07-23T15:38:07Z",
+      "repo_url": "https://api.github.com/repos/VanDuc3724/netflixx",
+      "repo_id": "999467712",
+      "html_url": "https://github.com/VanDuc3724/netflixx/pull/198",
+      "body": "## Summary\n- ensure success toasts display on packages manager page\n\n## Testing\n- `dotnet build Netflixx.sln`\n- `npm ins",
+      "agent": "OpenAI_Codex"
+     },
+     {
+      "id": "3256864244",
+      "number": "1179",
+      "title": "Add Go solution for 670E",
+      "user": "dvaitam",
+      "user_id": "137186606",
+      "state": "closed",
+      "created_at": "2025-07-23T15:38:33Z",
+      "closed_at": "2025-07-23T23:36:55Z",
+      "merged_at": "2025-07-23T23:36:55Z",
+      "repo_url": "https://api.github.com/repos/dvaitam/codeforces",
+      "repo_id": "1021905497",
+      "html_url": "https://github.com/dvaitam/codeforces/pull/1179",
+      "body": "## Summary\n- implement Go solution for contest 670 problem E\n\n## Testing\n- `go build 0-999/600-699/670-679/670/670E.go`\n",
+      "agent": "OpenAI_Codex"
+     }
+    ]
+   },
+   "all_repository": {
+    "columns": [
+     "id",
+     "url",
+     "license",
+     "full_name",
+     "is_forked",
+     "language",
+     "forks",
+     "stars"
+    ],
+    "sample": [
+     {
+      "id": "325788175",
+      "url": "https://api.github.com/repos/JAYPALBAGHEL/newyear.git.io",
+      "license": "None",
+      "full_name": "JAYPALBAGHEL/newyear.git.io",
+      "is_forked": "False",
+      "language": "None",
+      "forks": "0.0",
+      "stars": "0.0"
+     },
+     {
+      "id": "452221115",
+      "url": "https://api.github.com/repos/dlt-hub/dlt",
+      "license": "Apache-2.0",
+      "full_name": "dlt-hub/dlt",
+      "is_forked": "False",
+      "language": "Python",
+      "forks": "490.0",
+      "stars": "5195.0"
+     }
+    ]
+   },
+   "all_user": {
+    "columns": [
+     "id",
+     "login",
+     "followers",
+     "following",
+     "created_at"
+    ],
+    "sample": [
+     {
+      "id": "238120892.0",
+      "login": "vilelaassessoriasc-hue",
+      "followers": "0.0",
+      "following": "0.0",
+      "created_at": "2025-10-15T01:04:18Z"
+     },
+     {
+      "id": "117571344.0",
+      "login": "dylanngn",
+      "followers": "0.0",
+      "following": "1.0",
+      "created_at": "2022-11-06T10:44:21Z"
+     }
+    ]
+   },
+   "issue": {
+    "columns": [
+     "id",
+     "number",
+     "title",
+     "body",
+     "user",
+     "state",
+     "created_at",
+     "closed_at",
+     "html_url"
+    ],
+    "sample": [
+     {
+      "id": "2604098786",
+      "number": "256",
+      "title": "Close banks to recover rent",
+      "body": "Provided a bank has no outstanding deposits, loans, or collected fees, add an ix to close a bank to recover the account ",
+      "user": "jgur-psyops",
+      "state": "closed",
+      "created_at": "2024-10-22T03:02:43Z",
+      "closed_at": "2025-07-16T05:40:49Z",
+      "html_url": "https://github.com/0dotxyz/marginfi-v2/issues/256"
+     },
+     {
+      "id": "3063823848",
+      "number": "342",
+      "title": "Improved account transfer",
+      "body": "Our current system to transfer authority is janky and requires the MS to sign. Remove the old system and replace it with",
+      "user": "jgur-psyops",
+      "state": "closed",
+      "created_at": "2025-05-14T17:34:10Z",
+      "closed_at": "2025-07-16T05:42:01Z",
+      "html_url": "https://github.com/0dotxyz/marginfi-v2/issues/342"
+     }
+    ]
+   },
+   "pr_comments": {
+    "columns": [
+     "id",
+     "pr_id",
+     "user",
+     "user_id",
+     "user_type",
+     "created_at",
+     "body"
+    ],
+    "sample": [
+     {
+      "id": "3462814968",
+      "pr_id": "3567028868",
+      "user": "davidmerfield",
+      "user_id": "747928",
+      "user_type": "User",
+      "created_at": "2025-10-29T17:33:51Z",
+      "body": "@codex review"
+     },
+     {
+      "id": "3462821385",
+      "pr_id": "3567028868",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_id": "199175422",
+      "user_type": "Bot",
+      "created_at": "2025-10-29T17:35:57Z",
+      "body": "Codex Review: Didn't find any major issues. Already looking forward to the next diff.\n\n<details> <summary>\u2139\ufe0f About Codex"
+     }
+    ]
+   },
+   "pr_commit_details": {
+    "columns": [
+     "sha",
+     "pr_id",
+     "author",
+     "committer",
+     "message",
+     "commit_stats_total",
+     "commit_stats_additions",
+     "commit_stats_deletions",
+     "filename",
+     "status",
+     "additions",
+     "deletions",
+     "changes",
+     "patch"
+    ],
+    "sample": [
+     {
+      "sha": "64852d83a307d046731982dadbcbd594a7db4600",
+      "pr_id": "4076553601",
+      "author": "koala73",
+      "committer": "koala73",
+      "message": "refactor: dedupe company enrichment headers and iso date formatting",
+      "commit_stats_total": "13",
+      "commit_stats_additions": "9",
+      "commit_stats_deletions": "4",
+      "filename": "api/enrichment/company.js",
+      "status": "modified",
+      "additions": "9.0",
+      "deletions": "4.0",
+      "changes": "13.0",
+      "patch": "@@ -17,11 +17,12 @@ export const config = { runtime: 'edge' };\n \n const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_"
+     },
+     {
+      "sha": "f6455e871f41e1bd81c6bfddec562fb54c50905d",
+      "pr_id": "4069899505",
+      "author": "Timeless0911",
+      "committer": "Timeless0911",
+      "message": "chore(core): remove filename hash workaround for preserveModules build",
+      "commit_stats_total": "1",
+      "commit_stats_additions": "0",
+      "commit_stats_deletions": "1",
+      "filename": "packages/core/rslib.config.ts",
+      "status": "modified",
+      "additions": "0.0",
+      "deletions": "1.0",
+      "changes": "1.0",
+      "patch": "@@ -53,7 +53,6 @@ export default defineConfig({\n       output: {\n         target: 'node',\n         externals: COMMON_EXT"
+     }
+    ]
+   },
+   "pr_commits": {
+    "columns": [
+     "sha",
+     "pr_id",
+     "author",
+     "committer",
+     "message"
+    ],
+    "sample": [
+     {
+      "sha": "041fb6458652c0fb6e868257c57de322288745fb",
+      "pr_id": "3268097552",
+      "author": "tamnd",
+      "committer": "tamnd",
+      "message": "ocaml: support function aliases and update rosetta"
+     },
+     {
+      "sha": "b40d09de65ab7cc2670fafdc0cbfd2587dd0e343",
+      "pr_id": "4035202666",
+      "author": "rpsene",
+      "committer": "rpsene",
+      "message": "Use ghcr.io docs base container image"
+     }
+    ]
+   },
+   "pr_review_comments": {
+    "columns": [
+     "id",
+     "pull_request_review_id",
+     "user",
+     "user_type",
+     "diff_hunk",
+     "path",
+     "position",
+     "original_position",
+     "commit_id",
+     "original_commit_id",
+     "body",
+     "pull_request_url",
+     "created_at",
+     "updated_at",
+     "in_reply_to_id"
+    ],
+    "sample": [
+     {
+      "id": "2970590145",
+      "pull_request_review_id": "3987194225",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_type": "Bot",
+      "diff_hunk": "@@ -248,6 +303,146 @@ export async function readPromptTokensFromSessionLog(\n   return snapshot.usage;\n }\n \n+export async",
+      "path": "src/auto-reply/reply/agent-runner-memory.ts",
+      "position": "1",
+      "original_position": "156",
+      "commit_id": "cbab22a20e5bde865fcf5b1c6b3d92c37401f143",
+      "original_commit_id": "645358e86bef5a4789466a4925256f5b10736fdb",
+      "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Include the pending prompt in fr",
+      "pull_request_url": "https://api.github.com/repos/openclaw/openclaw/pulls/49479",
+      "created_at": "2026-03-22T00:10:48Z",
+      "updated_at": "2026-03-22T00:10:48Z",
+      "in_reply_to_id": "None"
+     },
+     {
+      "id": "2970590147",
+      "pull_request_review_id": "3987194225",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_type": "Bot",
+      "diff_hunk": "@@ -248,6 +303,146 @@ export async function readPromptTokensFromSessionLog(\n   return snapshot.usage;\n }\n \n+export async",
+      "path": "src/auto-reply/reply/agent-runner-memory.ts",
+      "position": "1",
+      "original_position": "221",
+      "commit_id": "cbab22a20e5bde865fcf5b1c6b3d92c37401f143",
+      "original_commit_id": "645358e86bef5a4789466a4925256f5b10736fdb",
+      "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Forward extra system instruction",
+      "pull_request_url": "https://api.github.com/repos/openclaw/openclaw/pulls/49479",
+      "created_at": "2026-03-22T00:10:48Z",
+      "updated_at": "2026-03-22T00:10:48Z",
+      "in_reply_to_id": "None"
+     }
+    ]
+   },
+   "pr_reviews": {
+    "columns": [
+     "id",
+     "pr_id",
+     "pull_request_review_id",
+     "user",
+     "user_type",
+     "state",
+     "submitted_at",
+     "body"
+    ],
+    "sample": [
+     {
+      "id": "3985786036",
+      "pr_id": "4057388227",
+      "pull_request_review_id": "3985786036",
+      "user": "HanShaoshuai-k",
+      "user_type": "User",
+      "state": "APPROVED",
+      "submitted_at": "2026-03-21T08:08:22Z",
+      "body": "LGTM \u2014 thanks for the clean fix! The no-op pattern is consistent with how we already handle `message_read_v1`, and the c"
+     },
+     {
+      "id": "3394917774",
+      "pr_id": "3567028868",
+      "pull_request_review_id": "3394917774",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_type": "Bot",
+      "state": "COMMENTED",
+      "submitted_at": "2025-10-29T17:17:31Z",
+      "body": "\n### \ud83d\udca1 Codex Review\n\nHere are some automated review suggestions for this pull request.\n    \n\n<details> <summary>\u2139\ufe0f About"
+     }
+    ]
+   },
+   "pr_timeline": {
+    "columns": [
+     "pr_id",
+     "event",
+     "commit_id",
+     "created_at",
+     "actor",
+     "assignee",
+     "label",
+     "message"
+    ],
+    "sample": [
+     {
+      "pr_id": "3268097552",
+      "event": "committed",
+      "commit_id": "041fb6458652c0fb6e868257c57de322288745fb",
+      "created_at": "None",
+      "actor": "Tam Nguyen Duc",
+      "assignee": "None",
+      "label": "None",
+      "message": "ocaml: support function aliases and update rosetta"
+     },
+     {
+      "pr_id": "3268097552",
+      "event": "labeled",
+      "commit_id": "None",
+      "created_at": "2025-07-28T04:55:52Z",
+      "actor": "tamnd",
+      "assignee": "None",
+      "label": "codex",
+      "message": "None"
+     }
+    ]
+   },
+   "pull_request": {
+    "columns": [
+     "id",
+     "number",
+     "title",
+     "body",
+     "agent",
+     "user_id",
+     "user",
+     "state",
+     "created_at",
+     "closed_at",
+     "merged_at",
+     "repo_id",
+     "repo_url",
+     "html_url"
+    ],
+    "sample": [
+     {
+      "id": "3256881529",
+      "number": "3690",
+      "title": "Add Node version check to preflight",
+      "body": "## Summary\n- verify Node.js installation in `preflight.py`\n- warn when Node major version is below 22\n- run the new chec",
+      "agent": "OpenAI_Codex",
+      "user_id": "24208299",
+      "user": "MontrealAI",
+      "state": "closed",
+      "created_at": "2025-07-23T15:44:16Z",
+      "closed_at": "2025-07-23T15:44:29Z",
+      "merged_at": "2025-07-23T15:44:29Z",
+      "repo_id": "922805069",
+      "repo_url": "https://api.github.com/repos/MontrealAI/AGI-Alpha-Agent-v0",
+      "html_url": "https://github.com/MontrealAI/AGI-Alpha-Agent-v0/pull/3690"
+     },
+     {
+      "id": "3122476985",
+      "number": "24",
+      "title": "Improve README setup instructions",
+      "body": "## Summary\n- expand README with prerequisites and build steps\n- document environment variables\n- add pointers to docs fo",
+      "agent": "OpenAI_Codex",
+      "user_id": "1387285",
+      "user": "puncsky",
+      "state": "open",
+      "created_at": "2025-06-05T19:57:59Z",
+      "closed_at": "None",
+      "merged_at": "None",
+      "repo_id": "793852040",
+      "repo_url": "https://api.github.com/repos/cuckoo-network/cuckoo",
+      "html_url": "https://github.com/cuckoo-network/cuckoo/pull/24"
+     }
+    ]
+   },
+   "related_issue": {
+    "columns": [
+     "pr_id",
+     "issue_id",
+     "source"
+    ],
+    "sample": [
+     {
+      "pr_id": "4125636513",
+      "issue_id": "3700748565",
+      "source": "body"
+     },
+     {
+      "pr_id": "4125647479",
+      "issue_id": "3631713250",
+      "source": "body"
+     }
+    ]
+   },
+   "repository": {
+    "columns": [
+     "id",
+     "url",
+     "license",
+     "full_name",
+     "is_forked",
+     "language",
+     "forks",
+     "stars"
+    ],
+    "sample": [
+     {
+      "id": "922873328",
+      "url": "https://api.github.com/repos/willmiao/ComfyUI-Lora-Manager",
+      "license": "GPL-3.0",
+      "full_name": "willmiao/ComfyUI-Lora-Manager",
+      "is_forked": "False",
+      "language": "Python",
+      "forks": "101",
+      "stars": "1065"
+     },
+     {
+      "id": "373383253",
+      "url": "https://api.github.com/repos/hoc081098/FlowExt",
+      "license": "MIT",
+      "full_name": "hoc081098/FlowExt",
+      "is_forked": "False",
+      "language": "Kotlin",
+      "forks": "28",
+      "stars": "416"
+     }
+    ]
+   }
+  }
+ }
+}
