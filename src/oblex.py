@@ -140,15 +140,22 @@ def agg(rows, loose, checked):
 
 
 def boot(rows, loose, checked, reps=2000, seed=7):
-    by = {}
+    """Bootstrap over documents. Per-page counts are additive, so each page is matched once."""
+    per = {}
     for pg, rec in rows:
-        by.setdefault(pg["doc"], []).append((pg, rec))
-    docs, rng, vals = list(by), random.Random(seed), []
+        keep = (lambda o, t=pg["text"]: not invented(o, t)) if checked else None
+        c = page_counts(pg, rec["obligations"], loose, keep)
+        h, p, g = (sum(v[i] for v in c.values()) for i in range(3))
+        d = per.setdefault(pg["doc"], [0, 0, 0])
+        d[0] += h; d[1] += p; d[2] += g
+    docs, rng, vals = list(per), random.Random(seed), []
     for _ in range(reps):
-        s = [x for d in (rng.choice(docs) for _ in docs) for x in by[d]]
-        vals.append(agg(s, loose, checked)["micro"]["f1"])
+        H = P = G = 0
+        for d in (rng.choice(docs) for _ in docs):
+            H += per[d][0]; P += per[d][1]; G += per[d][2]
+        vals.append(f1(H, P, G))
     vals.sort()
-    return [vals[int(.025 * len(vals))], vals[int(.975 * len(vals)) - 1]]
+    return [round(vals[int(.025 * len(vals))], 4), round(vals[int(.975 * len(vals)) - 1], 4)]
 
 
 def score(a):

@@ -1,0 +1,101 @@
+name: nist
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "change or map"
+        default: "change"
+      model:
+        description: "Model"
+        default: "qwen3:8b"
+permissions:
+  contents: read
+env:
+  OSCAL_COMMIT: f0de6d8d8c059d374f15e0ae07508d82e370fc1d
+  CMP_URL: https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-to-r5-comparison-workbook.xlsx
+  CMP_SHA: 94465ffc5584e0c968342cfe0492f1c31b2854bed8b61914bf517651a5664570
+  MAP_URL: https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/csf-pf-to-sp800-53r5-mappings.xlsx
+  MAP_SHA: 8b09e8c5bd11dcfa494d2f5beec2d32d98df934285c0214712d020abefc162f1
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch NIST sources (pinned by sha256 / commit; own directory)
+        run: |
+          mkdir -p /tmp/src && cd /tmp/src
+          curl -fsSL -A "Mozilla/5.0" -o cmp.xlsx "$CMP_URL" && echo "$CMP_SHA  cmp.xlsx" | sha256sum -c
+          curl -fsSL -A "Mozilla/5.0" -o map.xlsx "$MAP_URL" && echo "$MAP_SHA  map.xlsx" | sha256sum -c
+          git init -q oscal && cd oscal && git remote add origin https://github.com/usnistgov/oscal-content
+          git fetch -q --depth 1 --filter=blob:none origin $OSCAL_COMMIT && git sparse-checkout set nist.gov/SP800-53/rev4/json nist.gov/SP800-53/rev5/json && git checkout -q FETCH_HEAD
+      - name: Build items
+        run: |
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q openpyxl==3.1.5
+          mkdir -p items
+          /tmp/v/bin/python -I src/nist_tasks.py build-change --workbook /tmp/src/cmp.xlsx --oscal /tmp/src/oscal/nist.gov/SP800-53 --out items/change.json
+          /tmp/v/bin/python -I src/nist_tasks.py build-map --mapping /tmp/src/map.xlsx --oscal /tmp/src/oscal/nist.gov/SP800-53 --out items/map.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: items
+          path: items/
+  run:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: items
+          path: items
+      - uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-${{ inputs.model }}
+      - name: Install Ollama and pull model
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zstd
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
+          ollama pull "${{ inputs.model }}"
+          mkdir -p results
+          ollama list | tee "results/model_${{ matrix.shard }}.txt"
+      - name: Run shard
+        run: |
+          python3 -I src/nist_tasks.py run --task "${{ inputs.task }}" --items "items/${{ inputs.task }}.json" --model "${{ inputs.model }}" \
+            --shard ${{ matrix.shard }} --shards 8 --out "results/${{ matrix.shard }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.shard }}
+          path: results/
+  collect:
+    needs: run
+    if: always() && needs.run.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: items
+          path: items
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: results
+          merge-multiple: true
+      - name: Score and commit outputs (not the third-party label files) to a branch
+        run: |
+          python3 -I src/nist_tasks.py score --task "${{ inputs.task }}" --items "items/${{ inputs.task }}.json" "results/[0-9]*.json" --out summary.json | tee summary.txt
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git checkout -b "nist-${{ inputs.task }}-${{ github.run_id }}"
+          git add -f results summary.json summary.txt
+          git commit -m "NIST ${{ inputs.task }}, ${{ inputs.model }}, run ${{ github.run_id }}"
+          git push origin HEAD
