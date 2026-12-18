@@ -53,3 +53,15 @@ def test_judge_records_review_but_no_support_without_verified_quote():
     srv, d = setup()
     (r,) = run(srv, d, "judge")
     assert r["review"] is False and "support" not in r and "INVENTED_QUOTATION" in r["flags"]
+
+
+def test_scorer_runs_on_followup_outputs():
+    srv, d = setup()
+    run(srv, d, "judge"); run(srv, d, "revise")
+    subprocess.run([sys.executable, f"{SRC}/score_followup.py", "--data", f"{d}/t.json", "--drafts", f"{d}/drafts",
+                    "--judge", f"{d}/judge.json", "--revised", f"{d}/revise.json", "--out", f"{d}/o.json"],
+                   check=True, capture_output=True)
+    o = json.load(open(f"{d}/o.json"))
+    assert o["judge"]["detectors"]["check"]["caught"]["k"] == 0       # the draft is right (Entailment), so nothing wrong to catch
+    assert o["judge"]["detectors"]["check"]["false_alarm"]["k"] == 1  # but the check rejected it (invented quote)
+    assert o["revise"]["originally_rejected"] == 1 and o["revise"]["rejected_now_accepted"] == 1

@@ -62,7 +62,7 @@ def draft_for_check(rec):
 
 def evaluate(rec, doc_cache, texts, hyps):
     """Add per-pair measurements to a record."""
-    r = {"doc": rec["doc"], "gold": rec["gold"], "parsed": rec["parsed"]}
+    r = {"doc": rec["doc"], "key": rec["key"], "gold": rec["gold"], "parsed": rec["parsed"]}
     r["verdict"] = rec.get("verdict", "Invalid") if rec["parsed"] else "Invalid"
     r["correct"] = r["verdict"] == rec["gold"]
     if not rec["parsed"]:
