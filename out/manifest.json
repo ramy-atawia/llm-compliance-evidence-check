@@ -1,0 +1,917 @@
+{
+ "pages": {
+  "sp800_53": {
+   "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+   "links": [
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/csf-pf-to-sp800-53r5-mappings.xlsx",
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53-collaboration-index-template.xlsx",
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-appj-to-r5-comparison.xlsx",
+    "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-to-r5-comparison-workbook.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/csf-pf-to-sp800-53r5-mappings.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53-collaboration-index-template.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-appj-to-r5-comparison.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-to-r5-comparison-workbook.xlsx",
+    "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r5-potential-updates.xlsx",
+    "https://csrc.nist.gov/images/icons/manifest.json"
+   ]
+  },
+  "sp800_53_rev4": {
+   "url": "https://csrc.nist.gov/pubs/sp/800/53/r4/upd3/final",
+   "links": [
+    "https://csrc.nist.gov/images/icons/manifest.json"
+   ]
+  },
+  "csf_refs": {
+   "url": "https://www.nist.gov/cyberframework/informative-references",
+   "links": []
+  },
+  "csf_refs2": {
+   "url": "https://www.nist.gov/informative-references",
+   "links": []
+  },
+  "csf_main": {
+   "url": "https://www.nist.gov/cyberframework",
+   "links": []
+  },
+  "csf_pubs": {
+   "url": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
+   "links": [
+    "https://csrc.nist.gov/images/icons/manifest.json"
+   ]
+  }
+ },
+ "files": [
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/csf-pf-to-sp800-53r5-mappings.xlsx",
+   "page": "sp800_53",
+   "bytes": 201644,
+   "sha256": "8b09e8c5bd11dcfa494d2f5beec2d32d98df934285c0214712d020abefc162f1",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53-collaboration-index-template.xlsx",
+   "page": "sp800_53",
+   "bytes": 111690,
+   "sha256": "164985d7d12a9591114acd269d0eb725348aa27567f3016275f309aa3e2437c7",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-appj-to-r5-comparison.xlsx",
+   "page": "sp800_53",
+   "bytes": 170848,
+   "sha256": "d6307e5ca1e74863efb0c3fc086f757d431157de76c6e6e664cdf50754f3bf75",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/CSRC/media/Publications/sp/800-53/rev-5/final/documents/sp800-53r4-to-r5-comparison-workbook.xlsx",
+   "page": "sp800_53",
+   "bytes": 167183,
+   "sha256": "94465ffc5584e0c968342cfe0492f1c31b2854bed8b61914bf517651a5664570",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/csf-pf-to-sp800-53r5-mappings.xlsx",
+   "page": "sp800_53",
+   "bytes": 201644,
+   "sha256": "8b09e8c5bd11dcfa494d2f5beec2d32d98df934285c0214712d020abefc162f1",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53-collaboration-index-template.xlsx",
+   "page": "sp800_53",
+   "bytes": 111690,
+   "sha256": "164985d7d12a9591114acd269d0eb725348aa27567f3016275f309aa3e2437c7",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-appj-to-r5-comparison.xlsx",
+   "page": "sp800_53",
+   "bytes": 170848,
+   "sha256": "d6307e5ca1e74863efb0c3fc086f757d431157de76c6e6e664cdf50754f3bf75",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r4-to-r5-comparison-workbook.xlsx",
+   "page": "sp800_53",
+   "bytes": 167183,
+   "sha256": "94465ffc5584e0c968342cfe0492f1c31b2854bed8b61914bf517651a5664570",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  },
+  {
+   "url": "https://csrc.nist.gov/files/pubs/sp/800/53/r5/upd1/final/docs/sp800-53r5-potential-updates.xlsx",
+   "page": "sp800_53",
+   "bytes": 22185,
+   "sha256": "7354865afdf3b22bf059eaab14c3ce6a8b4670df4f8f24509f07cf1322d9a304",
+   "sheets": {
+    "error": "No module named 'openpyxl'"
+   }
+  }
+ ],
+ "aidev": {
+  "sha": "b8dc67df93e7c11f6f20c84129db7232eb1ec253",
+  "license": "cc-by-4.0",
+  "files": [
+   ".gitattributes",
+   ".gitignore",
+   "AIDev_new_figure.png",
+   "AIDev_new_table.png",
+   "README.md",
+   "aidev_logo.png",
+   "all_pull_request.parquet",
+   "all_repository.parquet",
+   "all_user.parquet",
+   "issue.parquet",
+   "pr_comments.parquet",
+   "pr_commit_details.parquet",
+   "pr_commits.parquet",
+   "pr_review_comments.parquet",
+   "pr_reviews.parquet",
+   "pr_timeline.parquet",
+   "pull_request.parquet",
+   "related_issue.parquet",
+   "repository.parquet",
+   "scripts/README.md",
+   "scripts/dataset_overview.py",
+   "scripts/language_usage.py",
+   "scripts/load_aidev.py",
+   "scripts/productivity.py",
+   "scripts/requirements.txt"
+  ],
+  "size": {
+   "dataset": {
+    "dataset": "hao-li/AIDev",
+    "num_bytes_original_files": 22362540242,
+    "num_bytes_parquet_files": 22362540242,
+    "num_bytes_memory": 60045346882,
+    "num_rows": 31461732,
+    "estimated_num_rows": null
+   },
+   "configs": [
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_pull_request",
+     "num_bytes_original_files": 6730346702,
+     "num_bytes_parquet_files": 6730346702,
+     "num_bytes_memory": 13556982257,
+     "num_rows": 7685281,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_repository",
+     "num_bytes_original_files": 58452322,
+     "num_bytes_parquet_files": 58452322,
+     "num_bytes_memory": 96412012,
+     "num_rows": 957209,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_user",
+     "num_bytes_original_files": 13646451,
+     "num_bytes_parquet_files": 13646451,
+     "num_bytes_memory": 20717663,
+     "num_rows": 399962,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "issue",
+     "num_bytes_original_files": 74957881,
+     "num_bytes_parquet_files": 74957881,
+     "num_bytes_memory": 163477114,
+     "num_rows": 72664,
+     "num_columns": 9,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_comments",
+     "num_bytes_original_files": 690491134,
+     "num_bytes_parquet_files": 690491134,
+     "num_bytes_memory": 1347076530,
+     "num_rows": 676098,
+     "num_columns": 7,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commit_details",
+     "num_bytes_original_files": 12449618050,
+     "num_bytes_parquet_files": 12449618050,
+     "num_bytes_memory": 39975138298,
+     "num_rows": 12116310,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commits",
+     "num_bytes_original_files": 341101690,
+     "num_bytes_parquet_files": 341101690,
+     "num_bytes_memory": 629161684,
+     "num_rows": 1718829,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_review_comments",
+     "num_bytes_original_files": 326309123,
+     "num_bytes_parquet_files": 326309123,
+     "num_bytes_memory": 858470192,
+     "num_rows": 291248,
+     "num_columns": 15,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_reviews",
+     "num_bytes_original_files": 212297906,
+     "num_bytes_parquet_files": 212297906,
+     "num_bytes_memory": 532905001,
+     "num_rows": 541831,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_timeline",
+     "num_bytes_original_files": 1100479400,
+     "num_bytes_parquet_files": 1100479400,
+     "num_bytes_memory": 2104298211,
+     "num_rows": 6515552,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pull_request",
+     "num_bytes_original_files": 362078556,
+     "num_bytes_parquet_files": 362078556,
+     "num_bytes_memory": 756554462,
+     "num_rows": 361296,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "related_issue",
+     "num_bytes_original_files": 1264494,
+     "num_bytes_parquet_files": 1264494,
+     "num_bytes_memory": 1564246,
+     "num_rows": 100050,
+     "num_columns": 3,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "repository",
+     "num_bytes_original_files": 1496533,
+     "num_bytes_parquet_files": 1496533,
+     "num_bytes_memory": 2589212,
+     "num_rows": 25402,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    }
+   ],
+   "splits": [
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_pull_request",
+     "split": "train",
+     "num_bytes_parquet_files": 6730346702,
+     "num_bytes_memory": 13556982257,
+     "num_rows": 7685281,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_repository",
+     "split": "train",
+     "num_bytes_parquet_files": 58452322,
+     "num_bytes_memory": 96412012,
+     "num_rows": 957209,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "all_user",
+     "split": "train",
+     "num_bytes_parquet_files": 13646451,
+     "num_bytes_memory": 20717663,
+     "num_rows": 399962,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "issue",
+     "split": "train",
+     "num_bytes_parquet_files": 74957881,
+     "num_bytes_memory": 163477114,
+     "num_rows": 72664,
+     "num_columns": 9,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_comments",
+     "split": "train",
+     "num_bytes_parquet_files": 690491134,
+     "num_bytes_memory": 1347076530,
+     "num_rows": 676098,
+     "num_columns": 7,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commit_details",
+     "split": "train",
+     "num_bytes_parquet_files": 12449618050,
+     "num_bytes_memory": 39975138298,
+     "num_rows": 12116310,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_commits",
+     "split": "train",
+     "num_bytes_parquet_files": 341101690,
+     "num_bytes_memory": 629161684,
+     "num_rows": 1718829,
+     "num_columns": 5,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_review_comments",
+     "split": "train",
+     "num_bytes_parquet_files": 326309123,
+     "num_bytes_memory": 858470192,
+     "num_rows": 291248,
+     "num_columns": 15,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_reviews",
+     "split": "train",
+     "num_bytes_parquet_files": 212297906,
+     "num_bytes_memory": 532905001,
+     "num_rows": 541831,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pr_timeline",
+     "split": "train",
+     "num_bytes_parquet_files": 1100479400,
+     "num_bytes_memory": 2104298211,
+     "num_rows": 6515552,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "pull_request",
+     "split": "train",
+     "num_bytes_parquet_files": 362078556,
+     "num_bytes_memory": 756554462,
+     "num_rows": 361296,
+     "num_columns": 14,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "related_issue",
+     "split": "train",
+     "num_bytes_parquet_files": 1264494,
+     "num_bytes_memory": 1564246,
+     "num_rows": 100050,
+     "num_columns": 3,
+     "estimated_num_rows": null
+    },
+    {
+     "dataset": "hao-li/AIDev",
+     "config": "repository",
+     "split": "train",
+     "num_bytes_parquet_files": 1496533,
+     "num_bytes_memory": 2589212,
+     "num_rows": 25402,
+     "num_columns": 8,
+     "estimated_num_rows": null
+    }
+   ]
+  },
+  "tables": {
+   "all_pull_request": {
+    "columns": [
+     "id",
+     "number",
+     "title",
+     "user",
+     "user_id",
+     "state",
+     "created_at",
+     "closed_at",
+     "merged_at",
+     "repo_url",
+     "repo_id",
+     "html_url",
+     "body",
+     "agent"
+    ],
+    "sample": [
+     {
+      "id": "3256862307",
+      "number": "198",
+      "title": "Show package notifications",
+      "user": "VanDuc3724",
+      "user_id": "168082585",
+      "state": "closed",
+      "created_at": "2025-07-23T15:37:57Z",
+      "closed_at": "2025-07-23T15:38:07Z",
+      "merged_at": "2025-07-23T15:38:07Z",
+      "repo_url": "https://api.github.com/repos/VanDuc3724/netflixx",
+      "repo_id": "999467712",
+      "html_url": "https://github.com/VanDuc3724/netflixx/pull/198",
+      "body": "## Summary\n- ensure success toasts display on packages manager page\n\n## Testing\n- `dotnet build Netflixx.sln`\n- `npm ins",
+      "agent": "OpenAI_Codex"
+     },
+     {
+      "id": "3256864244",
+      "number": "1179",
+      "title": "Add Go solution for 670E",
+      "user": "dvaitam",
+      "user_id": "137186606",
+      "state": "closed",
+      "created_at": "2025-07-23T15:38:33Z",
+      "closed_at": "2025-07-23T23:36:55Z",
+      "merged_at": "2025-07-23T23:36:55Z",
+      "repo_url": "https://api.github.com/repos/dvaitam/codeforces",
+      "repo_id": "1021905497",
+      "html_url": "https://github.com/dvaitam/codeforces/pull/1179",
+      "body": "## Summary\n- implement Go solution for contest 670 problem E\n\n## Testing\n- `go build 0-999/600-699/670-679/670/670E.go`\n",
+      "agent": "OpenAI_Codex"
+     }
+    ]
+   },
+   "all_repository": {
+    "columns": [
+     "id",
+     "url",
+     "license",
+     "full_name",
+     "is_forked",
+     "language",
+     "forks",
+     "stars"
+    ],
+    "sample": [
+     {
+      "id": "325788175",
+      "url": "https://api.github.com/repos/JAYPALBAGHEL/newyear.git.io",
+      "license": "None",
+      "full_name": "JAYPALBAGHEL/newyear.git.io",
+      "is_forked": "False",
+      "language": "None",
+      "forks": "0.0",
+      "stars": "0.0"
+     },
+     {
+      "id": "452221115",
+      "url": "https://api.github.com/repos/dlt-hub/dlt",
+      "license": "Apache-2.0",
+      "full_name": "dlt-hub/dlt",
+      "is_forked": "False",
+      "language": "Python",
+      "forks": "490.0",
+      "stars": "5195.0"
+     }
+    ]
+   },
+   "all_user": {
+    "columns": [
+     "id",
+     "login",
+     "followers",
+     "following",
+     "created_at"
+    ],
+    "sample": [
+     {
+      "id": "238120892.0",
+      "login": "vilelaassessoriasc-hue",
+      "followers": "0.0",
+      "following": "0.0",
+      "created_at": "2025-10-15T01:04:18Z"
+     },
+     {
+      "id": "117571344.0",
+      "login": "dylanngn",
+      "followers": "0.0",
+      "following": "1.0",
+      "created_at": "2022-11-06T10:44:21Z"
+     }
+    ]
+   },
+   "issue": {
+    "columns": [
+     "id",
+     "number",
+     "title",
+     "body",
+     "user",
+     "state",
+     "created_at",
+     "closed_at",
+     "html_url"
+    ],
+    "sample": [
+     {
+      "id": "2604098786",
+      "number": "256",
+      "title": "Close banks to recover rent",
+      "body": "Provided a bank has no outstanding deposits, loans, or collected fees, add an ix to close a bank to recover the account ",
+      "user": "jgur-psyops",
+      "state": "closed",
+      "created_at": "2024-10-22T03:02:43Z",
+      "closed_at": "2025-07-16T05:40:49Z",
+      "html_url": "https://github.com/0dotxyz/marginfi-v2/issues/256"
+     },
+     {
+      "id": "3063823848",
+      "number": "342",
+      "title": "Improved account transfer",
+      "body": "Our current system to transfer authority is janky and requires the MS to sign. Remove the old system and replace it with",
+      "user": "jgur-psyops",
+      "state": "closed",
+      "created_at": "2025-05-14T17:34:10Z",
+      "closed_at": "2025-07-16T05:42:01Z",
+      "html_url": "https://github.com/0dotxyz/marginfi-v2/issues/342"
+     }
+    ]
+   },
+   "pr_comments": {
+    "columns": [
+     "id",
+     "pr_id",
+     "user",
+     "user_id",
+     "user_type",
+     "created_at",
+     "body"
+    ],
+    "sample": [
+     {
+      "id": "3462814968",
+      "pr_id": "3567028868",
+      "user": "davidmerfield",
+      "user_id": "747928",
+      "user_type": "User",
+      "created_at": "2025-10-29T17:33:51Z",
+      "body": "@codex review"
+     },
+     {
+      "id": "3462821385",
+      "pr_id": "3567028868",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_id": "199175422",
+      "user_type": "Bot",
+      "created_at": "2025-10-29T17:35:57Z",
+      "body": "Codex Review: Didn't find any major issues. Already looking forward to the next diff.\n\n<details> <summary>\u2139\ufe0f About Codex"
+     }
+    ]
+   },
+   "pr_commit_details": {
+    "columns": [
+     "sha",
+     "pr_id",
+     "author",
+     "committer",
+     "message",
+     "commit_stats_total",
+     "commit_stats_additions",
+     "commit_stats_deletions",
+     "filename",
+     "status",
+     "additions",
+     "deletions",
+     "changes",
+     "patch"
+    ],
+    "sample": [
+     {
+      "sha": "64852d83a307d046731982dadbcbd594a7db4600",
+      "pr_id": "4076553601",
+      "author": "koala73",
+      "committer": "koala73",
+      "message": "refactor: dedupe company enrichment headers and iso date formatting",
+      "commit_stats_total": "13",
+      "commit_stats_additions": "9",
+      "commit_stats_deletions": "4",
+      "filename": "api/enrichment/company.js",
+      "status": "modified",
+      "additions": "9.0",
+      "deletions": "4.0",
+      "changes": "13.0",
+      "patch": "@@ -17,11 +17,12 @@ export const config = { runtime: 'edge' };\n \n const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_"
+     },
+     {
+      "sha": "f6455e871f41e1bd81c6bfddec562fb54c50905d",
+      "pr_id": "4069899505",
+      "author": "Timeless0911",
+      "committer": "Timeless0911",
+      "message": "chore(core): remove filename hash workaround for preserveModules build",
+      "commit_stats_total": "1",
+      "commit_stats_additions": "0",
+      "commit_stats_deletions": "1",
+      "filename": "packages/core/rslib.config.ts",
+      "status": "modified",
+      "additions": "0.0",
+      "deletions": "1.0",
+      "changes": "1.0",
+      "patch": "@@ -53,7 +53,6 @@ export default defineConfig({\n       output: {\n         target: 'node',\n         externals: COMMON_EXT"
+     }
+    ]
+   },
+   "pr_commits": {
+    "columns": [
+     "sha",
+     "pr_id",
+     "author",
+     "committer",
+     "message"
+    ],
+    "sample": [
+     {
+      "sha": "041fb6458652c0fb6e868257c57de322288745fb",
+      "pr_id": "3268097552",
+      "author": "tamnd",
+      "committer": "tamnd",
+      "message": "ocaml: support function aliases and update rosetta"
+     },
+     {
+      "sha": "b40d09de65ab7cc2670fafdc0cbfd2587dd0e343",
+      "pr_id": "4035202666",
+      "author": "rpsene",
+      "committer": "rpsene",
+      "message": "Use ghcr.io docs base container image"
+     }
+    ]
+   },
+   "pr_review_comments": {
+    "columns": [
+     "id",
+     "pull_request_review_id",
+     "user",
+     "user_type",
+     "diff_hunk",
+     "path",
+     "position",
+     "original_position",
+     "commit_id",
+     "original_commit_id",
+     "body",
+     "pull_request_url",
+     "created_at",
+     "updated_at",
+     "in_reply_to_id"
+    ],
+    "sample": [
+     {
+      "id": "2970590145",
+      "pull_request_review_id": "3987194225",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_type": "Bot",
+      "diff_hunk": "@@ -248,6 +303,146 @@ export async function readPromptTokensFromSessionLog(\n   return snapshot.usage;\n }\n \n+export async",
+      "path": "src/auto-reply/reply/agent-runner-memory.ts",
+      "position": "1",
+      "original_position": "156",
+      "commit_id": "cbab22a20e5bde865fcf5b1c6b3d92c37401f143",
+      "original_commit_id": "645358e86bef5a4789466a4925256f5b10736fdb",
+      "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Include the pending prompt in fr",
+      "pull_request_url": "https://api.github.com/repos/openclaw/openclaw/pulls/49479",
+      "created_at": "2026-03-22T00:10:48Z",
+      "updated_at": "2026-03-22T00:10:48Z",
+      "in_reply_to_id": "None"
+     },
+     {
+      "id": "2970590147",
+      "pull_request_review_id": "3987194225",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_type": "Bot",
+      "diff_hunk": "@@ -248,6 +303,146 @@ export async function readPromptTokensFromSessionLog(\n   return snapshot.usage;\n }\n \n+export async",
+      "path": "src/auto-reply/reply/agent-runner-memory.ts",
+      "position": "1",
+      "original_position": "221",
+      "commit_id": "cbab22a20e5bde865fcf5b1c6b3d92c37401f143",
+      "original_commit_id": "645358e86bef5a4789466a4925256f5b10736fdb",
+      "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Forward extra system instruction",
+      "pull_request_url": "https://api.github.com/repos/openclaw/openclaw/pulls/49479",
+      "created_at": "2026-03-22T00:10:48Z",
+      "updated_at": "2026-03-22T00:10:48Z",
+      "in_reply_to_id": "None"
+     }
+    ]
+   },
+   "pr_reviews": {
+    "columns": [
+     "id",
+     "pr_id",
+     "pull_request_review_id",
+     "user",
+     "user_type",
+     "state",
+     "submitted_at",
+     "body"
+    ],
+    "sample": [
+     {
+      "id": "3985786036",
+      "pr_id": "4057388227",
+      "pull_request_review_id": "3985786036",
+      "user": "HanShaoshuai-k",
+      "user_type": "User",
+      "state": "APPROVED",
+      "submitted_at": "2026-03-21T08:08:22Z",
+      "body": "LGTM \u2014 thanks for the clean fix! The no-op pattern is consistent with how we already handle `message_read_v1`, and the c"
+     },
+     {
+      "id": "3394917774",
+      "pr_id": "3567028868",
+      "pull_request_review_id": "3394917774",
+      "user": "chatgpt-codex-connector[bot]",
+      "user_type": "Bot",
+      "state": "COMMENTED",
+      "submitted_at": "2025-10-29T17:17:31Z",
+      "body": "\n### \ud83d\udca1 Codex Review\n\nHere are some automated review suggestions for this pull request.\n    \n\n<details> <summary>\u2139\ufe0f About"
+     }
+    ]
+   },
+   "pr_timeline": {
+    "columns": [
+     "pr_id",
+     "event",
+     "commit_id",
+     "created_at",
+     "actor",
+     "assignee",
+     "label",
+     "message"
+    ],
+    "sample": [
+     {
+      "pr_id": "3268097552",
+      "event": "committed",
+      "commit_id": "041fb6458652c0fb6e868257c57de322288745fb",
+      "created_at": "None",
+      "actor": "Tam Nguyen Duc",
+      "assignee": "None",
+      "label": "None",
+      "message": "ocaml: support function aliases and update rosetta"
+     },
+     {
+      "pr_id": "3268097552",
+      "event": "labeled",
+      "commit_id": "None",
+      "created_at": "2025-07-28T04:55:52Z",
+      "actor": "tamnd",
+      "assignee": "None",
+      "label": "codex",
+      "message": "None"
+     }
+    ]
+   },
+   "pull_request": {
+    "columns": [
+     "id",
+     "number",
+     "title",
+     "body",
+     "agent",
+     "user_id",
+     "user",
+     "state",
+     "created_at",
+     "closed_at",
+     "merged_at",
+     "repo_id",
+     "repo_url",
+     "html_url"
+    ],
+    "sample": [
+     {
+      "id": "3256881529",
+      "number": "3690",
+      "title": "Add Node version check to preflight",
+      "body": "## Summary\n- verify Node.js installation in `preflight.py`\n- warn when Node major version is below 22\n- run the new chec",
+      "agent": "OpenAI_Codex",
+      "user_id": "24208299",
+      "user": "MontrealAI",
+      "state": "closed",
+      "created_at": "2025-07-23T15:44:16Z",
+      "closed_at": "2025-07-23T15:44:29Z",
+      "merged_at": "2025-07-23T15:44:29Z",
+      "repo_id": "922805069",
+      "repo_url": "https://api.github.com/repos/MontrealAI/AGI-Alpha-Agent-v0",
+      "html_url": "https://github.com/MontrealAI/AGI-Alpha-Agent-v0/pull/3690"
+     },
+     {
+      "id": "3122476985",
+      "number": "24",
+      "title": "Improve README setup instructions",
+      "body": "## Summary\n- expand README with prerequisites and build steps\n- document environment variables\n- add pointers to docs fo",
+      "agent": "OpenAI_Codex",
+      "user_id": "1387285",
+      "user": "puncsky",
+      "state": "open",
+      "created_at": "2025-06-05T19:57:59Z",
+      "closed_at": "None",
+      "merged_at": "None",
+      "repo_id": "793852040",
+      "repo_url": "https://api.github.com/repos/cuckoo-network/cuckoo",
+      "html_url": "https://github.com/cuckoo-network/cuckoo/pull/24"
+     }
+    ]
+   },
+   "related_issue": {
+    "columns": [
+     "pr_id",
+     "issue_id",
+     "source"
+    ],
+    "sample": [
+     {
+      "pr_id": "4125636513",
+      "issue_id": "3700748565",
+      "source": "body"
+     },
+     {
+      "pr_id": "4125647479",
+      "issue_id": "3631713250",
+      "source": "body"
+     }
+    ]
+   },
+   "repository": {
+    "columns": [
+     "id",
+     "url",
+     "license",
+     "full_name",
+     "is_forked",
+     "language",
+     "forks",
+     "stars"
+    ],
+    "sample": [
+     {
+      "id": "922873328",
+      "url": "https://api.github.com/repos/willmiao/ComfyUI-Lora-Manager",
+      "license": "GPL-3.0",
+      "full_name": "willmiao/ComfyUI-Lora-Manager",
+      "is_forked": "False",
+      "language": "Python",
+      "forks": "101",
+      "stars": "1065"
+     },
+     {
+      "id": "373383253",
+      "url": "https://api.github.com/repos/hoc081098/FlowExt",
+      "license": "MIT",
+      "full_name": "hoc081098/FlowExt",
+      "is_forked": "False",
+      "language": "Kotlin",
+      "forks": "28",
+      "stars": "416"
+     }
+    ]
+   }
+  }
+ }
+}
