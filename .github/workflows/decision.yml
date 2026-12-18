@@ -1,0 +1,103 @@
+name: decision
+# Decision-model leg: SemIf (MIT) reading option probabilities from Qwen3.5-4B Q4_K_M on llama.cpp, CPU only.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  SEMIF_COMMIT: 23cf1f39fc9534fe81437200959b6dfc7106e45a
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {task: cnli, split: test, shard: 0, shards: 8}
+          - {task: cnli, split: test, shard: 1, shards: 8}
+          - {task: cnli, split: test, shard: 2, shards: 8}
+          - {task: cnli, split: test, shard: 3, shards: 8}
+          - {task: cnli, split: test, shard: 4, shards: 8}
+          - {task: cnli, split: test, shard: 5, shards: 8}
+          - {task: cnli, split: test, shard: 6, shards: 8}
+          - {task: cnli, split: test, shard: 7, shards: 8}
+          - {task: cnli, split: dev, shard: 0, shards: 4}
+          - {task: cnli, split: dev, shard: 1, shards: 4}
+          - {task: cnli, split: dev, shard: 2, shards: 4}
+          - {task: cnli, split: dev, shard: 3, shards: 4}
+          - {task: aireg, split: all, shard: 0, shards: 4}
+          - {task: aireg, split: all, shard: 1, shards: 4}
+          - {task: aireg, split: all, shard: 2, shards: 4}
+          - {task: aireg, split: all, shard: 3, shards: 4}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install SemIf and its CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install "semif-phase1[llamacpp] @ git+https://github.com/TheoLeeCJ/SemIf@${SEMIF_COMMIT}" \
+            --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+          pip install pandas openpyxl numpy
+      - name: Data
+        run: |
+          if [ "${{ matrix.task }}" = "cnli" ]; then
+            git clone --depth 1 https://github.com/stanfordnlp/contract-nli "$RUNNER_TEMP/cnli-src"
+            mkdir -p "$RUNNER_TEMP/cnli" && unzip -q "$RUNNER_TEMP/cnli-src/resources/contract-nli.zip" -d "$RUNNER_TEMP/cnli"
+          else
+            git clone --depth 1 https://github.com/camlsys/aireg-bench "$RUNNER_TEMP/aireg"
+            python src/aireg.py items --repo "$RUNNER_TEMP/aireg" --out "$RUNNER_TEMP/items.json"
+          fi
+      - name: Cache model files
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-qwen35-4b-q4km
+      - name: Fetch the pinned GGUF
+        run: |
+          python - <<'PY'
+          from huggingface_hub import hf_hub_download
+          p = hf_hub_download("bartowski/Qwen_Qwen3.5-4B-GGUF", "Qwen_Qwen3.5-4B-Q4_K_M.gguf", revision="4168f45a16a1290d65a4ec0fa312ae917a4c15d6")
+          open("gguf_path.txt", "w").write(p)
+          PY
+          cat gguf_path.txt; mkdir -p results; nproc; free -g | head -2
+      - name: Run shard
+        run: |
+          G="$(cat gguf_path.txt)"
+          if [ "${{ matrix.task }}" = "cnli" ]; then
+            python src/decision_leg.py cnli --data "$RUNNER_TEMP/cnli/contract-nli/${{ matrix.split }}.json" --split ${{ matrix.split }} \
+              --docs $([ "${{ matrix.split }}" = "dev" ] && echo 12 || echo 48) --shard ${{ matrix.shard }} --shards ${{ matrix.shards }} \
+              --gguf "$G" --out "results/cnli_${{ matrix.split }}_${{ matrix.shard }}.json"
+          else
+            python src/decision_leg.py aireg --items "$RUNNER_TEMP/items.json" --shard ${{ matrix.shard }} --shards ${{ matrix.shards }} \
+              --gguf "$G" --out "results/aireg_${{ matrix.shard }}.json"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.task }}-${{ matrix.split }}-${{ matrix.shard }}
+          path: results/
+  collect:
+    needs: run
+    if: always() && needs.run.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: results
+          merge-multiple: true
+      - name: Commit results to a branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "decision-${{ github.run_id }}"
+          git add -f results
+          git commit -m "Decision-model leg (SemIf, Qwen3.5-4B Q4_K_M), run ${{ github.run_id }}"
+          git push origin "HEAD"
