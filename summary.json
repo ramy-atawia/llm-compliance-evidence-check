@@ -1,0 +1,38 @@
+{
+ "control": {
+  "n": 200,
+  "reviewer_flagged": 144,
+  "reviewer_flag_rate": 0.72,
+  "reviewer_ci": [
+   0.652,
+   0.781
+  ],
+  "reviewer_unparsed": 0,
+  "check_flagged": 65,
+  "check_flag_rate": 0.325
+ },
+ "invented": {
+  "n": 200,
+  "reviewer_flagged": 200,
+  "reviewer_flag_rate": 1.0,
+  "reviewer_ci": [
+   0.982,
+   1.0
+  ],
+  "reviewer_unparsed": 0,
+  "check_flagged": 200,
+  "check_flag_rate": 1.0
+ },
+ "unsupported": {
+  "n": 200,
+  "reviewer_flagged": 193,
+  "reviewer_flag_rate": 0.965,
+  "reviewer_ci": [
+   0.929,
+   0.986
+  ],
+  "reviewer_unparsed": 0,
+  "check_flagged": 200,
+  "check_flag_rate": 1.0
+ }
+}
