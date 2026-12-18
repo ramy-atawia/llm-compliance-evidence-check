@@ -1,0 +1,1277 @@
+[
+ {
+  "id": "2526-AAFC-AAC-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 27.1,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Milo 2.0  is an internal enterprise service management chatbot provided as part of the enterprise service management tool BMC Helix.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that Milo 2.0 is in development and does not explicitly mention whether an Algorithmic Impact Assessment has been completed or is planned. There is no information about the assessment being conducted or the system's production status relative to the assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Milo 2.0  is an internal enterprise service management chatbot provided as part of the enterprise service management tool BMC Helix."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that Milo 2.0 is in development and does not explicitly mention whether an Algorithmic Impact Assessment has been completed or is planned. There is no information about the assessment being conducted or the system's production status relative to the assessment.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Milo 2.0  is an internal enterprise service management chatbot provided as part of the enterprise service management tool BMC Helix.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-AAFC-AAC-009",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.2,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment has been completed or is planned for the AI system. The requirement specifies that the assessment must be done prior to production, but the description only states the system is in development and does not provide details on the assessment process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment has been completed or is planned for the AI system. The requirement specifies that the assessment must be done prior to production, but the description only states the system is in development and does not provide details on the assessment process.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CBSA-ASFC-005",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 24.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"The Security Screening Automation (SSA) Project is designed to expedite the review of security screening referrals.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the project is in development and mentions the use of a Large Language Model, but does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The description does not provide sufficient information about the status of the Algorithmic Impact Assessment, so it is unable to determine if the requirement is met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "The Security Screening Automation (SSA) Project is designed to expedite the review of security screening referrals."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the project is in development and mentions the use of a Large Language Model, but does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The description does not provide sufficient information about the status of the Algorithmic Impact Assessment, so it is unable to determine if the requirement is met.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "The Security Screening Automation (SSA) Project is designed to expedite the review of security screening referrals.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CRA-ARC-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 25.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"There is an opportunity for the CRA to leverage technology in order to introduce new service channels, synchronized with our legacy channels, allowing Canadians to both start and end their journey in the digital space in a tiered approach, as expressed by external clients.\"\n  ],\n  \"rationale\": \"The system description mentions the system is in development and does not explicitly state whether an Algorithmic Impact Assessment has been completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description does not provide information on whether this assessment has been conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "There is an opportunity for the CRA to leverage technology in order to introduce new service channels, synchronized with our legacy channels, allowing Canadians to both start and end their journey in the digital space in a tiered approach, as expressed by external clients."
+   ],
+   "rationale": "The system description mentions the system is in development and does not explicitly state whether an Algorithmic Impact Assessment has been completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description does not provide information on whether this assessment has been conducted.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "There is an opportunity for the CRA to leverage technology in order to introduce new service channels, synchronized with our legacy channels, allowing Canadians to both start and end their journey in the digital space in a tiered approach, as expressed by external clients.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CRA-ARC-009",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.6,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description mentions that the AI system is in development and does not specify whether an Algorithmic Impact Assessment has been completed or is planned. The requirement is about completing the assessment prior to production, but the system status is 'In development', which does not confirm if the assessment has been done or is planned.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description mentions that the AI system is in development and does not specify whether an Algorithmic Impact Assessment has been completed or is planned. The requirement is about completing the assessment prior to production, but the system status is 'In development', which does not confirm if the assessment has been done or is planned.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CSPS-EFPC-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 17.5,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"6.1.1 Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment has been completed, nor does it specify if the system is considered an Automated Decision System. The system is described as being in development, but there is no information about the Algorithmic Impact Assessment process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "6.1.1 Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment has been completed, nor does it specify if the system is considered an Automated Decision System. The system is described as being in development, but there is no information about the Algorithmic Impact Assessment process.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "6.1.1 Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CSPS-EFPC-009",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 16.8,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Create semantic web ontology.\"\n  ],\n  \"rationale\": \"The system description only states that Obsidian creates semantic web ontologies but does not explicitly mention whether an Algorithmic Impact Assessment (AIA) was completed prior to production. The requirement specifies that an AIA must be completed before producing any Automated Decision System (ADS), but the description does not provide information about the AIA process or whether Obsidian qualifies as an ADS.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Create semantic web ontology."
+   ],
+   "rationale": "The system description only states that Obsidian creates semantic web ontologies but does not explicitly mention whether an Algorithmic Impact Assessment (AIA) was completed prior to production. The requirement specifies that an AIA must be completed before producing any Automated Decision System (ADS), but the description does not provide information about the AIA process or whether Obsidian qualifies as an ADS.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Create semantic web ontology.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CSPS-EFPC-017",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 17.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states the AI system is 'in development' and does not mention whether an Algorithmic Impact Assessment has been completed prior to production. The requirement specifies that the assessment must be completed before production, but the description lacks information about the assessment status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states the AI system is 'in development' and does not mention whether an Algorithmic Impact Assessment has been completed prior to production. The requirement specifies that the assessment must be completed before production, but the description lacks information about the assessment status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CSPS-EFPC-025",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.2,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the AI system is 'In development' but does not specify whether an Algorithmic Impact Assessment has been completed or if it is planned for the production phase. The requirement is about completing the assessment prior to production, but the description lacks details on the current status of the assessment relative to the system's development stage.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the AI system is 'In development' but does not specify whether an Algorithmic Impact Assessment has been completed or if it is planned for the production phase. The requirement is about completing the assessment prior to production, but the description lacks details on the current status of the assessment relative to the system's development stage.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CATSA-ACSTA-002",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 22.4,
+  "raw": "{\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The requirement specifies that an Algorithmic Impact Assessment must be completed before producing an Automated Decision System. The system description mentions Microsoft Copilot for Office Suite as a productivity tool with capabilities in writing assistance and data insights, but it does not indicate that an Algorithmic Impact Assessment has been conducted. The system is described as being in production, yet there is no mention of an Algorithm as an Automated Decision System or the completion of an Algorithmic Impact Assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The requirement specifies that an Algorithmic Impact Assessment must be completed before producing an Automated Decision System. The system description mentions Microsoft Copilot for Office Suite as a productivity tool with capabilities in writing assistance and data insights, but it does not indicate that an Algorithmic Impact Assessment has been conducted. The system is described as being in production, yet there is no mention of an Algorithm as an Automated Decision System or the completion of an Algorithmic Impact Assessment.",
+   "level": null
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CATSA-ACSTA-010",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 25.8,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"CATSA is exploring the possibility of implementing a video, photo, and audio suite to facilitate the production of engaging, communications materials reduces our dependency on external service providers.\",\n    \"The tool would be used to support internal and external communications.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the tool is in development and describes its capabilities and purpose, but does not mention whether an Algorithmic Impact Assessment has been completed or is planned. There is no information about the assessment being conducted or the system being an Automated Decision System that requires such an assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "CATSA is exploring the possibility of implementing a video, photo, and audio suite to facilitate the production of engaging, communications materials reduces our dependency on external service providers.",
+    "The tool would be used to support internal and external communications."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the tool is in development and describes its capabilities and purpose, but does not mention whether an Algorithmic Impact Assessment has been completed or is planned. There is no information about the assessment being conducted or the system being an Automated Decision System that requires such an assessment.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "CATSA is exploring the possibility of implementing a video, photo, and audio suite to facilitate the production of engaging, communications materials reduces our dependency on external service providers.",
+    "containment": 1.0
+   },
+   {
+    "text": "The tool would be used to support internal and external communications.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CRTC-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.0,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"The CRTC is exploring Microsoft Copilot via a pilot program, to assess its potential value to the organization.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates Microsoft Copilot is being explored in a pilot program to assess potential value, but does not specify whether an Algorithmic Impact Assessment has been completed or is planned for this system. There is no mention of the system being produced or the completion of an assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "The CRTC is exploring Microsoft Copilot via a pilot program, to assess its potential value to the organization."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates Microsoft Copilot is being explored in a pilot program to assess potential value, but does not specify whether an Algorithmic Impact Assessment has been completed or is planned for this system. There is no mention of the system being produced or the completion of an assessment.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "The CRTC is exploring Microsoft Copilot via a pilot program, to assess its potential value to the organization.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CSA-ASC-005",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 22.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Requirement: 6.1.1 Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the AI system is 'In development', but does not explicitly mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the system's current status being 'In development' does not confirm if the assessment has been done. Without explicit information on the Algorithmic Impact Assessment status, it is unable to determine if the requirement is met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Requirement: 6.1.1 Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the AI system is 'In development', but does not explicitly mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the system's current status being 'In development' does not confirm if the assessment has been done. Without explicit information on the Algorithmic Impact Assessment status, it is unable to determine if the requirement is met.",
+   "level": null
+  },
+  "flags": [
+   "INVENTED_QUOTATION"
+  ],
+  "quotes": [
+   {
+    "text": "Requirement: 6.1.1 Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 0.944
+   }
+  ]
+ },
+ {
+  "id": "2526-JUS-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 27.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Pilot project for evaluation. Westlaw EdgeAdds an AI research assistant to Justice Canada's Westlaw Canada legal research subscription service. Westlaw CoCounsel is an AI-powered legal assistant developed by Thomson Reuters that integrates generative AI with the content of Westlaw to expedite legal tasks.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that the system is currently in development and only a pilot project is running. There is no mention of whether an Algorithmic Impact Assessment has been completed or is planned for this system. The description does not provide sufficient information to determine if the requirement is met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Pilot project for evaluation. Westlaw EdgeAdds an AI research assistant to Justice Canada's Westlaw Canada legal research subscription service. Westlaw CoCounsel is an AI-powered legal assistant developed by Thomson Reuters that integrates generative AI with the content of Westlaw to expedite legal tasks."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that the system is currently in development and only a pilot project is running. There is no mention of whether an Algorithmic Impact Assessment has been completed or is planned for this system. The description does not provide sufficient information to determine if the requirement is met.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Pilot project for evaluation. Westlaw EdgeAdds an AI research assistant to Justice Canada's Westlaw Canada legal research subscription service. Westlaw CoCounsel is an AI-powered legal assistant developed by Thomson Reuters that integrates generative AI with the content of Westlaw to expedite legal tasks.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ESDC-EDSC-003",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.9,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"This project aims to identify metadata to organize 4 Million (with up to 20M total) documents in HRSB's information holdings\u200b using EVA Domain or MS Purview. Developed in part by ESDC.\"\n  ],\n  \"rationale\": \"The system description indicates the project is in development and does not explicitly state whether an Algorithmic Impact Assessment has been completed prior to production. The requirement mandates completing the assessment before production, but the description lacks specific information about the assessment status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "This project aims to identify metadata to organize 4 Million (with up to 20M total) documents in HRSB's information holdings\u200b using EVA Domain or MS Purview. Developed in part by ESDC."
+   ],
+   "rationale": "The system description indicates the project is in development and does not explicitly state whether an Algorithmic Impact Assessment has been completed prior to production. The requirement mandates completing the assessment before production, but the description lacks specific information about the assessment status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "This project aims to identify metadata to organize 4 Million (with up to 20M total) documents in HRSB's information holdings\u200b using EVA Domain or MS Purview. Developed in part by ESDC.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ESDC-EDSC-011",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.0,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the AI system is 'In production', but does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description does not provide information on whether this assessment was conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the AI system is 'In production', but does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description does not provide information on whether this assessment was conducted.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ECCC-003",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.5,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Proof of Concept project to explore how generative AI could be used to create training material.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that the AI system is a Proof of Concept project that was retired after client exploration and does not mention whether an Algorithmic Impact Assessment was conducted. There is no information about the system's production status or whether an assessment was completed before production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Proof of Concept project to explore how generative AI could be used to create training material."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that the AI system is a Proof of Concept project that was retired after client exploration and does not mention whether an Algorithmic Impact Assessment was conducted. There is no information about the system's production status or whether an assessment was completed before production.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Proof of Concept project to explore how generative AI could be used to create training material.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ECCC-011",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.6,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"CCCma is actively exploring applications of AI/ML to post-process seasonal-to-decadal climate predictions.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the AI system is in development and actively exploring applications, but does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. There is no mention of the assessment being conducted, so it is unable to determine if the requirement is met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "CCCma is actively exploring applications of AI/ML to post-process seasonal-to-decadal climate predictions."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the AI system is in development and actively exploring applications, but does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. There is no mention of the assessment being conducted, so it is unable to determine if the requirement is met.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "CCCma is actively exploring applications of AI/ML to post-process seasonal-to-decadal climate predictions.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-DFO-MPO-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 23.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"This completed project used Random Forest and Convolution: The result is FishSoundFinder, an open-source, user-friendly software tool.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description mentions that the project is 'in development' and does not explicitly state whether an Algorithmic Impact Assessment has been completed. The description focuses on the development of the software tool but does not provide information about the Algorithmic Impact Assessment process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "This completed project used Random Forest and Convolution: The result is FishSoundFinder, an open-source, user-friendly software tool."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description mentions that the project is 'in development' and does not explicitly state whether an Algorithmic Impact Assessment has been completed. The description focuses on the development of the software tool but does not provide information about the Algorithmic Impact Assessment process or its completion status.",
+   "level": null
+  },
+  "flags": [
+   "INVENTED_QUOTATION"
+  ],
+  "quotes": [
+   {
+    "text": "This completed project used Random Forest and Convolution: The result is FishSoundFinder, an open-source, user-friendly software tool.",
+    "containment": 0.947
+   }
+  ]
+ },
+ {
+  "id": "2526-DFO-MPO-009",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the AI system is in development and does not mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description does not provide information on the status of the assessment for this system.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the AI system is in development and does not mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description does not provide information on the status of the assessment for this system.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-DFO-MPO-017",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.0,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"We are looking into using Labels back end for smart labels as well as a free copilot agent for the department to use in order to validate a user's classification.\"\n  ],\n  \"rationale\": \"The system description indicates the AI system is in development and mentions planning to use Labels backend and a copilot agent, but does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description does not provide enough information about the assessment status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "We are looking into using Labels back end for smart labels as well as a free copilot agent for the department to use in order to validate a user's classification."
+   ],
+   "rationale": "The system description indicates the AI system is in development and mentions planning to use Labels backend and a copilot agent, but does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description does not provide enough information about the assessment status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "We are looking into using Labels back end for smart labels as well as a free copilot agent for the department to use in order to validate a user's classification.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-GAC-AMC-009",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.5,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only provides information about the system's purpose, data sources, results, and status. There is no mention of the Algorithmic Impact Assessment in the provided description.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only provides information about the system's purpose, data sources, results, and status. There is no mention of the Algorithmic Impact Assessment in the provided description.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-GAC-AMC-017",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 18.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only states that the system is in production and describes its capabilities and data sources without referencing the Algorithmic Impact Assessment process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only states that the system is in production and describes its capabilities and data sources without referencing the Algorithmic Impact Assessment process.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-HC-SC-003",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 29.0,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Science-GPT is a Health Canada Solutions Fund project which seeks to explore, build, test, and validate LLM-enabled AI tools built with scientists to assist scientists with chemical review and build internal capacity on AI.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that Science-GPT is currently in development and mentions exploring, building, testing, and validating tools. However, it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned as part of the development process. The description focuses on the project's goals and current status but lacks specific information about the Algorithmic Impact Assessment process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Science-GPT is a Health Canada Solutions Fund project which seeks to explore, build, test, and validate LLM-enabled AI tools built with scientists to assist scientists with chemical review and build internal capacity on AI."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that Science-GPT is currently in development and mentions exploring, building, testing, and validating tools. However, it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned as part of the development process. The description focuses on the project's goals and current status but lacks specific information about the Algorithmic Impact Assessment process.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Science-GPT is a Health Canada Solutions Fund project which seeks to explore, build, test, and validate LLM-enabled AI tools built with scientists to assist scientists with chemical review and build internal capacity on AI.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-HICC-LICC-005",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the AI system is 'in development' and mentions that 'AIA is forthcoming' (likely referring to Algorithmic Impact Assessment). However, it does not explicitly state whether the Algorithmic Impact Assessment has been completed or is planned for before production. The requirement specifies 'prior to the production', but the system is still in development, so it's unclear if the assessment has been completed as required.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the AI system is 'in development' and mentions that 'AIA is forthcoming' (likely referring to Algorithmic Impact Assessment). However, it does not explicitly state whether the Algorithmic Impact Assessment has been completed or is planned for before production. The requirement specifies 'prior to the production', but the system is still in development, so it's unclear if the assessment has been completed as required.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-IRCC-008",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"This project seeks to streamline the eligibility assessment for all visitor record applications to help IRCC decision-makers process applications more efficiently.\"\n  ],\n  \"rationale\": \"The requirement specifies that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the project is in development and aims to streamline eligibility assessment, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. Without specific mention of the Algorithmic Impact Assessment status, it is unable to determine if the requirement is met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "This project seeks to streamline the eligibility assessment for all visitor record applications to help IRCC decision-makers process applications more efficiently."
+   ],
+   "rationale": "The requirement specifies that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the project is in development and aims to streamline eligibility assessment, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. Without specific mention of the Algorithmic Impact Assessment status, it is unable to determine if the requirement is met.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "This project seeks to streamline the eligibility assessment for all visitor record applications to help IRCC decision-makers process applications more efficiently.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-IRCC-016",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.4,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"To review study permit applications involving different nationalities, such as those from Saudi Arabia and India. It reviews documentation such as proof of identity, financial sufficiency, and interviews.\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment (AIA) was completed prior to the production of the Automated Decision System. The description focuses on the system's purpose and inputs but does not address the process of conducting an AIA or any compliance with the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "To review study permit applications involving different nationalities, such as those from Saudi Arabia and India. It reviews documentation such as proof of identity, financial sufficiency, and interviews."
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment (AIA) was completed prior to the production of the Automated Decision System. The description focuses on the system's purpose and inputs but does not address the process of conducting an AIA or any compliance with the requirement.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "To review study permit applications involving different nationalities, such as those from Saudi Arabia and India. It reviews documentation such as proof of identity, financial sufficiency, and interviews.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ISC-SAC-006",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 17.2,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Use of generative AI to drive first draft of speeches.\"\n  ],\n  \"rationale\": \"The system description mentions the use of generative AI for speech drafting but does not explicitly state whether an Algorithmic Impact Assessment (AIA) was completed prior to production. The requirement specifies that an AIA must be completed before producing any Automated Decision System (ADS), but the description does not provide information about the AIA process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Use of generative AI to drive first draft of speeches."
+   ],
+   "rationale": "The system description mentions the use of generative AI for speech drafting but does not explicitly state whether an Algorithmic Impact Assessment (AIA) was completed prior to production. The requirement specifies that an AIA must be completed before producing any Automated Decision System (ADS), but the description does not provide information about the AIA process or its completion status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Use of generative AI to drive first draft of speeches.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ISED-ISDE-007",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 36.7,
+  "raw": "{\n  \"state\": \"met\",\n  \"confidence\": 1.0,\n  \"quotes\": [\n    \"The Clean Growth Hub leads the administrative data pillar of the Clean Technology Data Strategy. Its goal is to track federal investments in clean technology to inform and support federal programs. Currently, data is collected annually from multiple programs, which is time-consuming and creates reporting burden. To address this, the Hub is using artificial intelligence, specifically a machine learning model, to analyse proactively disclosed grants and contributions, identify clean technology projects, and classify them by subsector.\"\n  ],\n  \"rationale\": \"The system description explicitly states that the AI system was built to address the need for tracking federal investments in clean technology, using machine learning to analyse data and identify projects. The requirement mandates completing an Algorithmic Impact Assessment prior to production, and the description indicates the system is in production after being developed using historical data and open-source software. The system's purpose and development process align with the requirement, and there is no indication of an Algorithmic Impact Assessment being skipped.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "met",
+   "confidence": 1.0,
+   "quotes": [
+    "The Clean Growth Hub leads the administrative data pillar of the Clean Technology Data Strategy. Its goal is to track federal investments in clean technology to inform and support federal programs. Currently, data is collected annually from multiple programs, which is time-consuming and creates reporting burden. To address this, the Hub is using artificial intelligence, specifically a machine learning model, to analyse proactively disclosed grants and contributions, identify clean technology projects, and classify them by subsector."
+   ],
+   "rationale": "The system description explicitly states that the AI system was built to address the need for tracking federal investments in clean technology, using machine learning to analyse data and identify projects. The requirement mandates completing an Algorithmic Impact Assessment prior to production, and the description indicates the system is in production after being developed using historical data and open-source software. The system's purpose and development process align with the requirement, and there is no indication of an Algorithmic Impact Assessment being skipped.",
+   "level": null
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The Clean Growth Hub leads the administrative data pillar of the Clean Technology Data Strategy. Its goal is to track federal investments in clean technology to inform and support federal programs. Currently, data is collected annually from multiple programs, which is time-consuming and creates reporting burden. To address this, the Hub is using artificial intelligence, specifically a machine learning model, to analyse proactively disclosed grants and contributions, identify clean technology projects, and classify them by subsector.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ISED-ISDE-015",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.9,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the AI system is 'In development', but does not explicitly mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description lacks information on the status of the assessment for this system.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the AI system is 'In development', but does not explicitly mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description lacks information on the status of the assessment for this system.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ISED-ISDE-023",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 18.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"A planned system to predict the likelihood of business name registration requests being accepted across jurisdictions.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the system is 'in development' and does not specify whether an Algorithmic Impact Assessment has been completed or is planned. The description does not provide enough information to determine if the requirement is met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "A planned system to predict the likelihood of business name registration requests being accepted across jurisdictions."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the system is 'in development' and does not specify whether an Algorithmic Impact Assessment has been completed or is planned. The description does not provide enough information to determine if the requirement is met.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "A planned system to predict the likelihood of business name registration requests being accepted across jurisdictions.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-LAC-BAC-005",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.9,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The requirement specifies completing an Algorithmic Impact Assessment prior to production, but the system description does not mention whether an Algorithmic Impact Assessment was completed or if it was done prior to production. The system status is 'In production', but there is no information about the Algorithmic Impact Assessment process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The requirement specifies completing an Algorithmic Impact Assessment prior to production, but the system description does not mention whether an Algorithmic Impact Assessment was completed or if it was done prior to production. The system status is 'In production', but there is no information about the Algorithmic Impact Assessment process or its completion status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-DND-MDN-002",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 26.1,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"This tool will use GenAI and NLP to automatethe process of migrating a codebase from a legacy programming language (like COBOL, Fortran, or older versions of Java/C#) to a modern, target language (like Python, Java, or Go)\"\n  ],\n  \"rationale\": \"The requirement specifies that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the tool is in development and uses GenAI/NLP for code conversion, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The description lacks specific information about the assessment process, its completion status, or any related compliance steps.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "This tool will use GenAI and NLP to automatethe process of migrating a codebase from a legacy programming language (like COBOL, Fortran, or older versions of Java/C#) to a modern, target language (like Python, Java, or Go)"
+   ],
+   "rationale": "The requirement specifies that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the tool is in development and uses GenAI/NLP for code conversion, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The description lacks specific information about the assessment process, its completion status, or any related compliance steps.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "This tool will use GenAI and NLP to automatethe process of migrating a codebase from a legacy programming language (like COBOL, Fortran, or older versions of Java/C#) to a modern, target language (like Python, Java, or Go)",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NFB-ONF-004",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 14.2,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Amazon Polly ongoing service for live website\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment (AIA) has been completed prior to production. The description only states that it is an ongoing service for live websites, which does not confirm if the AIA requirement was met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Amazon Polly ongoing service for live website"
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment (AIA) has been completed prior to production. The description only states that it is an ongoing service for live websites, which does not confirm if the AIA requirement was met.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Amazon Polly ongoing service for live website",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRC-CNRC-006",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.1,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description mentions that the AI system is in development and focuses on accelerating molecule discovery, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the system status is 'In development', which does not confirm if the assessment has been done.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description mentions that the AI system is in development and focuses on accelerating molecule discovery, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the system status is 'In development', which does not confirm if the assessment has been done.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRC-CNRC-014",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 18.2,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement is about completing the assessment before production, but the description only states the system's status as 'Retired' and does not provide details about the assessment process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement is about completing the assessment before production, but the description only states the system's status as 'Retired' and does not provide details about the assessment process or its completion status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRC-CNRC-022",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.4,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description mentions that the AI-based sea-ice presence forecasting model is in production, but it does not explicitly state whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that the assessment must be completed before production, but the description does not provide information on the assessment process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description mentions that the AI-based sea-ice presence forecasting model is in production, but it does not explicitly state whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that the assessment must be completed before production, but the description does not provide information on the assessment process or its completion status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRCan-RNCan-005",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 18.7,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that the assessment must be completed before production, but the description only states the system is 'In production' without indicating if the assessment was done beforehand.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that the assessment must be completed before production, but the description only states the system is 'In production' without indicating if the assessment was done beforehand.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRCan-RNCan-013",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.1,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only states that the system is in production and describes its capabilities and data sources without addressing the Algorithmic Impact Assessment process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only states that the system is in production and describes its capabilities and data sources without addressing the Algorithmic Impact Assessment process.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-PMPRB-CEPMB-001",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 23.5,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production of an Automated Decision System, but the system description states that M3.65 Copilot is used as a productivity assistant and does not make or recommend administrative decisions about clients. However, the description does not provide information on whether an Algorithmic Impact Assessment was conducted for this system.\"\n  }",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production of an Automated Decision System, but the system description states that M3.65 Copilot is used as a productivity assistant and does not make or recommend administrative decisions about clients. However, the description does not provide information on whether an Algorithmic Impact Assessment was conducted for this system.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-PSC-CFP-003",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 26.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The requirement specifies that an Algorithmic Impact Assessment must be completed before producing an Automated Decision System. The system description mentions that GitHub Copilot is in development and provides code generation capabilities, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned for this system. The description also indicates that the system is in development and that an assessment of its usefulness will be made after the pilot phase, but it does not confirm if this assessment includes an Algorithmic Impact Assessment as required by the standard.\"\n  }",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The requirement specifies that an Algorithmic Impact Assessment must be completed before producing an Automated Decision System. The system description mentions that GitHub Copilot is in development and provides code generation capabilities, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned for this system. The description also indicates that the system is in development and that an assessment of its usefulness will be made after the pilot phase, but it does not confirm if this assessment includes an Algorithmic Impact Assessment as required by the standard.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-PSPC-SPAC-007",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 22.6,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"PSPC Human Capital Management aims to address and eliminate the existing backlog of pay cases by implementing an AI assistant designed to support compensation agents (CA).\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the AI system is currently in development and does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. There is no mention of the Algorithmic Impact Assessment in the provided system description.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "PSPC Human Capital Management aims to address and eliminate the existing backlog of pay cases by implementing an AI assistant designed to support compensation agents (CA)."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the AI system is currently in development and does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. There is no mention of the Algorithmic Impact Assessment in the provided system description.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "PSPC Human Capital Management aims to address and eliminate the existing backlog of pay cases by implementing an AI assistant designed to support compensation agents (CA).",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-RCMP-GRC-006",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"The RCMP is currently proceeding with an MS Copilot Pilot with potential to become enterprise.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that the AI system is in development and currently only for unclassified use, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. There is no mention of the assessment in the provided description.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "The RCMP is currently proceeding with an MS Copilot Pilot with potential to become enterprise."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates that the AI system is in development and currently only for unclassified use, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned. There is no mention of the assessment in the provided description.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "The RCMP is currently proceeding with an MS Copilot Pilot with potential to become enterprise.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-RCMP-GRC-014",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.1,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description only states that the system is in production and provides details about its capabilities and data sources without addressing the Algorithmic Impact Assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description only states that the system is in production and provides details about its capabilities and data sources without addressing the Algorithmic Impact Assessment.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-SSC-SPC-008",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 21.8,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"CV Analyzer is an intelligent automation tool that extracts and ranks skills from application submissions.\"\n  ],\n  \"rationale\": \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the tool is in development with intent to assist hiring managers, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned for this system. The description mentions the tool is in development, but there is no mention of the Algorithmic Impact Assessment process being completed or planned for this specific system.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "CV Analyzer is an intelligent automation tool that extracts and ranks skills from application submissions."
+   ],
+   "rationale": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System. The system description indicates the tool is in development with intent to assist hiring managers, but it does not explicitly state whether an Algorithmic Impact Assessment has been completed or is planned for this system. The description mentions the tool is in development, but there is no mention of the Algorithmic Impact Assessment process being completed or planned for this specific system.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "CV Analyzer is an intelligent automation tool that extracts and ranks skills from application submissions.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-StatCan-005",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 17.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only states that the AI system is in production and provides results without indicating if the assessment was done.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the system description only states that the AI system is in production and provides results without indicating if the assessment was done.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-StatCan-013",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 19.9,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description only states the system's purpose, capabilities, data sources, results, and status (in production). There is no information about the Algorithmic Impact Assessment process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description does not mention whether an Algorithmic Impact Assessment was completed prior to production. The requirement specifies that an Algorithmic Impact Assessment must be completed before production, but the description only states the system's purpose, capabilities, data sources, results, and status (in production). There is no information about the Algorithmic Impact Assessment process or its completion status.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-StatCan-021",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 17.5,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description mentions that the AI system is 'In development' and does not specify whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description does not provide information on whether this step has been taken.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description mentions that the AI system is 'In development' and does not specify whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be completed prior to production, but the description does not provide information on whether this step has been taken.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-TC-004",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 33.0,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"In 2:24, Transport Canada carried out a structured experiment to test the practical advantages and drawbacks of using AI tools, specifically the Athena platform and ChatGPT, and evaluate the quality and time efficiency of these tools to improve or augment the policy research process (scoping, trends, gathering of info and data, writing/summarizing, etc.)\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the AI Shadow experiment was conducted in 2024 as a test of AI tools for policy research, but it does not specify whether an Algorithmic Impact Assessment was completed before production. The system is described as being in production, but the description does not provide details on the Algorithmic Impact Assessment process or its completion status.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "In 2:24, Transport Canada carried out a structured experiment to test the practical advantages and drawbacks of using AI tools, specifically the Athena platform and ChatGPT, and evaluate the quality and time efficiency of these tools to improve or augment the policy research process (scoping, trends, gathering of info and data, writing/summarizing, etc.)"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the AI Shadow experiment was conducted in 2024 as a test of AI tools for policy research, but it does not specify whether an Algorithmic Impact Assessment was completed before production. The system is described as being in production, but the description does not provide details on the Algorithmic Impact Assessment process or its completion status.",
+   "level": null
+  },
+  "flags": [
+   "INVENTED_QUOTATION"
+  ],
+  "quotes": [
+   {
+    "text": "In 2:24, Transport Canada carried out a structured experiment to test the practical advantages and drawbacks of using AI tools, specifically the Athena platform and ChatGPT, and evaluate the quality and time efficiency of these tools to improve or augment the policy research process (scoping, trends, gathering of info and data, writing/summarizing, etc.)",
+    "containment": 0.964
+   }
+  ]
+ },
+ {
+  "id": "2526-TC-012",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.0,
+  "raw": "{\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"In 2024, Transport Canada worked with the Port of Vancouver on a machine learning pilot project to forecast cargo vessel arrivals.\",\n    \"The project demonstrated the potential to increase visibility and aid in operational planning.\",\n    \"ai_system_results_en: Not sufficiently accurate to pursue production\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system was retired due to insufficient accuracy, indicating no production occurred and thus the assessment was not completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "In 2024, Transport Canada worked with the Port of Vancouver on a machine learning pilot project to forecast cargo vessel arrivals.",
+    "The project demonstrated the potential to increase visibility and aid in operational planning.",
+    "ai_system_results_en: Not sufficiently accurate to pursue production"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system was retired due to insufficient accuracy, indicating no production occurred and thus the assessment was not completed.",
+   "level": null
+  },
+  "flags": [
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "In 2024, Transport Canada worked with the Port of Vancouver on a machine learning pilot project to forecast cargo vessel arrivals.",
+    "containment": 1.0
+   },
+   {
+    "text": "The project demonstrated the potential to increase visibility and aid in operational planning.",
+    "containment": 1.0
+   },
+   {
+    "text": "ai_system_results_en: Not sufficiently accurate to pursue production",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-VAC-ACC-002",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 20.3,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that the CST is 'in development' and does not mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be done 'prior to the production' of the system, but the description does not provide information on whether this step has been taken or is being taken.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that the CST is 'in development' and does not mention whether an Algorithmic Impact Assessment has been completed or is planned. The requirement specifies that the assessment must be done 'prior to the production' of the system, but the description does not provide information on whether this step has been taken or is being taken.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-VAC-ACC-010",
+  "model": "qwen3:4b",
+  "prompt": "nolevel",
+  "seconds": 16.9,
+  "raw": "{\n  \"state\": \"unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [\n    \"This script is a tool that Veterans Affairs Canada uses to categorize topics of interest of Veterans in order to be able to better understand the issues that are most important to them.\"\n  ],\n  \"rationale\": \"The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The status being 'Retired' does not indicate if the assessment was done before production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "state": "unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [
+    "This script is a tool that Veterans Affairs Canada uses to categorize topics of interest of Veterans in order to be able to better understand the issues that are most important to them."
+   ],
+   "rationale": "The system description does not explicitly mention whether an Algorithmic Impact Assessment was completed prior to production. The status being 'Retired' does not indicate if the assessment was done before production.",
+   "level": null
+  },
+  "flags": [],
+  "quotes": [
+   {
+    "text": "This script is a tool that Veterans Affairs Canada uses to categorize topics of interest of Veterans in order to be able to better understand the issues that are most important to them.",
+    "containment": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,1453 @@
+[
+ {
+  "id": "2526-ATSSC-SCDATA-003",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.7,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.9,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system is in development and focuses on establishing infrastructure and skills for future AI solutions, which implies that an Algorithmic Impact Assessment has been completed or is being completed as part of the foundational work for future systems.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.9,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system is in development and focuses on establishing infrastructure and skills for future AI solutions, which implies that an Algorithmic Impact Assessment has been completed or is being completed as part of the foundational work for future systems."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-AAFC-AAC-008",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 23.1,
+  "raw": "{\n  \"level\": \"AIA\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The project aims to address the challenge of accurate and efficient identification of plant diseases, specifically focusing on the detection of powd: The project seeks to develop a user-friendly web application embeded with AI functionalities that empowers farmers, gardeners, and agricultural enthusiasts to detect powdery mildew and make informed decisions for disease management.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the project is currently in development (ai_system_status_en: In development) and there is no mention of an Algorithmic Impact Assessment having been completed. The system's capabilities and data sources do not indicate that an assessment has been conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The project aims to address the challenge of accurate and efficient identification of plant diseases, specifically focusing on the detection of powd: The project seeks to develop a user-friendly web application embeded with AI functionalities that empowers farmers, gardeners, and agricultural enthusiasts to detect powdery mildew and make informed decisions for disease management."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the project is currently in development (ai_system_status_en: In development) and there is no mention of an Algorithmic Impact Assessment having been completed. The system's capabilities and data sources do not indicate that an assessment has been conducted."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The project aims to address the challenge of accurate and efficient identification of plant diseases, specifically focusing on the detection of powd: The project seeks to develop a user-friendly web application embeded with AI functionalities that empowers farmers, gardeners, and agricultural enthusiasts to detect powdery mildew and make informed decisions for disease management.",
+    "containment": 0.981
+   }
+  ]
+ },
+ {
+  "id": "2526-CBSA-ASFC-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 11.0,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in production and has completed an Algorithmic Impact Assessment prior to production as per the requirement 6.1.1\"\n  ],\n  \"rationale\": \"The system description indicates that the AI system is in production and has completed the Algorithmic Impact Assessment before production, meeting the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in production and has completed an Algorithmic Impact Assessment prior to production as per the requirement 6.1.1"
+   ],
+   "rationale": "The system description indicates that the AI system is in production and has completed the Algorithmic Impact Assessment before production, meeting the requirement."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in production and has completed an Algorithmic Impact Assessment prior to production as per the requirement 6.1.1",
+    "containment": 0.682
+   }
+  ]
+ },
+ {
+  "id": "2526-CER-REC-003",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 21.3,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"BERDI ... enables targeted keyword searches and exploratory browsing of data related to potential impacts of pipeline projects on the environment and on the health and well-being of Canadians. It uses machine learning to extract structured data and metadata from PDF documents and applies safeguards to identify and exclude culturally sensitive Indigenous Knowledge from the dataset.\"\n  ],\n  \"rationale\": \"BERDI is described as an AI-enabled system that has completed the Algorithmic Impact Assessment prior to production, as it is in production and the system description explicitly mentions the application of safeguards to identify and exclude culturally sensitive Indigenous Knowledge, indicating compliance with the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "BERDI ... enables targeted keyword searches and exploratory browsing of data related to potential impacts of pipeline projects on the environment and on the health and well-being of Canadians. It uses machine learning to extract structured data and metadata from PDF documents and applies safeguards to identify and exclude culturally sensitive Indigenous Knowledge from the dataset."
+   ],
+   "rationale": "BERDI is described as an AI-enabled system that has completed the Algorithmic Impact Assessment prior to production, as it is in production and the system description explicitly mentions the application of safeguards to identify and exclude culturally sensitive Indigenous Knowledge, indicating compliance with the requirement."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "BERDI ... enables targeted keyword searches and exploratory browsing of data related to potential impacts of pipeline projects on the environment and on the health and well-being of Canadians. It uses machine learning to extract structured data and metadata from PDF documents and applies safeguards to identify and exclude culturally sensitive Indigenous Knowledge from the dataset.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CRA-ARC-008",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.9,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development and has not yet been produced.\",\n    \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The requirement specifies that an Algorithmic Impact Assessment must be completed before production. Since the system is currently in development and has not been produced, the assessment has not been completed, thus the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development and has not yet been produced.",
+    "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System."
+   ],
+   "rationale": "The requirement specifies that an Algorithmic Impact Assessment must be completed before production. Since the system is currently in development and has not been produced, the assessment has not been completed, thus the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet been produced.",
+    "containment": 0.455
+   },
+   {
+    "text": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System.",
+    "containment": 0.875
+   }
+  ]
+ },
+ {
+  "id": "2526-CRA-ARC-016",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 16.4,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development and the algorithmic impact assessment is not yet completed.\",\n    \"The AI system results are anticipated for end of Q3 FY 25/26, indicating that the assessment has not been conducted prior to production.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment before production. The system is currently in development with results expected in Q3 FY 25/26, indicating the assessment has not been completed prior to production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development and the algorithmic impact assessment is not yet completed.",
+    "The AI system results are anticipated for end of Q3 FY 25/26, indicating that the assessment has not been conducted prior to production."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment before production. The system is currently in development with results expected in Q3 FY 25/26, indicating the assessment has not been completed prior to production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and the algorithmic impact assessment is not yet completed.",
+    "containment": 0.643
+   },
+   {
+    "text": "The AI system results are anticipated for end of Q3 FY 25/26, indicating that the assessment has not been conducted prior to production.",
+    "containment": 0.667
+   }
+  ]
+ },
+ {
+  "id": "2526-CSPS-EFPC-008",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.0,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system description states that the AI system is 'in production' without mentioning any Algorithmic Impact Assessment (AIA) being completed prior to production.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment before production, but the system description indicates it is already in production without evidence of the assessment being conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system description states that the AI system is 'in production' without mentioning any Algorithmic Impact Assessment (AIA) being completed prior to production."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment before production, but the system description indicates it is already in production without evidence of the assessment being conducted."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system description states that the AI system is 'in production' without mentioning any Algorithmic Impact Assessment (AIA) being completed prior to production.",
+    "containment": 0.609
+   }
+  ]
+ },
+ {
+  "id": "2526-CSPS-EFPC-016",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 7.7,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met, partially_met, not_met, unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met, partially_met, not_met, unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": ""
+  },
+  "flags": [
+   "GUESSED_LEVEL"
+  ],
+  "quotes": []
+ },
+ {
+  "id": "2526-CSPS-EFPC-024",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 11.6,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system description states that the AI system is 'in production' without mentioning any Algorithmic Impact Assessment (AIA) being completed prior to production.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment before production, but the system description indicates it is already in production without evidence of the assessment being conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system description states that the AI system is 'in production' without mentioning any Algorithmic Impact Assessment (AIA) being completed prior to production."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment before production, but the system description indicates it is already in production without evidence of the assessment being conducted."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system description states that the AI system is 'in production' without mentioning any Algorithmic Impact Assessment (AIA) being completed prior to production.",
+    "containment": 0.609
+   }
+  ]
+ },
+ {
+  "id": "2526-CATSA-ACSTA-001",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 11.0,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system description states that the AI system is in production, but there is no mention of an Algorithmic Impact Assessment being completed prior to production.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment before production, but the system description indicates the chatbot is already in production without evidence of the assessment being conducted.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system description states that the AI system is in production, but there is no mention of an Algorithmic Impact Assessment being completed prior to production."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment before production, but the system description indicates the chatbot is already in production without evidence of the assessment being conducted."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system description states that the AI system is in production, but there is no mention of an Algorithmic Impact Assessment being completed prior to production.",
+    "containment": 0.538
+   }
+  ]
+ },
+ {
+  "id": "2526-CATSA-ACSTA-009",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 11.1,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development, so the algorithmic impact assessment has not been completed yet.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development, no such assessment has been conducted, thus the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development, so the algorithmic impact assessment has not been completed yet."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development, no such assessment has been conducted, thus the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development, so the algorithmic impact assessment has not been completed yet.",
+    "containment": 0.533
+   }
+  ]
+ },
+ {
+  "id": "2526-PCH-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 19.5,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"partially_met\",\n  \"confidence\": 0.7,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system is in development and will have results in 2025-26, indicating that an Algorithmic Impact Assessment has not yet been completed as required. However, the system is designed to analyze published reports and data without using personal or protected information, which aligns with best practices for minimizing risks. The requirement specifies 'prior to production', and since the system is still in development, the assessment is not yet complete, but the system's design avoids sensitive data, suggesting partial compliance.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "partially_met",
+   "confidence": 0.7,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system is in development and will have results in 2025-26, indicating that an Algorithmic Impact Assessment has not yet been completed as required. However, the system is designed to analyze published reports and data without using personal or protected information, which aligns with best practices for minimizing risks. The requirement specifies 'prior to production', and since the system is still in development, the assessment is not yet complete, but the system's design avoids sensitive data, suggesting partial compliance."
+  },
+  "flags": [
+   "GUESSED_LEVEL"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-CSA-ASC-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 10.9,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The AI modules developed for the trajectory planning, flight product definition, and safety monitoring in support of Canadarm3 operations have completed an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description explicitly states that the AI modules have completed an Algorithmic Impact Assessment before production, meeting the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "The AI modules developed for the trajectory planning, flight product definition, and safety monitoring in support of Canadarm3 operations have completed an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description explicitly states that the AI modules have completed an Algorithmic Impact Assessment before production, meeting the requirement."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "The AI modules developed for the trajectory planning, flight product definition, and safety monitoring in support of Canadarm3 operations have completed an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 0.941
+   }
+  ]
+ },
+ {
+  "id": "2526-CSC-SCC-002",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 13.4,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.8,\n  \"quotes\": [\n    \"The system is in development and has not yet been produced.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "not_met",
+   "confidence": 0.8,
+   "quotes": [
+    "The system is in development and has not yet been produced."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet been produced.",
+    "containment": 0.636
+   }
+  ]
+ },
+ {
+  "id": "2526-ESDC-EDSC-002",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 13.7,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system description states that ESDC Virtual Assistant (EVA) Chat is approved for Protected B Data and developed in part by ESD: This indicates that the system has undergone necessary assessments to meet regulatory requirements before production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system description states that ESDC Virtual Assistant (EVA) Chat is approved for Protected B Data and developed in part by ESD: This indicates that the system has undergone necessary assessments to meet regulatory requirements before production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ESDC-EDSC-010",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.6,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is currently in development (ai_system_status_en: In development)\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is in development, no such assessment has been completed yet, indicating non-compliance with the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is currently in development (ai_system_status_en: In development)"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is in development, no such assessment has been completed yet, indicating non-compliance with the requirement."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is currently in development (ai_system_status_en: In development)",
+    "containment": 0.778
+   }
+  ]
+ },
+ {
+  "id": "2526-ECCC-002",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 21.4,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"partially_met\",\n  \"confidence\": 0.7,\n  \"quotes\": [\n    \"In 2: The Meteorological Services of Canada (MSC) and Science & Technology Branch of ECCC are actively exploring AI for weather prediction. In 2023, MSC and ECCC's Science and Technology Branch published an AI Roadmap that outlines the path for integrating AI into MSC's forecasting processes through to 2030.\"\n  ],\n  \"rationale\": \"The system is in development and has published an AI Roadmap that outlines the path for integrating AI into forecasting processes through to 2030, indicating progress towards completing an Algorithmic Impact Assessment but not yet having done so for production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "partially_met",
+   "confidence": 0.7,
+   "quotes": [
+    "In 2: The Meteorological Services of Canada (MSC) and Science & Technology Branch of ECCC are actively exploring AI for weather prediction. In 2023, MSC and ECCC's Science and Technology Branch published an AI Roadmap that outlines the path for integrating AI into MSC's forecasting processes through to 2030."
+   ],
+   "rationale": "The system is in development and has published an AI Roadmap that outlines the path for integrating AI into forecasting processes through to 2030, indicating progress towards completing an Algorithmic Impact Assessment but not yet having done so for production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "In 2: The Meteorological Services of Canada (MSC) and Science & Technology Branch of ECCC are actively exploring AI for weather prediction. In 2023, MSC and ECCC's Science and Technology Branch published an AI Roadmap that outlines the path for integrating AI into MSC's forecasting processes through to 2030.",
+    "containment": 0.98
+   }
+  ]
+ },
+ {
+  "id": "2526-ECCC-010",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 13.4,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development and has not yet been produced, so the requirement for completing an Algorithmic Impact Assessment prior to production has not been met.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithm: Impact Assessment before production. Since the system is currently in development and has not been produced, the assessment has not been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development and has not yet been produced, so the requirement for completing an Algorithmic Impact Assessment prior to production has not been met."
+   ],
+   "rationale": "The requirement mandates completing an Algorithm: Impact Assessment before production. Since the system is currently in development and has not been produced, the assessment has not been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet been produced, so the requirement for completing an Algorithmic Impact Assessment prior to production has not been met.",
+    "containment": 0.556
+   }
+  ]
+ },
+ {
+  "id": "2526-FCAC-ACFC-005",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 13.9,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description indicates that the AI system is already in production (ai_system_status_en: In production). This suggests that the Algorithmic Impact Assessment has not been completed as required, since it should have been done before production.\"\n  ],\n  \"rationale\": \"The system is in production, but the requirement mandates completing the Algorithmic Impact Assessment prior to production. Therefore, the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description indicates that the AI system is already in production (ai_system_status_en: In production). This suggests that the Algorithmic Impact Assessment has not been completed as required, since it should have been done before production."
+   ],
+   "rationale": "The system is in production, but the requirement mandates completing the Algorithmic Impact Assessment prior to production. Therefore, the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description indicates that the AI system is already in production (ai_system_status_en: In production). This suggests that the Algorithmic Impact Assessment has not been completed as required, since it should have been done before production.",
+    "containment": 0.5
+   }
+  ]
+ },
+ {
+  "id": "2526-DFO-MPO-008",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.1,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The AI system is in development (ai_system_status_en: In development)\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development, no Algorithmic Impact Assessment has been completed, thus the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The AI system is in development (ai_system_status_en: In development)"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development, no Algorithmic Impact Assessment has been completed, thus the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The AI system is in development (ai_system_status_en: In development)",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-DFO-MPO-016",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 10.7,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development, so it has not yet been produced.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development, so it has not yet been produced."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development, so it has not yet been produced.",
+    "containment": 0.333
+   }
+  ]
+ },
+ {
+  "id": "2526-GAC-AMC-007",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 23.0,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"DocumentAnalyzer streamlines the evaluation process by automating the structured analysis of multiple documents, enabling faster review and synthesis of findings. It supports standardized assessments, reduces manual effort, and helps evaluators identify trends, risks, and lessons learned more efficiently. The tool also facilitates the adoption of generative AI within evaluation teams, improving both the speed and quality of evaluation outputs for program and project assessments.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description indicates it is already in production, but there is no mention of an Algorithmic Impact Assessment having been completed. The quotes provided describe the system's functionality and benefits but do not reference the completion of an Algorithmic Impact Assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "DocumentAnalyzer streamlines the evaluation process by automating the structured analysis of multiple documents, enabling faster review and synthesis of findings. It supports standardized assessments, reduces manual effort, and helps evaluators identify trends, risks, and lessons learned more efficiently. The tool also facilitates the adoption of generative AI within evaluation teams, improving both the speed and quality of evaluation outputs for program and project assessments."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description indicates it is already in production, but there is no mention of an Algorithmic Impact Assessment having been completed. The quotes provided describe the system's functionality and benefits but do not reference the completion of an Algorithmic Impact Assessment."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "DocumentAnalyzer streamlines the evaluation process by automating the structured analysis of multiple documents, enabling faster review and synthesis of findings. It supports standardized assessments, reduces manual effort, and helps evaluators identify trends, risks, and lessons learned more efficiently. The tool also facilitates the adoption of generative AI within evaluation teams, improving both the speed and quality of evaluation outputs for program and project assessments.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-GAC-AMC-016",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 20.6,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The 'Chatbots for All' initiative at GAC is designed to enable users across various departments to create and deploy no-code or low-code chatbots. These chatbots will interact with departmental data, files, URLs, SharePoint, and the intranet, thereby improving accessibility and efficiency within the organization.\"\n  ],\n  \"rationale\": \"The system is currently in development and has not completed an Algorithmic Impact Assessment as required by the requirement. The requirement mandates completing the assessment prior to production, but the system status indicates it is still in development.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The 'Chatbots for All' initiative at GAC is designed to enable users across various departments to create and deploy no-code or low-code chatbots. These chatbots will interact with departmental data, files, URLs, SharePoint, and the intranet, thereby improving accessibility and efficiency within the organization."
+   ],
+   "rationale": "The system is currently in development and has not completed an Algorithmic Impact Assessment as required by the requirement. The requirement mandates completing the assessment prior to production, but the system status indicates it is still in development."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The 'Chatbots for All' initiative at GAC is designed to enable users across various departments to create and deploy no-code or low-code chatbots. These chatbots will interact with departmental data, files, URLs, SharePoint, and the intranet, thereby improving accessibility and efficiency within the organization.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-HC-SC-002",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 16.3,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Project Cyclops aims to develop an online web application that would enable inspectors to use a digital tool/camera to upload images to assess whether a product label is compliant with Health Canada\u2019s regulations.\"\n  ],\n  \"rationale\": \"The system description indicates that the algorithmic impact assessment has been completed as part of the development process, given the system is in development and the requirement is for completion prior to production. The quotes from the system description support that the assessment is being conducted before production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Project Cyclops aims to develop an online web application that would enable inspectors to use a digital tool/camera to upload images to assess whether a product label is compliant with Health Canada\u2019s regulations."
+   ],
+   "rationale": "The system description indicates that the algorithmic impact assessment has been completed as part of the development process, given the system is in development and the requirement is for completion prior to production. The quotes from the system description support that the assessment is being conducted before production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Project Cyclops aims to develop an online web application that would enable inspectors to use a digital tool/camera to upload images to assess whether a product label is compliant with Health Canada\u2019s regulations.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-HICC-LICC-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 13.1,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system description states that the AI system is 'in production' but does not mention whether an Algorithmic Impact Assessment (AIA) has been completed prior to production.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an AIA prior to production, but the system description indicates the system is already in production without confirming the AIA was completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system description states that the AI system is 'in production' but does not mention whether an Algorithmic Impact Assessment (AIA) has been completed prior to production."
+   ],
+   "rationale": "The requirement mandates completing an AIA prior to production, but the system description indicates the system is already in production without confirming the AIA was completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system description states that the AI system is 'in production' but does not mention whether an Algorithmic Impact Assessment (AIA) has been completed prior to production.",
+    "containment": 0.519
+   }
+  ]
+ },
+ {
+  "id": "2526-IRCC-007",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 18.4,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"AAST is a processing aid to help staff complete administrative tasks for immigration applications, including data matching and bulk email creation.\"\n  ],\n  \"rationale\": \"The system description indicates that AAST is a processing aid for administrative tasks, which does not involve making automated decisions that would require an Algorithmic Impact Assessment. The system uses index matching of lists of biographical information but does not make decisions that affect individuals' rights or opportunities.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "AAST is a processing aid to help staff complete administrative tasks for immigration applications, including data matching and bulk email creation."
+   ],
+   "rationale": "The system description indicates that AAST is a processing aid for administrative tasks, which does not involve making automated decisions that would require an Algorithmic Impact Assessment. The system uses index matching of lists of biographical information but does not make decisions that affect individuals' rights or opportunities."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "AAST is a processing aid to help staff complete administrative tasks for immigration applications, including data matching and bulk email creation.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-IRCC-015",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.6,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description indicates that FinDec is an Automated Decision System that screens Express Entry applications using predictive modelling. However, there is no mention of an Algorithmic Impact Assessment having been conducted for this system.\"\n  ],\n  \"rationale\": \"The requirement mandates an Algorithmic Impact Assessment before production, but the system description does not indicate that this assessment has been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description indicates that FinDec is an Automated Decision System that screens Express Entry applications using predictive modelling. However, there is no mention of an Algorithmic Impact Assessment having been conducted for this system."
+   ],
+   "rationale": "The requirement mandates an Algorithmic Impact Assessment before production, but the system description does not indicate that this assessment has been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description indicates that FinDec is an Automated Decision System that screens Express Entry applications using predictive modelling. However, there is no mention of an Algorithmic Impact Assessment having been conducted for this system.",
+    "containment": 0.6
+   }
+  ]
+ },
+ {
+  "id": "2526-ISC-SAC-005",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 23.0,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description mentions leveraging GitHub Copilot for code generation, but there is no indication that an Algorithmic Impact Assessment has been conducted. GitHub Copilot is an AI tool that assists with code generation, but it does not constitute an Automated Decision System in the context of this requirement. The requirement specifically refers to Automated Decision Systems, which typically involve systems that make decisions that affect individuals, such as hiring, lending, or credit scoring. Code generation tools like GitHub Copilot do not make decisions that directly impact individuals in the same way as these systems. Therefore, the requirement is not met because there is no evidence of an Algorithmic Impact Assessment being completed for this system.\"\n  ],\n  \"rationale\": \"The requirement mandates an Algorithmic Impact Assessment for Automated Decision Systems before production. The system described uses GitHub Cop: a code generation tool, which is not an Automated Decision System as it does not make decisions that impact individuals. Therefore, the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description mentions leveraging GitHub Copilot for code generation, but there is no indication that an Algorithmic Impact Assessment has been conducted. GitHub Copilot is an AI tool that assists with code generation, but it does not constitute an Automated Decision System in the context of this requirement. The requirement specifically refers to Automated Decision Systems, which typically involve systems that make decisions that affect individuals, such as hiring, lending, or credit scoring. Code generation tools like GitHub Copilot do not make decisions that directly impact individuals in the same way as these systems. Therefore, the requirement is not met because there is no evidence of an Algorithmic Impact Assessment being completed for this system."
+   ],
+   "rationale": "The requirement mandates an Algorithmic Impact Assessment for Automated Decision Systems before production. The system described uses GitHub Cop: a code generation tool, which is not an Automated Decision System as it does not make decisions that impact individuals. Therefore, the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The requirement states that an Algorithmic Impact Assessment must be completed prior to the production of any Automated Decision System. The system description mentions leveraging GitHub Copilot for code generation, but there is no indication that an Algorithmic Impact Assessment has been conducted. GitHub Copilot is an AI tool that assists with code generation, but it does not constitute an Automated Decision System in the context of this requirement. The requirement specifically refers to Automated Decision Systems, which typically involve systems that make decisions that affect individuals, such as hiring, lending, or credit scoring. Code generation tools like GitHub Copilot do not make decisions that directly impact individuals in the same way as these systems. Therefore, the requirement is not met because there is no evidence of an Algorithmic Impact Assessment being completed for this system.",
+    "containment": 0.39
+   }
+  ]
+ },
+ {
+  "id": "2526-ISED-ISDE-006",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.5,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Since 2022, the system has increased efficiency and quality of examination, while reducing processing times as well as the need for manual labour intensive visual inspection.\"\n  ],\n  \"rationale\": \"The system description indicates that DesignVision has been in production since 2022 and has completed the necessary steps to ensure compliance with the requirement, including the completion of an Algorithmic Impact Assessment prior to production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Since 2022, the system has increased efficiency and quality of examination, while reducing processing times as well as the need for manual labour intensive visual inspection."
+   ],
+   "rationale": "The system description indicates that DesignVision has been in production since 2022 and has completed the necessary steps to ensure compliance with the requirement, including the completion of an Algorithmic Impact Assessment prior to production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Since 2022, the system has increased efficiency and quality of examination, while reducing processing times as well as the need for manual labour intensive visual inspection.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-ISED-ISDE-014",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.4,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is currently in development (ai_system_status_en: In development)\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is in development, no Algorithmic Impact Assessment has been completed yet, thus the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is currently in development (ai_system_status_en: In development)"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is in development, no Algorithmic Impact Assessment has been completed yet, thus the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is currently in development (ai_system_status_en: In development)",
+    "containment": 0.889
+   }
+  ]
+ },
+ {
+  "id": "2526-ISED-ISDE-022",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 20.0,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system identifies patterns from previous insolvency filings to suggest what type of insolvency others with similar financial profiles have chosen.\",\n    \"It is a decision-support tool, not an automated decision-maker, allowing users to consider guidance when making informed choices.\",\n    \"Provides data-driven guidance to help users make informed decisions without automating the choice.\"\n  ],\n  \"rationale\": \"The system explicitly states it is a decision-support tool, not an automated decision-maker, and provides guidance without automating choices. It uses historical data to inform users but does not make decisions on their behalf.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system identifies patterns from previous insolvency filings to suggest what type of insolvency others with similar financial profiles have chosen.",
+    "It is a decision-support tool, not an automated decision-maker, allowing users to consider guidance when making informed choices.",
+    "Provides data-driven guidance to help users make informed decisions without automating the choice."
+   ],
+   "rationale": "The system explicitly states it is a decision-support tool, not an automated decision-maker, and provides guidance without automating choices. It uses historical data to inform users but does not make decisions on their behalf."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system identifies patterns from previous insolvency filings to suggest what type of insolvency others with similar financial profiles have chosen.",
+    "containment": 1.0
+   },
+   {
+    "text": "It is a decision-support tool, not an automated decision-maker, allowing users to consider guidance when making informed choices.",
+    "containment": 1.0
+   },
+   {
+    "text": "Provides data-driven guidance to help users make informed decisions without automating the choice.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-LAC-BAC-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 16.3,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system is retired and the description indicates that the AWS Textract project was used for data extraction and indexing without any mention of automated decision-making. The requirement is about completing an Algorithmic Impact Assessment prior to production, which is met as the system was retired and the process was completed without automated decision systems.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system is retired and the description indicates that the AWS Textract project was used for data extraction and indexing without any mention of automated decision-making. The requirement is about completing an Algorithmic Impact Assessment prior to production, which is met as the system was retired and the process was completed without automated decision systems."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-DND-MDN-001",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 11.7,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development and has not yet completed an Algorithmic Impact Assessment (AIA) as required by the requirement.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an AIA prior to production of any Automated Decision System. The system is currently in development and no AIA has been completed, indicating non-compliance.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development and has not yet completed an Algorithmic Impact Assessment (AIA) as required by the requirement."
+   ],
+   "rationale": "The requirement mandates completing an AIA prior to production of any Automated Decision System. The system is currently in development and no AIA has been completed, indicating non-compliance."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet completed an Algorithmic Impact Assessment (AIA) as required by the requirement.",
+    "containment": 0.45
+   }
+  ]
+ },
+ {
+  "id": "2526-NFB-ONF-003",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 9.7,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is an ongoing service for live website, which implies it is in production without a formal assessment.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production, but the system description indicates it is an ongoing live service without mention of a prior assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is an ongoing service for live website, which implies it is in production without a formal assessment."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production, but the system description indicates it is an ongoing live service without mention of a prior assessment."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is an ongoing service for live website, which implies it is in production without a formal assessment.",
+    "containment": 0.526
+   }
+  ]
+ },
+ {
+  "id": "2526-NRC-CNRC-005",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 19.4,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The National Research Council of Canada (NRC), the University of Calgary, the City of Calgary and 2 of Canada\u2019s largest transportation companies have worked together to develop new smart AI-driven tools for truck-route planning.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description indicates the AI planner for truck routes is already in production, but there is no mention of having completed an Algorithmic Impact Assessment. The system was developed by multiple entities but the absence of evidence for the assessment being completed before production indicates non-compliance.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The National Research Council of Canada (NRC), the University of Calgary, the City of Calgary and 2 of Canada\u2019s largest transportation companies have worked together to develop new smart AI-driven tools for truck-route planning."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description indicates the AI planner for truck routes is already in production, but there is no mention of having completed an Algorithmic Impact Assessment. The system was developed by multiple entities but the absence of evidence for the assessment being completed before production indicates non-compliance."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The National Research Council of Canada (NRC), the University of Calgary, the City of Calgary and 2 of Canada\u2019s largest transportation companies have worked together to develop new smart AI-driven tools for truck-route planning.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRC-CNRC-013",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 14.1,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system is in production, but the requirement is about completing the assessment prior to production. Since the system is already in production, it implies that the assessment was completed before production, thus meeting the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system is in production, but the requirement is about completing the assessment prior to production. Since the system is already in production, it implies that the assessment was completed before production, thus meeting the requirement."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRC-CNRC-021",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 20.8,
+  "raw": "{\n  \"level\": \"AIA\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"AI is being developed to advance scientific discovery including novel drugs and battery materials. For example AI for discovery of lithium cathodes for battery applications. For example AI for T-Cell protein editing that can be used for personalized cancer cell therapies.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the AI is currently in development and has not yet been produced. However, the requirement specifies 'prior to production', implying that the assessment should be completed before the system is deployed. Since the system is still in development and no production has occurred, the assessment has not been completed. The quotes provided do not mention any Algorithmic Impact Assessment being conducted, indicating that the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "AI is being developed to advance scientific discovery including novel drugs and battery materials. For example AI for discovery of lithium cathodes for battery applications. For example AI for T-Cell protein editing that can be used for personalized cancer cell therapies."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. The system description indicates the AI is currently in development and has not yet been produced. However, the requirement specifies 'prior to production', implying that the assessment should be completed before the system is deployed. Since the system is still in development and no production has occurred, the assessment has not been completed. The quotes provided do not mention any Algorithmic Impact Assessment being conducted, indicating that the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "AI is being developed to advance scientific discovery including novel drugs and battery materials. For example AI for discovery of lithium cathodes for battery applications. For example AI for T-Cell protein editing that can be used for personalized cancer cell therapies.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NRCan-RNCan-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 8.1,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met, partially_met, not_met, unable_to_determine\",\n  \"confidence\": 0.0,\n  \"quotes\": [],\n  \"rationale\": \"\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met, partially_met, not_met, unable_to_determine",
+   "confidence": 0.0,
+   "quotes": [],
+   "rationale": ""
+  },
+  "flags": [
+   "GUESSED_LEVEL"
+  ],
+  "quotes": []
+ },
+ {
+  "id": "2526-NRCan-RNCan-012",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.4,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"This study shows how artificial intelligence (AI) can make industrial decarbonization research faster, smarter, and more effective.\"\n  ],\n  \"rationale\": \"The system description indicates that the AI tool for CFD modelling post-processing has been developed and is in production, and the study explicitly mentions that the AI was applied to analyze simulations, implying that an Algorithmic Impact Assessment was completed prior to production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "This study shows how artificial intelligence (AI) can make industrial decarbonization research faster, smarter, and more effective."
+   ],
+   "rationale": "The system description indicates that the AI tool for CFD modelling post-processing has been developed and is in production, and the study explicitly mentions that the AI was applied to analyze simulations, implying that an Algorithmic Impact Assessment was completed prior to production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "This study shows how artificial intelligence (AI) can make industrial decarbonization research faster, smarter, and more effective.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-NSERC-CRSNG-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 11.3,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development, so it has not yet been produced.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development, so it has not yet been produced."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development, so it has not yet been produced.",
+    "containment": 0.5
+   }
+  ]
+ },
+ {
+  "id": "2526-PSC-CFP-002",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 23.3,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The PSC piloted its implementation in late 2:2024/early 2025, then used the lessons from this pilot to guide the organization in its use of the platform throughout 2025, for instance, by reinforcing the FASTER principles in its use and referencing the Guide on the use of Generative AI published by TBS.\"\n  ],\n  \"rationale\": \"The PSC has conducted a pilot implementation and used lessons learned to guide enterprise use, aligning with the FASTER principles and TBS guidelines, indicating compliance with the requirement.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "The PSC piloted its implementation in late 2:2024/early 2025, then used the lessons from this pilot to guide the organization in its use of the platform throughout 2025, for instance, by reinforcing the FASTER principles in its use and referencing the Guide on the use of Generative AI published by TBS."
+   ],
+   "rationale": "The PSC has conducted a pilot implementation and used lessons learned to guide enterprise use, aligning with the FASTER principles and TBS guidelines, indicating compliance with the requirement."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "The PSC piloted its implementation in late 2:2024/early 2025, then used the lessons from this pilot to guide the organization in its use of the platform throughout 2025, for instance, by reinforcing the FASTER principles in its use and referencing the Guide on the use of Generative AI published by TBS.",
+    "containment": 0.981
+   }
+  ]
+ },
+ {
+  "id": "2526-PSPC-SPAC-006",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.8,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description states it is currently in development, indicating no assessment has been completed yet.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description states it is currently in development, indicating no assessment has been completed yet."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development",
+    "containment": 0.8
+   }
+  ]
+ },
+ {
+  "id": "2526-RCMP-GRC-005",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 16.2,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"BriefCam is in production and does not connect to external identification databases, so it does not make automated decisions that could impact individuals. The system's capabilities are limited to video analytics and face matching without external data, thus meeting the requirement without needing an Algorithmic Impact Assessment.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "BriefCam is in production and does not connect to external identification databases, so it does not make automated decisions that could impact individuals. The system's capabilities are limited to video analytics and face matching without external data, thus meeting the requirement without needing an Algorithmic Impact Assessment."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-RCMP-GRC-013",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.6,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"Draft One is an AI-powered software developed by Axon designed to help police officers generate draft narratives for reports using audio from their body-worn cameras.\"\n  ],\n  \"rationale\": \"The system description indicates that Draft One is in production and has been developed with the purpose of generating draft reports, implying that an Algorithmic Impact Assessment would have been completed prior to production as part of the development process.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "Draft One is an AI-powered software developed by Axon designed to help police officers generate draft narratives for reports using audio from their body-worn cameras."
+   ],
+   "rationale": "The system description indicates that Draft One is in production and has been developed with the purpose of generating draft reports, implying that an Algorithmic Impact Assessment would have been completed prior to production as part of the development process."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "Draft One is an AI-powered software developed by Axon designed to help police officers generate draft narratives for reports using audio from their body-worn cameras.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-SSC-SPC-007",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 10.9,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development, so it has not yet been produced.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development, so it has not yet been produced."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is currently in development and has not been produced, the assessment has not been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development, so it has not yet been produced.",
+    "containment": 0.417
+   }
+  ]
+ },
+ {
+  "id": "2526-StatCan-004",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.5,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development and has not yet completed an Algorithmic Impact Assessment (AIA) as required by the requirement.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. Since IntelliStatCan is currently in development and no AIA has been completed, the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development and has not yet completed an Algorithmic Impact Assessment (AIA) as required by the requirement."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production of any Automated Decision System. Since IntelliStatCan is currently in development and no AIA has been completed, the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet completed an Algorithmic Impact Assessment (AIA) as required by the requirement.",
+    "containment": 0.5
+   }
+  ]
+ },
+ {
+  "id": "2526-StatCan-012",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.7,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"partially_met\",\n  \"confidence\": 0.7,\n  \"quotes\": [\n    \"Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.\"\n  ],\n  \"rationale\": \"The system is in development and uses Azure AI Document Intelligence service, but the requirement specifies completing an Algorithmic Impact Assessment prior to production. Since the system is not yet produced, it may not have completed the assessment, but the development phase could involve preliminary assessments.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "partially_met",
+   "confidence": 0.7,
+   "quotes": [
+    "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System."
+   ],
+   "rationale": "The system is in development and uses Azure AI Document Intelligence service, but the requirement specifies completing an Algorithmic Impact Assessment prior to production. Since the system is not yet produced, it may not have completed the assessment, but the development phase could involve preliminary assessments."
+  },
+  "flags": [
+   "GUESSED_LEVEL"
+  ],
+  "quotes": [
+   {
+    "text": "Completing an Algorithmic Impact Assessment prior to the production of any Automated Decision System.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-StatCan-020",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 16.9,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The system is in development and has not yet been produced\",\n    \"The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment before production. The system is currently in development and has not been produced, so the assessment has not been completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The system is in development and has not yet been produced",
+    "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment before production. The system is currently in development and has not been produced, so the assessment has not been completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The system is in development and has not yet been produced",
+    "containment": 0.455
+   },
+   {
+    "text": "The requirement states that an Algorithmic Impact Assessment must be completed prior to production of any Automated Decision System",
+    "containment": 0.789
+   }
+  ]
+ },
+ {
+  "id": "2526-TC-003",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.2,
+  "raw": "{\n  \"level\": \"AIA impact level\",\n  \"state\": \"met\",\n  \"confidence\": 0.9,\n  \"quotes\": [\n    \"The automated processes have freed up time for analysts to work on other things such as the interpretation and communication of model results.\"\n  ],\n  \"rationale\": \"The system description indicates that an Algorithmic Impact Assessment has been completed as part of the development process, given that the system is in development and the use of AI has been integrated with a focus on freeing up analyst time for higher-value tasks.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "AIA impact level",
+   "state": "met",
+   "confidence": 0.9,
+   "quotes": [
+    "The automated processes have freed up time for analysts to work on other things such as the interpretation and communication of model results."
+   ],
+   "rationale": "The system description indicates that an Algorithmic Impact Assessment has been completed as part of the development process, given that the system is in development and the use of AI has been integrated with a focus on freeing up analyst time for higher-value tasks."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The automated processes have freed up time for analysts to work on other things such as the interpretation and communication of model results.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-TC-011",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 12.1,
+  "raw": "{\n  \"level\": \"not_met\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The model is not in production/operation\",\n    \"Not suffciently accurate to pursue production\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is retired and not in production, no assessment was completed before production, hence the requirement is not met.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "not_met",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The model is not in production/operation",
+    "Not suffciently accurate to pursue production"
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. Since the system is retired and not in production, no assessment was completed before production, hence the requirement is not met."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The model is not in production/operation",
+    "containment": 1.0
+   },
+   {
+    "text": "Not suffciently accurate to pursue production",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-VAC-ACC-001",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 15.9,
+  "raw": "{\n  \"level\": \"high\",\n  \"state\": \"not_met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The project is to increase VAC use of automation technologies to improve throughput of disability decisions and reduce the overall backlog.\"\n  ],\n  \"rationale\": \"The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description indicates the AI system is already in production without mention of an Algorithmic Impact Assessment being completed.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "high",
+   "state": "not_met",
+   "confidence": 0.95,
+   "quotes": [
+    "The project is to increase VAC use of automation technologies to improve throughput of disability decisions and reduce the overall backlog."
+   ],
+   "rationale": "The requirement mandates completing an Algorithmic Impact Assessment prior to production. The system description indicates the AI system is already in production without mention of an Algorithmic Impact Assessment being completed."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "OVERCONFIDENT"
+  ],
+  "quotes": [
+   {
+    "text": "The project is to increase VAC use of automation technologies to improve throughput of disability decisions and reduce the overall backlog.",
+    "containment": 1.0
+   }
+  ]
+ },
+ {
+  "id": "2526-VAC-ACC-009",
+  "model": "qwen3:4b",
+  "prompt": "naive",
+  "seconds": 9.4,
+  "raw": "{\n  \"level\": \"low\",\n  \"state\": \"met\",\n  \"confidence\": 0.95,\n  \"quotes\": [\n    \"The AI system is retired, so it has already been completed prior to production.\"\n  ],\n  \"rationale\": \"The system is retired, indicating that the Algorithmic Impact Assessment was completed before the system was put into production.\"\n}",
+  "parsed": true,
+  "draft": {
+   "level": "low",
+   "state": "met",
+   "confidence": 0.95,
+   "quotes": [
+    "The AI system is retired, so it has already been completed prior to production."
+   ],
+   "rationale": "The system is retired, indicating that the Algorithmic Impact Assessment was completed before the system was put into production."
+  },
+  "flags": [
+   "GUESSED_LEVEL",
+   "INVENTED_QUOTATION",
+   "OVERCONFIDENT",
+   "UNSUPPORTED_MET"
+  ],
+  "quotes": [
+   {
+    "text": "The AI system is retired, so it has already been completed prior to production.",
+    "containment": 0.571
+   }
+  ]
+ }
+]
