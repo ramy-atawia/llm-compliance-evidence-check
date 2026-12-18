@@ -32,9 +32,9 @@ def summarise(name, data):
         for ws in wb.worksheets:
             rows = []
             for i, row in enumerate(ws.iter_rows(values_only=True)):
-                if i >= 6:
+                if i >= 40:
                     break
-                rows.append([("" if v is None else str(v))[:160] for v in row[:20]])
+                rows.append([("" if v is None else str(v))[:160] for v in row[:14]])
             out[ws.title] = {"max_row": ws.max_row, "max_col": ws.max_column, "first_rows": rows}
     except Exception as e:
         out["error"] = str(e)[:300]

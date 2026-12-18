@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install openpyxl==3.1.5
-      - run: python3 -I tools/fetch_sources.py
+      - run: python3 tools/fetch_sources.py
       - name: Commit manifest only (no third-party files) to a branch
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
