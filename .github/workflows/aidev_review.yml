@@ -1,0 +1,18 @@
+name: aidev_review
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pandas==2.2.3 pyarrow==18.1.0
+      - run: python3 tools/aidev_review.py
+      - name: Commit aggregate statistics only (no third-party rows) to a branch
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git checkout -b "aidev-${{ github.run_id }}"
+          git add -f out/aidev_review.json; git commit -m "AIDev review statistics (aggregate)"; git push origin HEAD
