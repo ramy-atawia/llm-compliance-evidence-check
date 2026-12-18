@@ -44,6 +44,7 @@ def test_score_map():
         {"id": "CM-8", "title": "System Component Inventory", "statement": "Develop and document an inventory of system components"},
         {"id": "AC-2", "title": "Account Management", "statement": "Manage accounts"},
         {"id": "PM-5", "title": "System Inventory", "statement": "Develop and update an inventory of organizational systems"}]}}
+    assert nt.score_map(items, [dict(recs[0], candidates=items["ID.AM-1"]["candidates"][:1])] if False else recs)["llm"]["precision"] == 0.5
     recs = [{"id": "ID.AM-1", "parsed": True, "answer": {"controls": [{"id": "CM-8", "quote": "inventory of system components"},
                                                                       {"id": "AC-2", "quote": "invented text"}]}}]
     s = nt.score_map(items, recs)

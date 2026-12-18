@@ -55,7 +55,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/.ollama
-          key: ollama-${{ inputs.model }}
+          key: ollama-${{ inputs.model }}-${{ inputs.task }}
       - name: Install Ollama and pull model
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq zstd
@@ -63,12 +63,14 @@ jobs:
           nohup ollama serve > ollama.log 2>&1 &
           for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
           ollama pull "${{ inputs.model }}"
+          if [ "${{ inputs.task }}" = "map" ]; then ollama pull nomic-embed-text; fi
           mkdir -p results
           ollama list | tee "results/model_${{ matrix.shard }}.txt"
       - name: Run shard
         run: |
           python3 -I src/nist_tasks.py run --task "${{ inputs.task }}" --items "items/${{ inputs.task }}.json" --model "${{ inputs.model }}" \
-            --shard ${{ matrix.shard }} --shards 8 --out "results/${{ matrix.shard }}.json"
+            --shard ${{ matrix.shard }} --shards 8 --out "results/${{ matrix.shard }}.json" \
+            $( [ "${{ inputs.task }}" = "map" ] && echo "--embed nomic-embed-text --k 20" )
       - uses: actions/upload-artifact@v4
         if: always()
         with:

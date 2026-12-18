@@ -131,7 +131,9 @@ STOP_Q = set("the a an and or of to for in on is are be with by as within organi
 def build_map(a):
     import openpyxl
     r5 = load_catalog(f"{a.oscal}/rev5/json/NIST_SP-800-53_rev5_catalog.json")
-    ids = [c for c, v in r5.items() if not v["withdrawn"]]
+    ids = [c for c, v in r5.items() if not v["withdrawn"] and "(" not in c]  # NIST maps CSF only to base controls
+    json.dump([{"id": c, "title": r5[c]["title"], "statement": r5[c]["statement"][:700], "discussion": r5[c]["discussion"][:600]} for c in ids],
+              open(a.out.replace(".json", "_catalog.json"), "w"))
     bm = BM25([f"{r5[c]['title']} {r5[c]['statement']}" for c in ids])
     ws = openpyxl.load_workbook(a.mapping, read_only=True, data_only=True)["CSF to SP 800-53r5"]
     items, miss = [], 0
@@ -206,9 +208,34 @@ def make_prompt(task, it):
     return MAP_PROMPT.format(sid=it["id"], text=it["text"], cands=c)
 
 
+def embed(host, model, texts):
+    out = []
+    for i in range(0, len(texts), 32):
+        body = json.dumps({"model": model, "input": texts[i:i + 32]}).encode()
+        req = urllib.request.Request(f"{host}/api/embed", body, {"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=600) as r:
+            out.extend(json.load(r)["embeddings"])
+    return out
+
+
+def dense_candidates(a, items, k):
+    """Replace BM25 candidates by the k nearest base controls under an Ollama embedding model."""
+    cat = json.load(open(a.items.replace(".json", "_catalog.json")))
+    dv = embed(a.host, a.embed, [f"search_document: {c['title']}. {c['statement']} {c['discussion']}" for c in cat])
+    unit = lambda v: [x / (math.sqrt(sum(y * y for y in v)) or 1) for x in v]
+    dv = [unit(v) for v in dv]
+    qv = [unit(v) for v in embed(a.host, a.embed, [f"search_query: {it['text']}" for it in items])]
+    for it, q in zip(items, qv):
+        sc = [sum(x * y for x, y in zip(q, d)) for d in dv]
+        top = sorted(range(len(cat)), key=lambda i: -sc[i])[:k]
+        it["candidates"] = [{"id": cat[i]["id"], "title": cat[i]["title"], "statement": cat[i]["statement"]} for i in top]
+
+
 def run(a):
     items = json.load(open(a.items))
     mine = [it for k, it in enumerate(items) if k % a.shards == a.shard]
+    if a.task == "map" and a.embed:
+        dense_candidates(a, mine, a.k)
     out = []
     for it in mine:
         t0, raw, err = time.time(), "", None
@@ -221,7 +248,7 @@ def run(a):
             d = json.loads(raw) if not err else None
         except Exception:
             d = None
-        out.append({"id": it["id"], "model": a.model, "raw": raw[:4000], "parsed": isinstance(d, dict), "answer": d if isinstance(d, dict) else None,
+        out.append({"id": it["id"], "model": a.model, "candidates": it.get("candidates") if a.task == "map" else None, "raw": raw[:4000], "parsed": isinstance(d, dict), "answer": d if isinstance(d, dict) else None,
                     "seconds": round(time.time() - t0, 1)})
         print(it["id"], round(time.time() - t0, 1), flush=True)
     json.dump(out, open(a.out, "w"))
@@ -293,7 +320,9 @@ def score_change(items, recs):
 def score_map(items, recs):
     rows = []
     for r in recs:
-        it = items[r["id"]]; a = r["answer"] or {}
+        it = dict(items[r["id"]]); a = r["answer"] or {}
+        if r.get("candidates"):
+            it["candidates"] = r["candidates"]
         cands = {c["id"]: c for c in it["candidates"]}
         picks = a.get("controls") if isinstance(a.get("controls"), list) else []
         sel, sel_checked, invented = [], [], 0
@@ -346,6 +375,7 @@ if __name__ == "__main__":
     r = sub.add_parser("run"); r.add_argument("--task", choices=["change", "map"], required=True); r.add_argument("--items", required=True)
     r.add_argument("--model", default="qwen3:8b"); r.add_argument("--shard", type=int, default=0); r.add_argument("--shards", type=int, default=1)
     r.add_argument("--host", default="http://localhost:11434"); r.add_argument("--out", required=True)
+    r.add_argument("--embed", default=""); r.add_argument("--k", type=int, default=20)
     s = sub.add_parser("score"); s.add_argument("--task", choices=["change", "map"], required=True); s.add_argument("--items", required=True)
     s.add_argument("recs"); s.add_argument("--out")
     a = ap.parse_args()
