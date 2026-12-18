@@ -1,0 +1,76 @@
+name: oblex
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Reviewer model"
+        default: "qwen3:8b"
+      prompt:
+        description: "plain or strict"
+        default: "plain"
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch OblEx26 test data (untrusted; own directory)
+        run: |
+          git clone -q --depth 1 https://github.com/pjm56/oblex26 /tmp/oblex26
+          mkdir -p /tmp/oblex_data && python3 -I -c "import zipfile; zipfile.ZipFile('/tmp/oblex26/oblex26-test-data.zip').extractall('/tmp/oblex_data')"
+          git -C /tmp/oblex26 rev-parse HEAD
+      - uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-${{ inputs.model }}
+      - name: Install Ollama and pull model
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zstd
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
+          ollama pull "${{ inputs.model }}"
+          mkdir -p results
+          ollama list | tee "results/model_${{ matrix.shard }}.txt"
+      - name: Run shard
+        run: |
+          python3 src/oblex.py run --data /tmp/oblex_data/jsonl/test.jsonl --model "${{ inputs.model }}" \
+            --prompt "${{ inputs.prompt }}" --shard ${{ matrix.shard }} --shards 8 --out "results/${{ matrix.shard }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.shard }}
+          path: results/
+  collect:
+    needs: run
+    if: always() && needs.run.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch OblEx26 test data (untrusted; own directory)
+        run: |
+          git clone -q --depth 1 https://github.com/pjm56/oblex26 /tmp/oblex26
+          mkdir -p /tmp/oblex_data && python3 -I -c "import zipfile; zipfile.ZipFile('/tmp/oblex26/oblex26-test-data.zip').extractall('/tmp/oblex_data')"
+          git -C /tmp/oblex26 rev-parse HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: results
+          merge-multiple: true
+      - name: Score and commit to a branch
+        run: |
+          python3 src/oblex.py score "results/[0-9]*.json" --data /tmp/oblex_data/jsonl/test.jsonl --out summary.json | tee summary.txt
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "oblex-${{ inputs.prompt }}-${{ github.run_id }}"
+          git add -f results summary.json summary.txt
+          git commit -m "OblEx26 extraction, ${{ inputs.model }} ${{ inputs.prompt }}, run ${{ github.run_id }}"
+          git push origin "HEAD"
