@@ -1,0 +1,40 @@
+{
+ "subcategories": 106,
+ "unparsed": 0,
+ "candidate_recall_ceiling": 0.5818,
+ "bm25_top1": {
+  "precision": 0.566,
+  "recall": 0.1212,
+  "f1": 0.1997
+ },
+ "bm25_top3": {
+  "precision": 0.3679,
+  "recall": 0.2364,
+  "f1": 0.2878
+ },
+ "bm25_top5": {
+  "precision": 0.3019,
+  "recall": 0.3232,
+  "f1": 0.3122
+ },
+ "llm": {
+  "precision": 0.3541,
+  "recall": 0.2182,
+  "f1": 0.27,
+  "f1_ci": [
+   0.2136,
+   0.3229
+  ]
+ },
+ "llm_checked": {
+  "precision": 0.3536,
+  "recall": 0.2,
+  "f1": 0.2555,
+  "f1_ci": [
+   0.2028,
+   0.3062
+  ]
+ },
+ "selections": 305,
+ "invented_quote_rate": 0.082
+}
