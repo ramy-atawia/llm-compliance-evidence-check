@@ -1,0 +1,126 @@
+{
+ "columns": {
+  "pull_request": [
+   "id",
+   "number",
+   "title",
+   "body",
+   "agent",
+   "user_id",
+   "user",
+   "state",
+   "created_at",
+   "closed_at",
+   "merged_at",
+   "repo_id",
+   "repo_url",
+   "html_url"
+  ],
+  "pr_reviews": [
+   "id",
+   "pr_id",
+   "pull_request_review_id",
+   "user",
+   "user_type",
+   "state",
+   "submitted_at",
+   "body"
+  ],
+  "pr_review_comments": [
+   "id",
+   "pull_request_review_id",
+   "user",
+   "user_type",
+   "diff_hunk",
+   "path",
+   "position",
+   "original_position",
+   "commit_id",
+   "original_commit_id",
+   "body",
+   "pull_request_url",
+   "created_at",
+   "updated_at",
+   "in_reply_to_id"
+  ]
+ },
+ "rows": {
+  "pull_request": 361296,
+  "pr_reviews": 541831,
+  "pr_review_comments": 291248
+ },
+ "reviews_joined_to_pr": 541831,
+ "user_type_counts": {
+  "User": 290732,
+  "Bot": 251007
+ },
+ "human_reviews": 218335,
+ "human_reviewers": 21868,
+ "prs_with_human_review": 95935,
+ "prs_total": 361296,
+ "state_counts_human": {
+  "APPROVED": 105992,
+  "COMMENTED": 90854,
+  "CHANGES_REQUESTED": 17735,
+  "DISMISSED": 3754
+ },
+ "approvals": 105992,
+ "approvals_empty_body": 0.7772,
+ "approval_seconds_after_pr_created_quantiles": {
+  "0.05": 348.0,
+  "0.25": 2665.0,
+  "0.5": 26910.0,
+  "0.75": 208181.5,
+  "0.95": 1812934.2
+ },
+ "approvals_within_60s": 0.0063,
+ "approvals_within_300s": 0.0428,
+ "approvals_within_3600s": 0.2863,
+ "approvals_within_60s_and_empty": 0.0058,
+ "first_review_state": {
+  "APPROVED": 60270,
+  "COMMENTED": 24773,
+  "CHANGES_REQUESTED": 9163,
+  "DISMISSED": 1729
+ },
+ "reviewers_ge5": 7367,
+ "reviewers_ge5_never_request_changes_no_inline": 0.3004,
+ "reviewers_ge5_approve_share_ge90": 0.1325,
+ "reviewers_ge5_all_approve_ge90_no_changes_no_inline": 0.1101,
+ "reviewers_ge20": 2162,
+ "reviewers_ge20_never_request_changes_no_inline": 0.1253,
+ "reviewers_ge20_approve_share_ge90": 0.0661,
+ "reviewers_ge20_all_approve_ge90_no_changes_no_inline": 0.0365,
+ "by_agent": {
+  "Claude_Code": {
+   "human_reviews": 79533,
+   "approval_share": 0.5369,
+   "median_approval_secs": 42908.0
+  },
+  "Copilot": {
+   "human_reviews": 115117,
+   "approval_share": 0.4376,
+   "median_approval_secs": 18798.5
+  },
+  "Cursor": {
+   "human_reviews": 3621,
+   "approval_share": 0.6426,
+   "median_approval_secs": 49637.0
+  },
+  "Devin": {
+   "human_reviews": 9761,
+   "approval_share": 0.5091,
+   "median_approval_secs": 8536.0
+  },
+  "Google_Jules": {
+   "human_reviews": 1263,
+   "approval_share": 0.4521,
+   "median_approval_secs": 12335.0
+  },
+  "OpenAI_Codex": {
+   "human_reviews": 9040,
+   "approval_share": 0.5587,
+   "median_approval_secs": 44746.0
+  }
+ }
+}
