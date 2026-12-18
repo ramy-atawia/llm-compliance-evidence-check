@@ -1,0 +1,27 @@
+{
+ "items": 739,
+ "unparsed": 0,
+ "majority_baseline": 0.5399,
+ "significance_accuracy": 0.4668,
+ "accuracy_ci": [
+  0.4303,
+  0.5047
+ ],
+ "balanced_accuracy": 0.5063,
+ "types_macro_f1": 0.3508,
+ "types_f1": {
+  "Changes title": 0.3708,
+  "Changes control text": 0.6023,
+  "Adds control text": 0.2857,
+  "Adds parameter": 0.5106,
+  "Changes parameter": 0.2124,
+  "Removes parameter": 0.0,
+  "Adds discussion": 0.25,
+  "Changes discussion": 0.5743
+ },
+ "invented_quote_rate": 0.3613,
+ "rejected_rate": 0.3667,
+ "accuracy_accepted": 0.4893,
+ "accuracy_rejected": 0.428,
+ "wrong_caught": 0.3934
+}
