@@ -1,0 +1,80 @@
+{
+ "pages": 141,
+ "unparsed_pages": 1,
+ "predicted_obligations": 837,
+ "obligations_with_invented_part": 180,
+ "invented_rate": 0.2151,
+ "gold_obligations": 499,
+ "exact_all": {
+  "micro": {
+   "precision": 0.2375,
+   "recall": 0.4566,
+   "f1": 0.3125
+  },
+  "by_category": {
+   "HOLDER": 0.3897,
+   "TYPE": 0.4457,
+   "ANTECEDENT": 0.2373,
+   "CONSEQUENT": 0.1979,
+   "BENEFICIARY": 0.0452
+  },
+  "f1_boot_ci": [
+   0.2059,
+   0.3778
+  ]
+ },
+ "exact_checked": {
+  "micro": {
+   "precision": 0.292,
+   "recall": 0.4338,
+   "f1": 0.3491
+  },
+  "by_category": {
+   "HOLDER": 0.4362,
+   "TYPE": 0.4929,
+   "ANTECEDENT": 0.2734,
+   "CONSEQUENT": 0.2153,
+   "BENEFICIARY": 0.0484
+  },
+  "f1_boot_ci": [
+   0.2152,
+   0.4118
+  ]
+ },
+ "loose_all": {
+  "micro": {
+   "precision": 0.3611,
+   "recall": 0.6942,
+   "f1": 0.475
+  },
+  "by_category": {
+   "HOLDER": 0.5323,
+   "TYPE": 0.5615,
+   "ANTECEDENT": 0.2917,
+   "CONSEQUENT": 0.5099,
+   "BENEFICIARY": 0.0565
+  },
+  "f1_boot_ci": [
+   0.3269,
+   0.5532
+  ]
+ },
+ "loose_checked": {
+  "micro": {
+   "precision": 0.4304,
+   "recall": 0.6394,
+   "f1": 0.5145
+  },
+  "by_category": {
+   "HOLDER": 0.592,
+   "TYPE": 0.6152,
+   "ANTECEDENT": 0.321,
+   "CONSEQUENT": 0.5122,
+   "BENEFICIARY": 0.0806
+  },
+  "f1_boot_ci": [
+   0.3222,
+   0.5872
+  ]
+ }
+}
