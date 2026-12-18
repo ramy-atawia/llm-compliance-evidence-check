@@ -9,6 +9,9 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - run: pip install pandas==2.2.3 pyarrow==18.1.0
       - run: python3 tools/aidev_review.py
       - name: Commit aggregate statistics only (no third-party rows) to a branch
