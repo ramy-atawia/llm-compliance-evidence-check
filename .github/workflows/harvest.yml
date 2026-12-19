@@ -1,0 +1,26 @@
+name: harvest
+on:
+  push:
+    branches: [harvest]
+permissions:
+  contents: write
+  actions: read
+env:
+  RUNS: "50435005322 50435007470"
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download shard artifacts of finished runs (our own result files only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for r in $RUNS; do mkdir -p raw/$r; gh run download $r -R "$GITHUB_REPOSITORY" -D raw/$r || true; done
+          find raw -type f | sort | head -80
+      - name: Commit raw shard results to a new branch
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git checkout -b "raw-${{ github.run_id }}"
+          git add -f raw; git commit -m "Raw shard results harvested from artifacts"; git push origin HEAD
