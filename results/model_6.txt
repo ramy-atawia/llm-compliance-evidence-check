@@ -1,0 +1,2 @@
+NAME         ID              SIZE      MODIFIED               
+qwen3:14b    bdbd181c33f2    9.3 GB    Less than a second ago    
