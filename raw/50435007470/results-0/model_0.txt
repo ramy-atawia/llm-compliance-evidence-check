@@ -1,0 +1,2 @@
+NAME          ID              SIZE      MODIFIED               
+gemma3:12b    b92b218582c5    8.2 GB    Less than a second ago    
