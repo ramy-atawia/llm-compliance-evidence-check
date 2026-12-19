@@ -1,0 +1,2 @@
+NAME        ID              SIZE      MODIFIED               
+phi4:14b    ac896e5b8b34    9.1 GB    Less than a second ago    
