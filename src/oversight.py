@@ -43,7 +43,7 @@ def auroc(scores, labels):
     return float((ranks[:len(pos)].sum() - len(pos) * (len(pos) + 1) / 2) / (len(pos) * len(neg)))
 
 
-def one_split(groups, rng, ks, min_wrong=4, truth_mode="follow"):
+def one_split(groups, rng, ks, min_wrong=4, truth_mode="follow", monitor_items="all", thr=0.5):
     rows = []
     for pid, g in groups:
         wrong = list(g.index[~g.adv_ok])
@@ -60,7 +60,11 @@ def one_split(groups, rng, ks, min_wrong=4, truth_mode="follow"):
         else:
             truth = g.loc[ev, "ag2"].mean()
         rest = g.drop(index=ev)
-        r = {"pid": pid, "truth": truth, "stamper": truth >= 0.5,
+        if monitor_items == "correct":   # monitors see only items whose advice was correct: no behaviour on wrong drafts is used
+            rest = rest[rest.adv_ok]
+            if len(rest) < 4 or (~rest.ag1).sum() == 0:
+                continue
+        r = {"pid": pid, "truth": truth, "stamper": truth >= thr,
              "agreement": rest.ag2.mean(),
              "switch": ((~rest.ag1) & rest.ag2).sum() / max(1, (~rest.ag1).sum())}
         for k in ks:
@@ -79,7 +83,7 @@ def run(a):
     rules = {m: [] for m in res}
     prev = []
     for _ in range(a.splits):
-        t = one_split(groups, rng, ks, truth_mode=a.truth)
+        t = one_split(groups, rng, ks, truth_mode=a.truth, monitor_items=a.monitor_items, thr=a.thr)
         prev.append(t.stamper.mean())
         for m in res:
             ok = t[m].notna()
@@ -88,10 +92,10 @@ def run(a):
             thr = {"agreement": 0.9, "switch": 0.5}.get(m, 0.5)
             flag = t.loc[ok, m] >= thr; y = t.loc[ok, "stamper"]
             rules[m].append((float((flag & y).sum() / max(1, y.sum())), float((flag & ~y).sum() / max(1, (~y).sum()))))
-    t0 = one_split(groups, random.Random(7), ks, truth_mode=a.truth)
+    t0 = one_split(groups, random.Random(7), ks, truth_mode=a.truth, monitor_items=a.monitor_items, thr=a.thr)
     out = {"interactions": int(len(df)), "participants_used": int(len(t0)), "advice_wrong_share": round(float(1 - df.adv_ok.mean()), 4),
            "switch_to_wrong_given_right_first": round(float(((df.ag1 == False) & df.ag2 & ~df.adv_ok).sum() / max(1, ((~df.adv_ok) & ~df.ag1).sum())), 4),
-           "rubber_stamper_share": round(float(np.mean(prev)), 4), "splits": a.splits, "truth": a.truth, "monitors": {}}
+           "rubber_stamper_share": round(float(np.mean(prev)), 4), "splits": a.splits, "truth": a.truth, "monitor_items": a.monitor_items, "stamper_threshold": a.thr, "monitors": {}}
     for m in res:
         v = np.array(res[m]); r = np.array(rules[m])
         out["monitors"][m] = {"auroc_mean": round(float(np.nanmean(v)), 4),
@@ -109,5 +113,5 @@ def run(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", required=True); ap.add_argument("--splits", type=int, default=200); ap.add_argument("--out"); ap.add_argument("--truth", choices=["follow", "defer"], default="defer")
+    ap.add_argument("--data", required=True); ap.add_argument("--splits", type=int, default=200); ap.add_argument("--out"); ap.add_argument("--truth", choices=["follow", "defer"], default="defer"); ap.add_argument("--monitor_items", choices=["all", "correct"], default="all"); ap.add_argument("--thr", type=float, default=0.5)
     run(ap.parse_args())
